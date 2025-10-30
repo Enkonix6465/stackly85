@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stackly - Education</title>
+    <title>Stackly - Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
@@ -15,8 +16,6 @@
 
 <div id="content" style="display:none;"></div>
     
-
-   <!-- Sticky Header -->
 
 <header class="header">
   <div class="container">
@@ -144,13 +143,13 @@
 <!-- Section: 1 -->
 <section class="ai-hero-section">
   <video autoplay muted loop playsinline class="ai-hero-bg-video">
-    <source src="video/site53_contact.mp4" type="video/mp4">
+    <source src="video/site85_contact.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
 
   <div class="ai-hero-overlay">
     <div class="ai-hero-content">
-      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="contactTitle">Contact Our Education Experts</h1>
+      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="contactTitle">Contact Our Restaurant Team</h1>
     </div>
   </div>
 </section>
@@ -222,10 +221,10 @@
   /* Neon Glow Heading */
   .ai-glow {
     text-shadow:
-      0 0 1px #00f7ff,
-      0 0 1px #00f7ff,
-      0 0 1px #00f7ff,
-      0 0 1px #00f7ff;
+      0 0 1px #16a34a,
+      0 0 1px #16a34a,
+      0 0 1px #16a34a,
+      0 0 1px #16a34a;
     color: #ffffff;
   }
 
@@ -291,9 +290,51 @@
       font-family: 'Segoe UI', sans-serif;
     }
 
+    .form-section-header {
+      background: transparent;
+      padding: 40px 20px 20px 20px;
+      text-align: center;
+      color: #16a34a;
+    }
+
+    .form-section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: #16a34a;
+    }
+
+    .form-section-subtitle {
+      font-size: 1.2rem;
+      color: #374151;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .form-section-header {
+        padding: 40px 15px;
+      }
+      
+      .form-section-title {
+        font-size: 2rem;
+      }
+      
+      .form-section-subtitle {
+        font-size: 1rem;
+      }
+    }
+
     .fancy-contact-wrapper {
       max-width: 1200px;
       margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .form-content-wrapper {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -340,15 +381,15 @@
 
     .fancy-contact-form input:focus,
     .fancy-contact-form textarea:focus {
-      border-color: #48BCA2;
+      border-color: #16a34a;
       background-color: #fff;
       outline: none;
-      box-shadow: 0 0 0 2px rgba(72, 188, 162, 0.15);
+      box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.15);
     }
 
     .fancy-contact-form button {
       width: 100%;
-      background-color: #0b1945;
+      background-color: #16a34a;
       color: white;
       border: none;
       padding: 14px;
@@ -361,7 +402,7 @@
     }
 
     .fancy-contact-form button:hover {
-      background-color: #0b1945;
+      background-color: #15803d;
       transform: translateY(-2px);
     }
 
@@ -507,6 +548,10 @@
         font-size: 15px;
       }
       
+      .form-content-wrapper {
+        flex-direction: column;
+      }
+
       .fancy-contact-image {
         min-height: 200px;
         order: -1; /* Moves image above form on mobile */
@@ -629,7 +674,7 @@
 .feature-card h3 {
   font-size: 1.6rem;
   margin: 15px 0;
-  color: #0b1945;
+  color: #16a34a;
 }
 
 .feature-card p {
@@ -649,7 +694,7 @@
 /* 🌟 Icons */
 .feature-icon {
   font-size: 40px;
-  color: #0b1945;
+  color: #16a34a;
   margin-bottom: 15px;
 }
 
@@ -685,31 +730,37 @@
 
 <!-- Section: 2 -->
 <div class="fancy-contact-wrapper">
-  <div class="fancy-contact-form">
-    <form action="https://formspree.io/f/xovlekvg" method="POST">
-      <label for="name" data-i18n="labelName">Full Name</label>
-      <input type="text" id="name" name="name" placeholder="" required data-i18n-placeholder="phName">
-
-      <label for="email" data-i18n="labelEmail">Email Address</label>
-      <input type="email" id="email" name="_replyto" placeholder="" required data-i18n-placeholder="phEmail">
-
-      <label for="phone" data-i18n="labelPhone">Phone Number (Optional)</label>
-      <input type="tel" id="phone" name="phone" placeholder="" data-i18n-placeholder="phPhone">
-
-      <label for="message" data-i18n="labelMessage">Your Message</label>
-      <textarea id="message" name="message" rows="4" placeholder="" required data-i18n-placeholder="phMessage"></textarea>
-
-      <button type="submit" data-i18n="btnSend">Send Message</button>
-    </form>
+  <div class="form-section-header">
+    <h2 class="form-section-title" data-i18n="formSectionTitle">Get Started with Our Restaurant Services</h2>
+    <p class="form-section-subtitle" data-i18n="formSectionSubtitle">Ready to experience exceptional dining? Contact our restaurant team today for personalized service.</p>
   </div>
+  <div class="form-content-wrapper">
+    <div class="fancy-contact-form">
+      <form action="https://formspree.io/f/xovlekvg" method="POST">
+        <label for="name" data-i18n="labelName">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="" required data-i18n-placeholder="phName">
 
-  <div class="fancy-contact-image">
-    <img src="https://i.pinimg.com/736x/58/de/c5/58dec55e5aafd3f82ab3290602837aee.jpg" alt="Education Solutions Contact">
-    <div>
-      <h2 data-i18n="letsTalk">Let's Discuss Your Learning Goals</h2>
-      <p class="contact-intro" data-i18n="contactIntro">
-        Ready to transform your career with quality education? Our expert team is ready to help. Fill out the form below and we'll respond within 24 hours with personalized learning solutions.
-      </p>
+        <label for="email" data-i18n="labelEmail">Email Address</label>
+        <input type="email" id="email" name="_replyto" placeholder="" required data-i18n-placeholder="phEmail">
+
+        <label for="phone" data-i18n="labelPhone">Phone Number (Optional)</label>
+        <input type="tel" id="phone" name="phone" placeholder="" data-i18n-placeholder="phPhone">
+
+        <label for="message" data-i18n="labelMessage">Your Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="" required data-i18n-placeholder="phMessage"></textarea>
+
+        <button type="submit" data-i18n="btnSend">Send Message</button>
+      </form>
+    </div>
+
+    <div class="fancy-contact-image">
+      <img src="https://i.pinimg.com/736x/58/de/c5/58dec55e5aafd3f82ab3290602837aee.jpg" alt="Education Solutions Contact">
+      <div>
+        <h2 data-i18n="letsTalk">Let's Discuss Your Dining Experience Goals</h2>
+        <p class="contact-intro" data-i18n="contactIntro">
+          Ready to experience exceptional dining with our restaurant? Our expert team is ready to help. Fill out the form below and we'll respond within 24 hours with personalized dining solutions.
+        </p>
+      </div>
     </div>
   </div>
 </div>
@@ -719,29 +770,29 @@
 <section class="features-section section-padding">
   <div class="container">
     <div class="section-header animate-fade-up">
-      <h2 data-i18n="multiConnect">Multiple Ways to Connect with Our Education Team</h2>
+      <h2 data-i18n="multiConnect">Multiple Ways to Connect with Our Restaurant Team</h2>
       <p class="text-justify" data-i18n="multiPara">
-        We provide several easy and reliable ways for you to connect with our education experts team:
+        We provide several easy and reliable ways for you to connect with our restaurant team:
       </p>
       <ul class="contact-methods-list">
-        <li><strong data-i18n="emailSupport">Email Support:</strong> <span data-i18n="emailSupportDesc">Quick responses for course inquiries and enrollment</span></li>
-        <li><strong data-i18n="phoneConsult">Phone Consultation:</strong> <span data-i18n="phoneConsultDesc">Direct access to education experts during business hours</span></li>
-        <li><strong data-i18n="officeLocation">Office Visits:</strong> <span data-i18n="officeVisitDesc">In-person meetings for comprehensive career guidance</span></li>
+        <li><strong data-i18n="emailSupport">Email Support:</strong> <span data-i18n="emailSupportDesc">Quick responses for dining inquiries and reservations</span></li>
+        <li><strong data-i18n="phoneConsult">Phone Consultation:</strong> <span data-i18n="phoneConsultDesc">Direct access to restaurant staff during business hours</span></li>
+        <li><strong data-i18n="officeLocation">Restaurant Visits:</strong> <span data-i18n="officeVisitDesc">In-person dining experiences and comprehensive service guidance</span></li>
       </ul>
       <p class="text-justify" data-i18n="supportSummary">
-        We're here to offer professional support for course enrollment, career guidance, and partnership opportunities.
+        We're here to offer professional support for dining experiences, menu guidance, and special event planning.
       </p>
     </div>
     <div class="features-grid">
       <div class="feature-card animate-fade-up delay-1">
         <div class="feature-icon"><i class="fas fa-envelope"></i></div>
-        <h3 data-i18n="emailSupport">Education Support</h3>
+        <h3 data-i18n="emailSupport">Restaurant Support</h3>
         <div class="contact-card-content">
           <p><strong data-i18n="whatWeHelpWith">What we help with:</strong></p>
           <ul>
-            <li data-i18n="courseInfo">Course information and enrollment</li>
-            <li data-i18n="careerGuidance">Career guidance and planning</li>
-            <li data-i18n="academicSupport">Academic support and resources</li>
+            <li data-i18n="courseInfo">Menu selection and dining recommendations</li>
+            <li data-i18n="careerGuidance">Reservation assistance and special requests</li>
+            <li data-i18n="academicSupport">Event planning and catering services</li>
           </ul>
           <p><strong data-i18n="responseTime">Response time:</strong> <span data-i18n="within24Hours">Within 24 hours</span></p>
         </div>
@@ -749,13 +800,13 @@
       </div>
       <div class="feature-card animate-fade-up delay-2">
         <div class="feature-icon"><i class="fas fa-phone"></i></div>
-        <h3 data-i18n="phoneConsult">Education Consultation Hotline</h3>
+        <h3 data-i18n="phoneConsult">Restaurant Consultation Hotline</h3>
         <div class="contact-card-content">
           <p><strong data-i18n="availableFor">Available for:</strong></p>
           <ul>
-            <li data-i18n="courseConsultations">Course consultations and enrollment</li>
-            <li data-i18n="careerGuidance">Career guidance and planning</li>
-            <li data-i18n="partnershipOpportunities">Partnership opportunities</li>
+            <li data-i18n="courseConsultations">Dining consultations and reservations</li>
+            <li data-i18n="careerGuidance">Menu guidance and dietary accommodations</li>
+            <li data-i18n="partnershipOpportunities">Special event planning</li>
           </ul>
           <p><strong data-i18n="hours">Hours:</strong> <span data-i18n="businessHours">Business hours (9 AM - 6 PM)</span></p>
         </div>
@@ -763,15 +814,15 @@
       </div>
       <div class="feature-card animate-fade-up delay-3">
         <div class="feature-icon"><i class="fas fa-map-marker-alt"></i></div>
-        <h3 data-i18n="officeLocation">Education Center</h3>
+        <h3 data-i18n="officeLocation">Restaurant Location</h3>
         <div class="contact-card-content">
           <p><strong data-i18n="whatYouCanDo">What you can do:</strong></p>
           <ul>
-            <li data-i18n="meetTeam">Meet our education team in person</li>
-            <li data-i18n="exploreCourses">Explore comprehensive course offerings</li>
-            <li data-i18n="careerTransformation">Get personalized career transformation guidance</li>
+            <li data-i18n="meetTeam">Meet our restaurant team in person</li>
+            <li data-i18n="exploreCourses">Explore our comprehensive menu offerings</li>
+            <li data-i18n="careerTransformation">Get personalized dining experience guidance</li>
           </ul>
-          <p><strong data-i18n="openTo">Open to:</strong> <span data-i18n="studentsProfessionals">Students, professionals, and partners</span></p>
+          <p><strong data-i18n="openTo">Open to:</strong> <span data-i18n="studentsProfessionals">Guests, families, and special events</span></p>
         </div>
         <strong>123 Hyderabad, India</strong>
       </div>
@@ -785,11 +836,11 @@
 <section class="stats-section section-padding">
   <div class="container">
     <div class="section-header">
-      <h2 data-i18n="businessHours">Education Support Hours & Availability</h2>
+      <h2 data-i18n="businessHours">Restaurant Support Hours & Availability</h2>
       <p class="text-justify" data-i18n="hoursText">
-        Our education experts team is here to guide students, professionals, and partners. 
+        Our restaurant team is here to serve guests, families, and special events. 
         You can reach us during the following hours, and we are always ready 
-        to support urgent learning needs and academic assistance.
+        to support urgent dining needs and special requests.
       </p>
     </div>
     <div class="stats-grid">
@@ -803,7 +854,7 @@
       </div>
       <div class="stat-item">
         <div class="stat-number" data-i18n="emergency">24/7</div>
-        <div class="stat-label" data-i18n="emergencyText">Emergency AI Technical Support</div>
+        <div class="stat-label" data-i18n="emergencyText">Emergency Restaurant Support</div>
       </div>
       <div class="stat-item">
         <div class="stat-number" data-i18n="responseTime">&lt; 24 Hours</div>
@@ -817,7 +868,7 @@
 <style>
 /* Section background */
 .stats-section {
-  background: #0b1945;
+  background: #16a34a;
   padding: 50px;
   width: 100%;
   box-sizing: border-box;
@@ -982,7 +1033,7 @@
   display: block;
   margin-bottom: 8px;
   font-size: 1.05rem;
-  color: #0b1945;
+  color: #16a34a;
 }
 
 /* Responsive */
@@ -1004,23 +1055,23 @@
     <div class="faq-content-full">
       <h2 class="animate-fade-up" data-i18n="faqTitle">Frequently Asked Questions</h2>
       <p class="text-justify animate-fade-up delay-1" data-i18n="faqIntro">
-        Find quick answers to common questions about our courses, educational programs, and support services. 
-        This FAQ section covers the key details to help you get started and transform your career.
+        Find quick answers to common questions about our restaurant, dining services, and support. 
+        This FAQ section covers the key details to help you get started and enjoy an exceptional dining experience.
       </p>
       
       <!-- FAQ Item 1 -->
       <div class="faq-item animate-fade-up delay-2">
         <blockquote class="text-justify">
-          <strong data-i18n="faqQ1">Q: How can I get started with your courses?</strong><br>
-          <span data-i18n="faqA1">A: You can get started online through our website, by scheduling a consultation, or in person at our education center. All our courses are designed to transform your career and drive professional growth.</span>
+          <strong data-i18n="faqQ1">Q: How can I make a reservation at your restaurant?</strong><br>
+          <span data-i18n="faqA1">A: You can make reservations online through our website, by calling our hotline, or in person at our restaurant. All our dining experiences are designed to provide exceptional service and memorable moments.</span>
         </blockquote>
       </div>
 
       <!-- FAQ Item 2 -->
       <div class="faq-item animate-fade-up delay-3">
         <blockquote class="text-justify">
-          <strong data-i18n="faqQ2">Q: Can I partner with your education team?</strong><br>
-          <span data-i18n="faqA2">A: Yes, we welcome partnerships for course development, educational projects, technology integration, and learning initiatives. You can register as a partner through our contact page.</span>
+          <strong data-i18n="faqQ2">Q: Can I host special events at your restaurant?</strong><br>
+          <span data-i18n="faqA2">A: Yes, we welcome special events including private parties, corporate dinners, weddings, and celebrations. You can book special events through our contact page or by calling us directly.</span>
         </blockquote>
       </div>
     </div>
@@ -1034,9 +1085,9 @@
 <section class="map-section section-padding">
   <div class="container">
     <div class="section-header">
-      <h2 data-i18n="mapTitle">Find Our Education Center</h2>
+      <h2 data-i18n="mapTitle">Find Our Restaurant Location</h2>
       <p data-i18n="mapText">
-        Visit our education center or connect with us in person. Our location is easily accessible for consultations, meetings, and educational collaborations.
+        Visit our restaurant or connect with us in person. Our location is easily accessible for dining, meetings, and special events.
       </p>
     </div>
 
@@ -1085,168 +1136,101 @@
 </style>
 
 
-     <!-- Footer -->
-     <!-- Footer -->
-<footer class="site-footer">
-  <div class="footer-wrapper">
-    <div class="footer-grid">
+ <!-- Footer section -->
 
-      <!-- Brand & About -->
-      <div class="footer-block footer-brand footer-block1">
-        <div class="footer-logo">
-          <img src="assets/images/stackly_logo_transparent.png" alt="logo">
+
+     <!-- AI Footer -->
+     <footer class="ai-footer bg-gray-900 py-12 md:py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Main Footer Content -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mb-12">
+          
+          <!-- Brand & About -->
+          <div class="lg:col-span-1 pr-0 md:pr-4 lg:pr-6">
+            <div class="mb-6">
+              <img src="assets/images/stackly_logo_transparent.png" alt="Stackly AI Logo" class="h-12 w-auto">
+            </div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-6 text-justify" data-i18n="footer_about">
+              Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.
+            </p>
+            <div class="flex space-x-4">
+              <a href="https://www.facebook.com/" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                <i class="fab fa-facebook text-white text-sm"></i>
+              </a>
+              <a href="https://twitter.com/" class="w-10 h-10 bg-sky-500 rounded-full flex items-center justify-center hover:bg-sky-600 transition-colors">
+                <i class="fab fa-twitter text-white text-sm"></i>
+              </a>
+              <a href="https://www.linkedin.com/" class="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center hover:bg-blue-800 transition-colors">
+                <i class="fab fa-linkedin text-white text-sm"></i>
+              </a>
+              <a href="https://www.instagram.com/" class="w-10 h-10 bg-gradient-to-br from-yellow-400 via-red-500 to-purple-600 rounded-full flex items-center justify-center hover:from-yellow-500 hover:via-red-600 hover:to-purple-700 transition-all">
+                <i class="fab fa-instagram text-white text-sm"></i>
+              </a>
+            </div>
+          </div>
+  
+          <!-- Quick Links -->
+          <div class="pl-0 md:pl-8 lg:pl-32">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_quicklinks">Quick Links</h4>
+            <ul class="space-y-3">
+              <li><a href="home.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home">Home</a></li>
+              <li><a href="home2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home2">Home 2</a></li>
+              <li><a href="about.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_aboutus">About Us</a></li>
+              <li><a href="services.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_services">Services</a></li>
+              <li><a href="blog.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_blog">Blog</a></li>
+              <li><a href="contact.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_contact">Contact</a></li>
+            </ul>
+          </div>
+  
+          <!-- Restaurant Services -->
+          <div class="pr-0 md:pl-6 lg:pl-20">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_services_title">Restaurant Services</h4>
+            <ul class="space-y-3">
+              <li><a href="service1.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service1">Fine Dining</a></li>
+              <li><a href="service2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service2">Catering</a></li>
+              <li><a href="service3.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service3">Private Events</a></li>
+              <li><a href="service4.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service4">Takeout</a></li>
+              <li><a href="service5.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service5">Delivery</a></li>
+              <li><a href="service6.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service6">Special Menus</a></li>
+            </ul>
+          </div>
+  
+          <!-- Contact Info -->
+          <div class="pr-0 md:pl-8 lg:pl-24">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_contactinfo">Contact Info</h4>
+            <ul class="space-y-4">
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-envelope text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_email">contact@stackly.in</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-phone text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_phone">+1 (555) 123-4567</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-map-marker-alt text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_location">123 Hyderabad, India</span>
+              </li>
+            </ul>
+          </div>
         </div>
-
-        <p style="text-align: justify;" data-i18n="footer_about">
-          Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.
-        </p>
-
-        <div class="social-links">
-          <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
-          <a href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
-          <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
-          <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+  
+  
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-700 pt-8">
+          <div class="text-center">
+            <p class="text-gray-400 text-sm" data-i18n="footer_rights">&copy; 2025 Stackly Restaurant. All rights reserved.</p>
+          </div>
         </div>
       </div>
-
-      <!-- Quick Links -->
-      <div class="footer-block footer-block2">
-        <h4 data-i18n="footer_quicklinks">Quick Links</h4>
-        <ul>
-          <li><a href="home.html"><span data-i18n="footer_home">Home</span></a></li>
-          <li><a href="home2.html"><span data-i18n="footer_home2">Home 2</span></a></li>
-          <li><a href="about.html"><span data-i18n="footer_aboutus">About Us</span></a></li>
-          <li><a href="services.html"><span data-i18n="footer_services">Services</span></a></li>
-          <li><a href="blog.html"><span data-i18n="footer_blog">Blog</span></a></li>
-          <li><a href="contact.html"><span data-i18n="footer_contact">Contact</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Services -->
-      <div class="footer-block footer-block3">
-        <h4 data-i18n="footer_services_title">Services</h4>
-        <ul>
-          <li><a href="service1.html"><span data-i18n="footer_service1">Programming & Development</span></a></li>
-          <li><a href="service2.html"><span data-i18n="footer_service2">Data Science & Analytics</span></a></li>
-          <li><a href="service3.html"><span data-i18n="footer_service3">Digital Marketing</span></a></li>
-          <li><a href="service4.html"><span data-i18n="footer_service4">Business & Entrepreneurship</span></a></li>
-          <li><a href="service5.html"><span data-i18n="footer_service5">Cloud Computing & DevOps</span></a></li>
-          <li><a href="service6.html"><span data-i18n="footer_service6">Career Development & Soft Skills</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="footer-block footer-block4">
-        <h4 data-i18n="footer_contactinfo">Contact Info</h4>
-        <ul>
-          <li><i class="fas fa-envelope"></i> <span data-i18n="footer_email">contact@stackly.in</span></li>
-          <li><i class="fas fa-phone"></i> <span data-i18n="footer_phone">+1 (555) 123-4567</span></li>
-          <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_location">123 Hyderabad, India</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Bottom -->
-    <div class="footer-bottom-bar">
-      <p data-i18n="footer_rights">&copy; 2025 Stackly. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
-
-
-<!-- Styles -->
-<style>
-.site-footer {
-  background: #0a0a0a;
-  color: #fff;
-  padding: 50px 20px 20px;
-  font-family: Arial, sans-serif;
-}
-
-.footer-wrapper {
-  max-width: 1200px; /* keeps equal left-right padding */
-  margin: 0 auto;
-  padding: 0 20px;
-}
-.footer-block2 {
-  padding-inline-start: 100px;  /* works for both ltr & rtl */
-}
-
-.footer-block3 {
-  padding-inline-start: 80px;  /* works for both ltr & rtl */
-}
-
-.footer-block4 {
-  padding-inline-start: 60px;  /* works for both ltr & rtl */
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 40px;
-  margin-bottom: 30px;
-}
-
-
-.footer-block h4 {
-  font-size: 1.2rem;
-  margin-bottom: 15px;
-  color: #f4f4f4;
-}
-
-.footer-block ul {
-  list-style: none;
-  padding: 0;
-}
-
-.footer-block ul li {
-  margin-bottom: 10px;
-  color: #ddd;
-}
-
-.footer-block ul li a {
-  color: #ddd;
-  text-decoration: none;
-  transition: color 0.3s;
-}
-
-.footer-block ul li a:hover {
-  color: #a68e4c;
-}
-
-.footer-bottom-bar {
-  text-align: center;
-  border-top: 1px solid rgba(255,255,255,0.1);
-  padding-top: 15px;
-  font-size: 0.9rem;
-  color: #bbb;
-}
-
-/* Responsive */
-@media (max-width: 900px) {
-  .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-  }
-}
-
-@media (max-width: 600px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    text-align: left;
-  }
-  .footer-block2{
-      padding-left: 0px;
-  }
-  .footer-block3{
-      padding-left: 0px;
-  }
-
-    .footer-block4{
-      padding-left: 0px;
-    }
-}
-</style>
+    </footer>
+  
 
 
 
@@ -1274,7 +1258,8 @@ const translations = {
     "contact": "Contact",
     "logout": "Logout",
 
-     "footer_about": "Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.",
+      // Footer translations
+    "footer_about": "Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.",
     "footer_quicklinks": "Quick Links",
     "footer_home": "Home",
     "footer_home2": "Home 2",
@@ -1282,20 +1267,20 @@ const translations = {
     "footer_services": "Services",
     "footer_blog": "Blog",
     "footer_contact": "Contact",
-    "footer_services_title": "Services",
-    "footer_service1": "Programming & Development",
-    "footer_service2": "Data Science & Analytics",
-    "footer_service3": "Digital Marketing",
-    "footer_service4": "Business & Entrepreneurship",
-    "footer_service5": "Cloud Computing & DevOps",
-    "footer_service6": "Career Development & Soft Skills",
+    "footer_services_title": "Restaurant Services",
+    "footer_service1": "Fine Dining",
+    "footer_service2": "Catering",
+    "footer_service3": "Private Events",
+    "footer_service4": "Takeout",
+    "footer_service5": "Delivery",
+    "footer_service6": "Special Menus",
     "footer_contactinfo": "Contact Info",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 Hyderabad, India",
-    "footer_rights": "© 2025 Stackly. All rights reserved.",
+    "footer_rights": "© 2025 Stackly Restaurant. All rights reserved.",
   
-     "contactTitle": "Contact Our Education Experts",
+    "contactTitle": "Contact Our Restaurant Team",
     "labelName": "Full Name",
     "phName": "Enter your full name",
     "labelEmail": "Email Address",
@@ -1305,55 +1290,57 @@ const translations = {
     "labelMessage": "Your Message",
     "phMessage": "Type your message here",
     "btnSend": "Send Message",
-    "letsTalk": "Let's Discuss Your Learning Goals",
-    "contactIntro": "Ready to transform your career with quality education? Our expert team is ready to help. Fill out the form below and we'll respond within 24 hours with personalized learning solutions.",
-    "multiConnect": "Multiple Ways to Connect with Our Education Team",
-    "multiPara": "We provide several easy and reliable ways for you to connect with our education experts team:",
-    "emailSupportDesc": "Quick responses for course inquiries and enrollment",
-    "phoneConsultDesc": "Direct access to education experts during business hours",
-    "officeVisitDesc": "In-person meetings for comprehensive career guidance",
-    "supportSummary": "We're here to offer professional support for course enrollment, career guidance, and partnership opportunities.",
+    "formSectionTitle": "Get Started with Our Restaurant Services",
+    "formSectionSubtitle": "Ready to experience exceptional dining? Contact our restaurant team today for personalized service.",
+    "letsTalk": "Let's Discuss Your Dining Experience Goals",
+    "contactIntro": "Ready to experience exceptional dining with our restaurant? Our expert team is ready to help. Fill out the form below and we'll respond within 24 hours with personalized dining solutions.",
+    "multiConnect": "Multiple Ways to Connect with Our Restaurant Team",
+    "multiPara": "We provide several easy and reliable ways for you to connect with our restaurant team:",
+    "emailSupportDesc": "Quick responses for dining inquiries and reservations",
+    "phoneConsultDesc": "Direct access to restaurant staff during business hours",
+    "officeVisitDesc": "In-person dining experiences and comprehensive service guidance",
+    "supportSummary": "We're here to offer professional support for dining experiences, menu guidance, and special event planning.",
     "whatWeHelpWith": "What we help with:",
-    "courseInfo": "Course information and enrollment",
-    "careerGuidance": "Career guidance and planning",
-    "academicSupport": "Academic support and resources",
+    "courseInfo": "Menu selection and dining recommendations",
+    "careerGuidance": "Reservation assistance and special requests",
+    "academicSupport": "Event planning and catering services",
     "responseTime": "Response time:",
     "within24Hours": "Within 24 hours",
     "availableFor": "Available for:",
-    "courseConsultations": "Course consultations and enrollment",
-    "partnershipOpportunities": "Partnership opportunities",
+    "courseConsultations": "Dining consultations and reservations",
+    "partnershipOpportunities": "Special event planning",
     "hours": "Hours:",
     "businessHours": "Business hours (9 AM - 6 PM)",
     "whatYouCanDo": "What you can do:",
-    "meetTeam": "Meet our education team in person",
-    "exploreCourses": "Explore comprehensive course offerings",
-    "careerTransformation": "Get personalized career transformation guidance",
+    "meetTeam": "Meet our restaurant team in person",
+    "exploreCourses": "Explore our comprehensive menu offerings",
+    "careerTransformation": "Get personalized dining experience guidance",
     "openTo": "Open to:",
-    "studentsProfessionals": "Students, professionals, and partners",
-    "emailSupport": "Education Support",
+    "studentsProfessionals": "Guests, families, and special events",
+    "emailSupport": "Restaurant Support",
     "emailText": "Write to us for any questions about courses, enrollment, or career guidance. Our education support team responds promptly with guidance and resources to help you achieve your learning goals and career success.",
-    "phoneConsult": "Education Consultation Hotline",
+    "phoneConsult": "Restaurant Consultation Hotline",
     "phoneText": "Call us directly to learn more about our courses, career guidance services, or partnership opportunities. Our education experts are available during business hours to provide personalized consultation and academic guidance.",
-    "officeLocation": "Education Center",
+    "officeLocation": "Restaurant Location",
     "officeText": "Visit our education center to meet the team, learn more about our comprehensive courses, and explore ways you can transform your career. We welcome students, professionals, and partners to join us in driving educational advancement.",
-    "businessHours": "Education Support Hours & Availability",
-    "hoursText": "Our education experts team is here to guide students, professionals, and partners. You can reach us during the following hours, and we are always ready to support urgent learning needs and academic assistance.",
+    "businessHours": "Restaurant Support Hours & Availability",
+    "hoursText": "Our restaurant team is here to serve guests, families, and special events. You can reach us during the following hours, and we are always ready to support urgent dining needs and special requests.",
     "monFri": "Mon-Fri",
     "monFriHours": "9:00 AM - 5:00 PM",
     "saturday": "Saturday",
     "satHours": "10:00 AM - 2:00 PM",
     "emergency": "24/7",
-    "emergencyText": "Emergency Education Support",
+    "emergencyText": "Emergency Restaurant Support",
     "responseTime": "< 24 Hours",
     "responseLabel": "Average Response Time",
     "faqTitle": "Frequently Asked Questions",
-    "faqIntro": "Find quick answers to common questions about our courses, educational programs, and support services. This FAQ section covers the key details to help you get started and transform your career.",
-    "faqQ1": "Q: How can I get started with your courses?",
-    "faqA1": "A: You can get started online through our website, by scheduling a consultation, or in person at our education center. All our courses are designed to transform your career and drive professional growth.",
-    "faqQ2": "Q: Can I partner with your education team?",
-    "faqA2": "A: Yes, we welcome partnerships for course development, educational projects, technology integration, and learning initiatives. You can register as a partner through our contact page.",
-    "mapTitle": "Find Our Education Center",
-    "mapText": "Visit our education center or connect with us in person. Our location is easily accessible for consultations, meetings, and educational collaborations.",
+    "faqIntro": "Find quick answers to common questions about our restaurant, dining services, and support. This FAQ section covers the key details to help you get started and enjoy an exceptional dining experience.",
+    "faqQ1": "Q: How can I make a reservation at your restaurant?",
+    "faqA1": "A: You can make reservations online through our website, by calling our hotline, or in person at our restaurant. All our dining experiences are designed to provide exceptional service and memorable moments.",
+    "faqQ2": "Q: Can I host special events at your restaurant?",
+    "faqA2": "A: Yes, we welcome special events including private parties, corporate dinners, weddings, and celebrations. You can book special events through our contact page or by calling us directly.",
+    "mapTitle": "Find Our Restaurant Location",
+    "mapText": "Visit our restaurant or connect with us in person. Our location is easily accessible for dining, meetings, and special events.",
    
   },
   ar: {
@@ -1377,28 +1364,29 @@ const translations = {
     "contact": "اتصل بنا",
     "logout": "تسجيل الخروج",
 
-    "footer_about": "منصة أدوات الذكاء الاصطناعي الرائدة، تمكّن الشركات من خلال التعلم الآلي والأتمتة والتحليلات التنبؤية والحلول الذكية لدفع الابتكار والنمو.",
+    // Footer translations
+    "footer_about": "تقديم تجارب طعام استثنائية بمكونات طازجة ومطبخ مبتكر وضيافة دافئة ولحظات لا تُنسى. تمكين الضيوف للاستمتاع بالنكهات الأصيلة وخلق ذكريات دائمة مع العائلة والأصدقاء.",
     "footer_quicklinks": "روابط سريعة",
     "footer_home": "الرئيسية",
-    "footer_home2": "الصفحة الرئيسية 2",
+    "footer_home2": "الرئيسية 2",
     "footer_aboutus": "معلومات عنا",
     "footer_services": "الخدمات",
-    "footer_blog": "مدونة",
+    "footer_blog": "المدونة",
     "footer_contact": "اتصل بنا",
-    "footer_services_title": "الخدمات",
-    "footer_service1": "البرمجة والتطوير",
-    "footer_service2": "علم البيانات والتحليلات",
-    "footer_service3": "التسويق الرقمي",
-    "footer_service4": "الأعمال والريادة",
-    "footer_service5": "الحوسبة السحابية وعمليات التطوير",
-    "footer_service6": "تطوير المسار المهني والمهارات الشخصية",
+    "footer_services_title": "خدمات المطعم",
+    "footer_service1": "طعام راقي",
+    "footer_service2": "تقديم الطعام",
+    "footer_service3": "مناسبات خاصة",
+    "footer_service4": "طلب خارجي",
+    "footer_service5": "توصيل",
+    "footer_service6": "قوائم خاصة",
     "footer_contactinfo": "معلومات الاتصال",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 حيدر أباد، الهند",
-    "footer_rights": "© 2025 Stackly. جميع الحقوق محفوظة.",
+    "footer_rights": "© 2025 مطعم Stackly. جميع الحقوق محفوظة.",
   
-    "contactTitle": "اتصل بخبراء التعليم لدينا",
+    "contactTitle": "اتصل بفريق مطعمنا",
     "labelName": "الاسم الكامل",
     "phName": "أدخل اسمك الكامل",
     "labelEmail": "عنوان البريد الإلكتروني",
@@ -1408,55 +1396,57 @@ const translations = {
     "labelMessage": "رسالتك",
     "phMessage": "اكتب رسالتك هنا",
     "btnSend": "إرسال الرسالة",
-    "letsTalk": "دعونا نناقش أهدافك التعليمية",
-    "contactIntro": "هل أنت مستعد لتحويل مسيرتك المهنية بتعليم جيد؟ فريق الخبراء لدينا جاهز لمساعدتك. املأ النموذج أدناه وسنرد خلال 24 ساعة بحلول تعليمية مخصصة.",
-    "multiConnect": "طرق متعددة للتواصل مع فريق التعليم لدينا",
-    "multiPara": "نحن نوفر عدة طرق سهلة وموثوقة للتواصل مع فريق خبراء التعليم لدينا:",
-    "emailSupportDesc": "استجابات سريعة لاستفسارات الدورات والتسجيل",
-    "phoneConsultDesc": "وصول مباشر لخبراء التعليم خلال ساعات العمل",
-    "officeVisitDesc": "اجتماعات شخصية للإرشاد المهني الشامل",
-    "supportSummary": "نحن هنا لتقديم الدعم المهني لتسجيل الدورات، والإرشاد المهني، وفرص الشراكة.",
+    "formSectionTitle": "ابدأ مع خدمات مطعمنا",
+    "formSectionSubtitle": "مستعد لتجربة طعام استثنائي؟ تواصل مع فريق مطعمنا اليوم للحصول على خدمة مخصصة.",
+    "letsTalk": "دعونا نناقش أهداف تجربة الطعام لديك",
+    "contactIntro": "هل أنت مستعد لتجربة طعام استثنائي في مطعمنا؟ فريق الخبراء لدينا جاهز لمساعدتك. املأ النموذج أدناه وسنرد خلال 24 ساعة بحلول طعام مخصصة.",
+    "multiConnect": "طرق متعددة للتواصل مع فريق مطعمنا",
+    "multiPara": "نحن نوفر عدة طرق سهلة وموثوقة للتواصل مع فريق مطعمنا:",
+    "emailSupportDesc": "استجابات سريعة لاستفسارات الطعام والحجوزات",
+    "phoneConsultDesc": "وصول مباشر لموظفي المطعم خلال ساعات العمل",
+    "officeVisitDesc": "تجارب طعام شخصية وإرشاد شامل للخدمة",
+    "supportSummary": "نحن هنا لتقديم الدعم المهني لتجارب الطعام وإرشاد القوائم وتخطيط المناسبات الخاصة.",
     "whatWeHelpWith": "ما نساعد فيه:",
-    "courseInfo": "معلومات الدورات والتسجيل",
-    "careerGuidance": "الإرشاد المهني والتخطيط",
-    "academicSupport": "الدعم الأكاديمي والموارد",
+    "courseInfo": "اختيار القوائم وتوصيات الطعام",
+    "careerGuidance": "مساعدة الحجوزات والطلبات الخاصة",
+    "academicSupport": "تخطيط المناسبات وخدمات تقديم الطعام",
     "responseTime": "وقت الاستجابة:",
     "within24Hours": "خلال 24 ساعة",
     "availableFor": "متاح لـ:",
-    "courseConsultations": "استشارات الدورات والتسجيل",
-    "partnershipOpportunities": "فرص الشراكة",
+    "courseConsultations": "استشارات الطعام والحجوزات",
+    "partnershipOpportunities": "تخطيط المناسبات الخاصة",
     "hours": "الساعات:",
     "businessHours": "ساعات العمل (9 صباحاً - 6 مساءً)",
     "whatYouCanDo": "ما يمكنك فعله:",
-    "meetTeam": "مقابلة فريق التعليم لدينا شخصياً",
-    "exploreCourses": "استكشاف عروض الدورات الشاملة",
-    "careerTransformation": "الحصول على إرشاد شخصي لتحويل المسار المهني",
+    "meetTeam": "مقابلة فريق مطعمنا شخصياً",
+    "exploreCourses": "استكشاف عروض قوائمنا الشاملة",
+    "careerTransformation": "الحصول على إرشاد شخصي لتجربة الطعام",
     "openTo": "مفتوح لـ:",
-    "studentsProfessionals": "الطلاب والمهنيين والشركاء",
-    "emailSupport": "دعم التعليم",
+    "studentsProfessionals": "الضيوف والعائلات والمناسبات الخاصة",
+    "emailSupport": "دعم المطعم",
     "emailText": "اكتب إلينا لأي استفسارات حول الدورات أو التسجيل أو التوجيه المهني. يستجيب فريق دعم التعليم لدينا بسرعة بتوجيهات وموارد لمساعدتك على تحقيق أهدافك التعليمية والنجاح المهني.",
-    "phoneConsult": "خط استشارة التعليم",
+    "phoneConsult": "خط استشارة المطعم",
     "phoneText": "اتصل بنا مباشرة للتعرف أكثر على دوراتنا أو خدمات التوجيه المهني أو فرص الشراكة. خبراء التعليم لدينا متاحون خلال ساعات العمل لتقديم استشارة شخصية وإرشاد أكاديمي.",
-    "officeLocation": "مركز التعليم",
+    "officeLocation": "موقع المطعم",
     "officeText": "قم بزيارة مركز التعليم لدينا لمقابلة الفريق والتعرف أكثر على دوراتنا الشاملة واستكشاف طرق تحويل مسيرتك المهنية. نحن نرحب بالطلاب والمهنيين والشركاء للانضمام إلينا في دفع التقدم التعليمي.",
-    "businessHours": "ساعات دعم التعليم والتوفر",
-    "hoursText": "فريق خبراء التعليم لدينا هنا لإرشاد الطلاب والمهنيين والشركاء. يمكنك التواصل معنا خلال الساعات التالية، ونحن دائماً مستعدون لدعم احتياجات التعلم العاجلة والمساعدة الأكاديمية.",
+    "businessHours": "ساعات دعم المطعم والتوفر",
+    "hoursText": "فريق مطعمنا هنا لخدمة الضيوف والعائلات والمناسبات الخاصة. يمكنك التواصل معنا خلال الساعات التالية، ونحن دائماً مستعدون لدعم احتياجات الطعام العاجلة والطلبات الخاصة.",
     "monFri": "من الاثنين إلى الجمعة",
     "monFriHours": "9:00 ص - 5:00 م",
     "saturday": "السبت",
     "satHours": "10:00 ص - 2:00 م",
     "emergency": "24/7",
-    "emergencyText": "دعم تعليمي طارئ",
+    "emergencyText": "دعم المطعم الطارئ",
     "responseTime": "< 24 ساعة",
     "responseLabel": "متوسط وقت الاستجابة",
     "faqTitle": "الأسئلة الشائعة",
-    "faqIntro": "اعثر على إجابات سريعة للأسئلة الشائعة حول دوراتنا، البرامج التعليمية، وخدمات الدعم. يغطي قسم الأسئلة الشائعة التفاصيل الأساسية لمساعدتك على البدء وتحويل مسيرتك المهنية.",
-    "faqQ1": "س: كيف يمكنني البدء بدوراتكم؟",
-    "faqA1": "ج: يمكنك البدء عبر الإنترنت من خلال موقعنا الإلكتروني، عن طريق جدولة استشارة، أو شخصيًا في مركز التعليم لدينا. جميع دوراتنا مصممة لتحويل مسيرتك المهنية ودفع النمو المهني.",
-    "faqQ2": "س: هل يمكنني الشراكة مع فريق التعليم لديكم؟",
-    "faqA2": "ج: نعم، نحن نرحب بالشراكات لتطوير الدورات، المشاريع التعليمية، تكامل التكنولوجيا، ومبادرات التعلم. يمكنك التسجيل كشريك من خلال صفحة الاتصال الخاصة بنا.",
-    "mapTitle": "اعثر على مركز التعليم لدينا",
-    "mapText": "قم بزيارة مركز التعليم لدينا أو تواصل معنا شخصيًا. موقعنا يسهل الوصول إليه للاستشارات والاجتماعات والتعاون التعليمي.",
+    "faqIntro": "اعثر على إجابات سريعة للأسئلة الشائعة حول مطعمنا وخدمات الطعام والدعم. يغطي قسم الأسئلة الشائعة التفاصيل الأساسية لمساعدتك على البدء والاستمتاع بتجربة طعام استثنائية.",
+    "faqQ1": "س: كيف يمكنني حجز طاولة في مطعمكم؟",
+    "faqA1": "ج: يمكنك حجز طاولة عبر الإنترنت من خلال موقعنا الإلكتروني، عن طريق الاتصال بخطنا الساخن، أو شخصيًا في مطعمنا. جميع تجارب الطعام مصممة لتقديم خدمة استثنائية ولحظات لا تُنسى.",
+    "faqQ2": "س: هل يمكنني تنظيم مناسبات خاصة في مطعمكم؟",
+    "faqA2": "ج: نعم، نحن نرحب بالمناسبات الخاصة بما في ذلك الحفلات الخاصة والعشاء المؤسسي والأعراس والاحتفالات. يمكنك حجز المناسبات الخاصة من خلال صفحة الاتصال أو بالاتصال بنا مباشرة.",
+    "mapTitle": "اعثر على موقع مطعمنا",
+    "mapText": "قم بزيارة مطعمنا أو تواصل معنا شخصيًا. موقعنا يسهل الوصول إليه للطعام والاجتماعات والمناسبات الخاصة.",
 
 
      },
@@ -1481,7 +1471,8 @@ const translations = {
     "contact": "צור קשר",
     "logout": "התנתק",
 
-    "footer_about": "פלטפורמת כלי בינה מלאכותית מובילה, המעצימה עסקים באמצעות למידת מכונה, אוטומציה, אנליטיקה חיזויית ופתרונות חכמים לקדם חדשנות וצמיחה.",
+   // Footer translations
+   "footer_about": "מספקים חוויות אוכל יוצאות דופן עם מרכיבים טריים, מטבח חדשני, אירוח חם ורגעים בלתי נשכחים. מעצימים אורחים ליהנות מטעמים אותנטיים וליצור זיכרונות מתמשכים עם משפחה וחברים.",
     "footer_quicklinks": "קישורים מהירים",
     "footer_home": "בית",
     "footer_home2": "בית 2",
@@ -1489,20 +1480,20 @@ const translations = {
     "footer_services": "שירותים",
     "footer_blog": "בלוג",
     "footer_contact": "צור קשר",
-    "footer_services_title": "שירותים",
-    "footer_service1": "תכנות ופיתוח",
-    "footer_service2": "מדעי הנתונים ואנליטיקה",
-    "footer_service3": "שיווק דיגיטלי",
-    "footer_service4": "עסקים ויזמות",
-    "footer_service5": "מחשוב ענן ו‑DevOps",
-    "footer_service6": "פיתוח קריירה ומיומנויות רכות",
+    "footer_services_title": "שירותי מסעדה",
+    "footer_service1": "אוכל משובח",
+    "footer_service2": "קייטרינג",
+    "footer_service3": "אירועים פרטיים",
+    "footer_service4": "משלוחים",
+    "footer_service5": "הזמנות חוץ",
+    "footer_service6": "תפריטים מיוחדים",
     "footer_contactinfo": "פרטי קשר",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 היידראבאד, הודו",
-    "footer_rights": "© 2025 Stackly. כל הזכויות שמורות.",
+    "footer_rights": "© 2025 מסעדת Stackly. כל הזכויות שמורות.",
 
-    "contactTitle": "צור קשר עם מומחי החינוך שלנו",
+    "contactTitle": "צור קשר עם צוות המסעדה שלנו",
     "labelName": "שם מלא",
     "phName": "הכנס את שמך המלא",
     "labelEmail": "כתובת אימייל",
@@ -1512,55 +1503,57 @@ const translations = {
     "labelMessage": "ההודעה שלך",
     "phMessage": "הקלד את ההודעה שלך כאן",
     "btnSend": "שלח הודעה",
-    "letsTalk": "בואו נדבר על יעדי הלמידה שלכם",
-    "contactIntro": "מוכן להפוך את הקריירה שלך עם חינוך איכותי? צוות המומחים שלנו מוכן לעזור. מלא את הטופס למטה ונחזור אליך תוך 24 שעות עם פתרונות למידה מותאמים אישית.",
-    "multiConnect": "מספר דרכים להתחבר עם צוות החינוך שלנו",
-    "multiPara": "אנו מספקים מספר דרכים נוחות ואמינות להתחבר עם צוות מומחי החינוך שלנו:",
-    "emailSupportDesc": "תגובות מהירות לשאלות על קורסים ורישום",
-    "phoneConsultDesc": "גישה ישירה למומחי חינוך בשעות העבודה",
-    "officeVisitDesc": "פגישות אישיות להכוונה מקצועית מקיפה",
-    "supportSummary": "אנחנו כאן כדי להציע תמיכה מקצועית לרישום לקורסים, הכוונה קריירה, והזדמנויות שותפות.",
+    "formSectionTitle": "התחל עם שירותי המסעדה שלנו",
+    "formSectionSubtitle": "מוכן לחוות אוכל יוצא דופן? צור קשר עם צוות המסעדה שלנו היום לקבלת שירות מותאם אישית.",
+    "letsTalk": "בואו נדבר על יעדי חווית האוכל שלכם",
+    "contactIntro": "מוכן לחוות אוכל יוצא דופן במסעדה שלנו? צוות המומחים שלנו מוכן לעזור. מלא את הטופס למטה ונחזור אליך תוך 24 שעות עם פתרונות אוכל מותאמים אישית.",
+    "multiConnect": "מספר דרכים להתחבר עם צוות המסעדה שלנו",
+    "multiPara": "אנו מספקים מספר דרכים נוחות ואמינות להתחבר עם צוות המסעדה שלנו:",
+    "emailSupportDesc": "תגובות מהירות לשאלות על אוכל והזמנות",
+    "phoneConsultDesc": "גישה ישירה לצוות המסעדה בשעות העבודה",
+    "officeVisitDesc": "חוויות אוכל אישיות והכוונה מקיפה לשירות",
+    "supportSummary": "אנחנו כאן כדי להציע תמיכה מקצועית לחוויות אוכל, הכוונה לתפריטים ותכנון אירועים מיוחדים.",
     "whatWeHelpWith": "במה אנחנו עוזרים:",
-    "courseInfo": "מידע על קורסים ורישום",
-    "careerGuidance": "הכוונה קריירה ותכנון",
-    "academicSupport": "תמיכה אקדמית ומשאבים",
+    "courseInfo": "בחירת תפריטים והמלצות אוכל",
+    "careerGuidance": "עזרה בהזמנות ובקשות מיוחדות",
+    "academicSupport": "תכנון אירועים ושירותי קייטרינג",
     "responseTime": "זמן תגובה:",
     "within24Hours": "תוך 24 שעות",
     "availableFor": "זמין עבור:",
-    "courseConsultations": "ייעוץ קורסים ורישום",
-    "partnershipOpportunities": "הזדמנויות שותפות",
+    "courseConsultations": "ייעוץ אוכל והזמנות",
+    "partnershipOpportunities": "תכנון אירועים מיוחדים",
     "hours": "שעות:",
     "businessHours": "שעות עבודה (9:00-18:00)",
     "whatYouCanDo": "מה אתם יכולים לעשות:",
-    "meetTeam": "פגישה אישית עם צוות החינוך שלנו",
-    "exploreCourses": "גילוי הצעות קורסים מקיפות",
-    "careerTransformation": "קבלת הכוונה אישית לשינוי קריירה",
+    "meetTeam": "פגישה אישית עם צוות המסעדה שלנו",
+    "exploreCourses": "גילוי הצעות התפריטים המקיפות שלנו",
+    "careerTransformation": "קבלת הכוונה אישית לחווית אוכל",
     "openTo": "פתוח עבור:",
-    "studentsProfessionals": "סטודנטים, אנשי מקצוע ושותפים",
-    "emailSupport": "תמיכה בחינוך",
+    "studentsProfessionals": "אורחים, משפחות ואירועים מיוחדים",
+    "emailSupport": "תמיכה במסעדה",
     "emailText": "כתוב לנו עבור כל שאלה על קורסים, הרשמה או הכוונה מקצועית. צוות התמיכה בחינוך שלנו מגיב במהירות עם הנחיות ומשאבים שיעזרו לך להשיג את יעדי הלמידה והצלחה מקצועית.",
-    "phoneConsult": "קו ייעוץ חינוך",
+    "phoneConsult": "קו ייעוץ מסעדה",
     "phoneText": "התקשר אלינו ישירות כדי ללמוד עוד על הקורסים שלנו, שירותי הכוונה מקצועית או הזדמנויות לשותפות. מומחי החינוך שלנו זמינים במהלך שעות העבודה כדי לספק ייעוץ אישי והנחיה אקדמית.",
-    "officeLocation": "מרכז חינוך",
+    "officeLocation": "מיקום המסעדה",
     "officeText": "בקר במרכז החינוך שלנו כדי להכיר את הצוות, ללמוד יותר על הקורסים המקיפים שלנו ולבחון דרכים בהן תוכל להפוך את הקריירה שלך. אנו מקבלים בברכה סטודנטים, מקצוענים ושותפים להצטרף אלינו לקידום התקדמות חינוכית.",
-    "businessHours": "שעות תמיכה בחינוך וזמינות",
-    "hoursText": "צוות מומחי החינוך שלנו כאן כדי להדריך סטודנטים, מקצוענים ושותפים. ניתן ליצור איתנו קשר במהלך השעות הבאות, ואנו תמיד מוכנים לתמוך בצרכים דחופים של למידה ובסיוע אקדמי.",
+    "businessHours": "שעות תמיכה במסעדה וזמינות",
+    "hoursText": "צוות המסעדה שלנו כאן כדי לשרת אורחים, משפחות ואירועים מיוחדים. ניתן ליצור איתנו קשר במהלך השעות הבאות, ואנו תמיד מוכנים לתמוך בצרכים דחופים של אוכל ובקשות מיוחדות.",
     "monFri": "ב'-ו'",
     "monFriHours": "9:00 - 17:00",
     "saturday": "שבת",
     "satHours": "10:00 - 14:00",
     "emergency": "24/7",
-    "emergencyText": "תמיכה חינוכית דחופה",
+    "emergencyText": "תמיכה דחופה במסעדה",
     "responseTime": "< 24 שעות",
     "responseLabel": "זמן תגובה ממוצע",
     "faqTitle": "שאלות נפוצות",
-    "faqIntro": "מצא תשובות מהירות לשאלות נפוצות על הקורסים שלנו, תוכניות חינוך ושירותי תמיכה. חלק זה מכסה את הפרטים המרכזיים שיעזרו לך להתחיל ולהפוך את הקריירה שלך.",
-    "faqQ1": "ש: איך אני יכול להתחיל עם הקורסים שלכם?",
-    "faqA1": "ת: ניתן להתחיל באופן מקוון דרך האתר שלנו, על ידי קביעת ייעוץ או באופן אישי במרכז החינוך שלנו. כל הקורסים שלנו מיועדים להפוך את הקריירה שלך ולקדם צמיחה מקצועית.",
-    "faqQ2": "ש: האם אני יכול להיות שותף עם צוות החינוך שלכם?",
-    "faqA2": "ת: כן, אנו מקבלים בברכה שותפויות לפיתוח קורסים, פרויקטי חינוך, אינטגרציה טכנולוגית ויוזמות למידה. ניתן להירשם כשותף דרך עמוד יצירת הקשר שלנו.",
-    "mapTitle": "מצא את מרכז החינוך שלנו",
-    "mapText": "בקר במרכז החינוך שלנו או התחבר איתנו באופן אישי. המיקום שלנו נגיש בקלות לייעוץ, פגישות ושיתופי פעולה חינוכיים.",
+    "faqIntro": "מצא תשובות מהירות לשאלות נפוצות על המסעדה שלנו, שירותי אוכל ותמיכה. חלק זה מכסה את הפרטים המרכזיים שיעזרו לך להתחיל וליהנות מחווית אוכל יוצאת דופן.",
+    "faqQ1": "ש: איך אני יכול להזמין שולחן במסעדה שלכם?",
+    "faqA1": "ת: ניתן להזמין שולחן באופן מקוון דרך האתר שלנו, על ידי התקשרות לקו החם שלנו או באופן אישי במסעדה שלנו. כל חוויות האוכל שלנו מיועדות לספק שירות יוצא דופן ורגעים בלתי נשכחים.",
+    "faqQ2": "ש: האם אני יכול לארח אירועים מיוחדים במסעדה שלכם?",
+    "faqA2": "ת: כן, אנו מקבלים בברכה אירועים מיוחדים כולל מסיבות פרטיות, ארוחות עסקיות, חתונות וחגיגות. ניתן להזמין אירועים מיוחדים דרך עמוד יצירת הקשר או על ידי התקשרות אלינו ישירות.",
+    "mapTitle": "מצא את מיקום המסעדה שלנו",
+    "mapText": "בקר במסעדה שלנו או התחבר איתנו באופן אישי. המיקום שלנו נגיש בקלות לאוכל, פגישות ואירועים מיוחדים.",
 
   
   }
@@ -1624,12 +1617,25 @@ body.dark-mode {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .header,
+/* Header Dark Mode */
+body.dark-mode .header {
+  background: rgba(35, 39, 47, 0.95) !important;
+  backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
 body.dark-mode .nav-menu,
 body.dark-mode .dropdown-menu,
 body.dark-mode .navigation {
-  background: #23272f !important;
+  background: transparent !important;
   color: #e0e0e0 !important;
+}
+
+body.dark-mode .dropdown-menu {
+  background: rgba(35, 39, 47, 0.95) !important;
+  backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
 }
 
 body.dark-mode .logo h2,
@@ -1638,14 +1644,60 @@ body.dark-mode .nav-item a {
   color: #e0e0e0 !important;
 }
 
+body.dark-mode .nav-link:hover,
+body.dark-mode .nav-item a:hover {
+  color: #00f7ff !important;
+}
+
+body.dark-mode .dropdown-menu li a:hover {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
 body.dark-mode .toggle-btn {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+  border: 1px solid rgba(0, 247, 255, 0.2) !important;
+  transition: all 0.3s ease !important;
+}
+
+body.dark-mode .toggle-btn:hover {
+  background: rgba(0, 247, 255, 0.2) !important;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.2) !important;
 }
 
 body.dark-mode .avatar-circle {
   background: #00f7ff !important;
   color: #181a20 !important;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.3) !important;
+}
+
+/* Mobile Menu Dark Mode */
+body.dark-mode .hamburger-menu {
+  background: rgba(35, 39, 47, 0.95) !important;
+  backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .hamburger-menu a {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .hamburger-menu a:hover {
+  color: #00f7ff !important;
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* Language Switcher Dark Mode */
+body.dark-mode .lang-switcher select {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #e0e0e0 !important;
+  border: 1px solid rgba(0, 247, 255, 0.2) !important;
+}
+
+body.dark-mode .lang-switcher select option {
+  background: #23272f !important;
+  color: #e0e0e0 !important;
 }
 
 
@@ -1654,7 +1706,7 @@ body.dark-mode .ai-glow,
 body.dark-mode .ai-hero-title,
 body.dark-mode .ai-hero-paragraph {
   color: #e0e0e0 !important;
-  text-shadow: none !important;
+  text-shadow: 0 0 1px #00f7ff, 0 0 1px #00f7ff, 0 0 1px #00f7ff, 0 0 1px #00f7ff !important;
 }
 
 body.dark-mode .fancy-contact-section,
@@ -1706,7 +1758,7 @@ body.dark-mode .contact-card-content strong {
   text-align: center;
   margin-bottom: 30px;
   font-size: 2.5rem;
-  color: #0b1945;
+  color: #16a34a;
 }
 
 .faq-content-full p {
@@ -1724,7 +1776,7 @@ body.dark-mode .contact-card-content strong {
   padding: 25px;
   background: #f8f9fa;
   border-radius: 12px;
-  border-left: 4px solid #667eea;
+  border-left: 4px solid #16a34a;
 }
 
 .faq-item blockquote {
@@ -1734,7 +1786,7 @@ body.dark-mode .contact-card-content strong {
 }
 
 .faq-item strong {
-  color: #0b1945;
+  color: #16a34a;
   font-size: 1.1rem;
   display: block;
   margin-bottom: 10px;
@@ -1776,11 +1828,24 @@ body.dark-mode .fancy-contact-form textarea::placeholder {
 body.dark-mode .fancy-contact-form button {
   background: #00f7ff !important;
   color: #181a20 !important;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.3) !important;
 }
 
 body.dark-mode .fancy-contact-form button:hover {
-  background: #181a20 !important;
+  background: #00d4e6 !important;
+  box-shadow: 0 6px 20px rgba(0, 247, 255, 0.4) !important;
+}
+
+body.dark-mode .form-section-header {
+  background: transparent !important;
+}
+
+body.dark-mode .form-section-title {
   color: #00f7ff !important;
+}
+
+body.dark-mode .form-section-subtitle {
+  color: #e0e0e0 !important;
 }
 
 body.dark-mode .features-section,
@@ -1889,15 +1954,49 @@ body.dark-mode .footer-bottom {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .footer-section h3,
-body.dark-mode .footer-section h4,
-body.dark-mode .footer-bottom p {
+/* Footer Dark Mode */
+body.dark-mode .ai-footer {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .ai-footer .bg-gray-900 {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .ai-footer .text-white {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-300 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-400 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-footer h4 {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-footer .text-white.text-lg.font-semibold {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-footer .text-green-400 {
   color: #00f7ff !important;
 }
 
-body.dark-mode .footer-section ul li,
-body.dark-mode .footer-section ul li a {
-  color: #e0e0e0 !important;
+body.dark-mode .ai-footer a {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer a:hover {
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-green-600 {
+  background: #00f7ff !important;
 }
 
 </style>

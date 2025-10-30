@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stackly - Education</title>
+    <title>Stackly - Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
@@ -13,12 +14,7 @@
     <div class="spinner"></div>
 </div>
 
-<div id="content" style="display:none;"></div>
-
-
 <!-- Sticky Header -->
-
-    
   <header class="header">
   <div class="container">
     <div class="nav-wrapper">
@@ -131,154 +127,523 @@
             </li>
           </ul>
         </div>
-      </div>
-      
+      </div>   
     </div>
   </div>
 </header>
 
 
-
 <!-- Section : 1 -->
 <section class="ai-hero-section">
   <video autoplay muted loop playsinline class="ai-hero-bg-video">
-    <source src="video/site53_b2.mp4" type="video/mp4">
+    <source src="video/site85_b2.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
 
   <div class="ai-hero-overlay">
     <div class="ai-hero-content">
-      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="hero_title">Data Science Career Path</h1>
+      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="hero_title">Culinary Trends & Food Innovation</h1>
     </div>
   </div>
 </section>
 
+
 <!-- Section : 2 -->
-<section class="ml-hero">
-  <div class="container">
-    <h1 data-i18n="intro_title">Building Your Future Through Data Science Skills</h1>
-    <p data-i18n="intro_para">
-      Data Science is a fundamental skill and a powerful pathway for breaking barriers in the modern job market. 
-      Yet millions of professionals are denied access to quality education due to expensive courses, 
-      lack of practical training, or outdated curriculum. 
-      <br><br>
-      Data Science Career Path ensures that learners receive the knowledge, 
-      skills, and opportunities they deserve. From providing comprehensive courses and hands-on projects 
-      to building real-world portfolios, we empower professionals to make smarter career moves, achieve more, 
-      and create competitive advantages for themselves and their future employers. 
-    </p>
+
+<!-- AI Implementation Blog Section -->
+<section class="ai-implementation-blog bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+      <!-- Blog Header -->
+      <div class="text-center mb-12">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="culinary_blog_badge">
+          <i class="fas fa-utensils mr-2"></i>
+          Culinary Innovation
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="culinary_blog_heading">
+          <span class="text-green-600" data-i18n="culinary_text_trends">Culinary Trends</span>
+          <span class="text-black" data-i18n="culinary_text_innovation">& Food Innovation</span>
+        </h2>
+        <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="culinary_blog_desc">
+          Discover the latest culinary trends and innovative food techniques that are revolutionizing the restaurant industry and transforming dining experiences.
+        </p>
+      </div>
+
+      <!-- Blog Content -->
+      <div class="prose prose-lg max-w-none">
+        <div class="space-y-8 text-gray-600 leading-relaxed">
+          <!-- Introduction -->
+          <div class="text-lg">
+            <p data-i18n="culinary_blog_intro">
+              The culinary world is experiencing an unprecedented revolution driven by innovative techniques, sustainable practices, and cutting-edge technology. Chefs and restaurateurs are pushing boundaries with molecular gastronomy, plant-based innovations, and immersive dining experiences that were once unimaginable. This comprehensive guide explores how culinary trends and food innovation are reshaping the restaurant industry and creating extraordinary dining experiences.
+            </p>
+          </div>
+
+          <!-- Main Content Sections -->
+          <div class="space-y-12">
+            <!-- Section 1: Molecular Gastronomy -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="culinary_molecular_title">
+                <span class="text-green-600" data-i18n="culinary_molecular_number">1. Molecular Gastronomy & Modern Techniques</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="culinary_molecular_content1">
+                  Molecular gastronomy is revolutionizing how we approach cooking, using scientific principles to create extraordinary textures, flavors, and presentations. Chefs are employing techniques like spherification, foams, and gels to transform familiar ingredients into completely new experiences that challenge diners' perceptions.
+                </p>
+                <p data-i18n="culinary_molecular_content2">
+                  These innovative techniques allow restaurants to create memorable, Instagram-worthy dishes that generate buzz and attract food enthusiasts. From liquid nitrogen ice cream to edible cocktails, molecular gastronomy is pushing the boundaries of what's possible in the kitchen.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 2: Plant-Based Innovation -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="culinary_plant_title">
+                <span class="text-green-600" data-i18n="culinary_plant_number">2. Plant-Based Innovation & Alternative Proteins</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="culinary_plant_content1">
+                  The plant-based revolution is transforming menus worldwide as chefs create innovative alternatives to traditional proteins. From mushroom-based steaks to jackfruit pulled pork, restaurants are developing creative plant-based dishes that appeal to both vegetarians and meat-eaters alike.
+                </p>
+                <p data-i18n="culinary_plant_content2">
+                  These innovations are driven by sustainability concerns, health consciousness, and the desire for new flavor experiences. Chefs are using fermentation, precision fermentation, and advanced processing techniques to create plant-based products that rival their animal-based counterparts in taste and texture.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 3: Fermentation & Preservation -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="culinary_fermentation_title">
+                <span class="text-green-600" data-i18n="culinary_fermentation_number">3. Fermentation & Ancient Preservation Techniques</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="culinary_fermentation_content1">
+                  Fermentation is experiencing a renaissance as chefs rediscover ancient preservation techniques and apply them to modern cuisine. From kimchi and kombucha to koji and miso, fermented foods are adding complex umami flavors and health benefits to contemporary dishes.
+                </p>
+                <p data-i18n="culinary_fermentation_content2">
+                  These traditional techniques are being elevated with modern understanding of microbiology, allowing chefs to create unique flavor profiles and extend the shelf life of ingredients naturally. Fermentation also supports sustainability by reducing food waste and creating new revenue streams from byproducts.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 4: Immersive Dining Experiences -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="culinary_immersive_title">
+                <span class="text-green-600" data-i18n="culinary_immersive_number">4. Immersive Dining Experiences & Technology</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="culinary_immersive_content1">
+                  Technology is transforming dining into multi-sensory experiences that engage all five senses. From projection mapping on plates to aroma diffusers and interactive tabletops, restaurants are creating immersive environments that tell stories and create lasting memories.
+                </p>
+                <p data-i18n="culinary_immersive_content2">
+                  Virtual and augmented reality are being integrated into dining experiences, allowing guests to explore the origins of their food or witness the cooking process in new ways. These innovations are particularly appealing to younger diners who value experiential dining over traditional service models.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 5: Sustainable Sourcing -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="culinary_sustainable_title">
+                <span class="text-green-600" data-i18n="culinary_sustainable_number">5. Sustainable Sourcing & Zero-Waste Cooking</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="culinary_sustainable_content1">
+                  Sustainability is driving culinary innovation as chefs embrace zero-waste cooking and sustainable sourcing practices. From nose-to-tail butchery to root-to-stem vegetable preparation, restaurants are finding creative ways to use every part of an ingredient.
+                </p>
+                <p data-i18n="culinary_sustainable_content2">
+                  Local sourcing, seasonal menus, and regenerative agriculture are becoming standard practices as diners demand transparency about their food's origin. Chefs are partnering with local farmers and foragers to create hyper-seasonal menus that celebrate regional ingredients and support local communities.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 6: Global Fusion Cuisine -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="culinary_fusion_title">
+                <span class="text-green-600" data-i18n="culinary_fusion_number">6. Global Fusion & Cross-Cultural Innovation</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="culinary_fusion_content1">
+                  Global fusion cuisine is reaching new heights as chefs blend techniques and ingredients from different cultures to create innovative dishes. This cross-cultural approach is breaking down culinary boundaries and creating entirely new flavor profiles that celebrate diversity.
+                </p>
+                <p data-i18n="culinary_fusion_content2">
+                  Chefs are traveling more than ever, bringing back techniques and ingredients to create authentic yet innovative dishes. This global exchange is fostering cultural understanding through food while pushing the boundaries of what's possible in the kitchen.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Conclusion -->
+          <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-2xl p-8 mt-12">
+            <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="culinary_conclusion_title">
+              <span data-i18n="culinary_conclusion_key_takeaways">Key Takeaways</span>
+            </h3>
+            <div class="space-y-4 text-lg text-gray-700">
+              <p data-i18n="culinary_conclusion_content1">
+                The culinary trends and food innovation revolution is fundamentally transforming how we approach dining and food preparation. By embracing molecular gastronomy, plant-based innovations, fermentation techniques, immersive experiences, sustainable practices, and global fusion, restaurants can create extraordinary dining experiences that captivate guests.
+              </p>
+              <p data-i18n="culinary_conclusion_content2">
+                Restaurants that successfully implement these culinary innovations gain significant competitive advantages through unique offerings, enhanced guest experiences, and sustainable operations. The future belongs to those who can harness the power of culinary innovation to transform ingredients into memorable experiences that drive restaurant success.
+              </p>
+            </div>
+          </div>
+
+          <!-- Article Meta -->
+          <div class="mt-12 pt-8 border-t border-gray-200">
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 text-sm text-gray-500">
+              <div class="flex items-center">
+                <i class="fas fa-calendar mr-2 text-green-600"></i>
+                <span data-i18n="culinary_published_date">Published: December 12, 2024</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-clock mr-2 text-green-600"></i>
+                <span data-i18n="culinary_read_time">15 min read</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-eye mr-2 text-green-600"></i>
+                <span data-i18n="culinary_views">12.5K views</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-user mr-2 text-green-600"></i>
+                <span data-i18n="culinary_author">By Culinary Innovation Team</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
   </div>
 </section>
 
 <!-- Section : 3 -->
-<section class="ml-intro">
-  <div class="container">
-    <h2 data-i18n="intro2_title">Introduction</h2>
-    <p style="text-align: justify;" data-i18n="intro2_para1">
-      Data Science is more than coding—it is the foundation for career success, professional growth, and innovation. 
-      Professionals who receive quality data science education are more likely to break free from career limitations, 
-      lead more successful careers, and contribute positively to technological advancement. However, millions still face 
-      barriers such as expensive courses, lack of practical training, and outdated learning materials. 
-    </p>
-    <p style="text-align: justify;" data-i18n="intro2_para2">
-      Our mission is to eliminate these barriers by providing comprehensive data science courses, 
-      hands-on projects, and access to industry-relevant skills. Through expert instruction, 
-      practical training, and inclusive learning environments, we are creating pathways where 
-      every learner can thrive and reach their full career potential. 
-    </p>
+
+<!-- AI Implementation Process Section -->
+<section class="ai-implementation-process bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="culinary_process_badge">
+        Innovation Process
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="culinary_process_title">
+        Our Culinary Innovation Process
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="culinary_process_desc">
+        We follow a proven methodology to successfully implement culinary innovations that transform your restaurant into a cutting-edge dining destination.
+      </p>
+    </div>
+
+    <!-- Process Steps -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      <!-- Step 1: Research -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-search text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="culinary_step1_title">Trend Research</h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_step1_desc">
+          Analyze current culinary trends and identify innovation opportunities for maximum guest impact.
+        </p>
+      </div>
+
+      <!-- Step 2: Design -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-drafting-compass text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="culinary_step2_title">Menu Innovation</h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_step2_desc">
+          Design innovative menu concepts tailored to your restaurant's concept and target audience.
+        </p>
+      </div>
+
+      <!-- Step 3: Development -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-cogs text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="culinary_step3_title">Technique Development</h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_step3_desc">
+          Develop and perfect innovative cooking techniques for optimal flavor and presentation.
+        </p>
+      </div>
+
+      <!-- Step 4: Implementation -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-rocket text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="culinary_step4_title">Culinary Launch</h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_step4_desc">
+          Launch innovative dishes with comprehensive training and continuous refinement.
+        </p>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- Section : 4 -->
-<section class="ml-applications">
-  <div class="container">
-    <h2 data-i18n="strategies_title">Key Pillars of Our Data Science Program</h2>
-    <div class="app-grid">
-      <div class="app-card">
-        <h3 data-i18n="strategy1_title">Programming Fundamentals</h3>
-        <p data-i18n="strategy1_para">Mastering Python, R, and SQL for data manipulation, analysis, and statistical modeling.</p>
+
+<!-- AI Benefits Section -->
+<section class="ai-benefits bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="culinary_benefits_badge">
+        Innovation Impact
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="culinary_benefits_title">
+        Key Benefits of Culinary Innovation
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="culinary_benefits_desc">
+        Discover the transformative benefits that culinary innovation brings to your restaurant.
+      </p>
+    </div>
+
+    <!-- Benefits Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+      <!-- Benefit 1 -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-utensils text-green-600 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="culinary_benefit1_title">
+          <span data-i18n="culinary_benefit1_innovation">Unique Dining Experiences</span>
+        </h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_benefit1_desc">
+          Create memorable, Instagram-worthy dishes that generate buzz and attract food enthusiasts.
+        </p>
       </div>
-      <div class="app-card">
-        <h3 data-i18n="strategy2_title">Machine Learning</h3>
-        <p data-i18n="strategy2_para">Learning supervised and unsupervised algorithms, model evaluation, and deployment strategies.</p>
+
+      <!-- Benefit 2 -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-leaf text-green-600 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="culinary_benefit2_title">
+          <span data-i18n="culinary_benefit2_sustainability">Sustainable Operations</span>
+        </h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_benefit2_desc">
+          Implement zero-waste cooking and sustainable sourcing for environmental responsibility.
+        </p>
       </div>
-      <div class="app-card">
-        <h3 data-i18n="strategy3_title">Data Visualization</h3>
-        <p data-i18n="strategy3_para">Creating compelling visualizations and dashboards using modern tools like Tableau and Power BI.</p>
-      </div>
-      <div class="app-card">
-        <h3 data-i18n="strategy4_title">Real-World Projects</h3>
-        <p data-i18n="strategy4_para">Building portfolio projects with real datasets to showcase skills to potential employers.</p>
+
+      <!-- Benefit 3 -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-star text-green-600 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="culinary_benefit3_title">Competitive Advantage</h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_benefit3_desc">
+          Stand out from competitors with innovative techniques and cutting-edge culinary concepts.
+        </p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Section : 5 -->
-<section class="ml-challenges">
-  <div class="container">
-    <div class="challenge-content">
-      <h2 data-i18n="challenges_title">Challenges in Building a Data Science Career</h2>
-      <p data-i18n="challenges_para1">
-        Despite growing demand, millions of professionals are still without proper data science skills. Expensive courses, outdated curriculum, 
-        lack of practical experience, and limited mentorship prevent them from accessing quality education. 
-        Many learners who start data science struggle due to overwhelming content, insufficient 
-        guidance, and lack of real-world projects. 
-      </p>
-      <p data-i18n="challenges_para2">
-        The education gap is another challenge—without access to modern learning platforms and industry-relevant training, aspiring 
-        data scientists are left behind. Addressing these obstacles requires comprehensive courses, practical 
-        training, and career support to ensure every learner's right to quality data science education is fulfilled. 
+
+<!-- AI Success Stories Section -->
+<section class="ai-success-stories bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="culinary_success_badge">
+        Innovation Success Stories
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="culinary_success_title">
+        Real-World Culinary Innovation Success Stories
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="culinary_success_desc">
+        See how restaurants have transformed their dining experiences with our culinary innovation expertise.
       </p>
     </div>
-    <div class="challenge-image">
-      <img src="https://i.pinimg.com/1200x/11/f6/51/11f651650c4c257c5c67cc0fbc34e6dd.jpg" 
-           alt="Data Science Career Challenges">
+
+    <!-- Success Stats -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Stat 1 -->
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="95">95%</div>
+        <h3 class="text-xl font-bold text-black mb-2" data-i18n="culinary_stat1_title">Guest Satisfaction</h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_stat1_desc">
+          Of guests rate innovative dining experiences as exceptional
+        </p>
+      </div>
+
+      <!-- Stat 2 -->
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="50">50+</div>
+        <h3 class="text-xl font-bold text-black mb-2" data-i18n="culinary_stat2_title">Restaurants Transformed</h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_stat2_desc">
+          Successful culinary innovation implementations across various cuisines
+        </p>
+      </div>
+
+      <!-- Stat 3 -->
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="3">3x</div>
+        <h3 class="text-xl font-bold text-black mb-2" data-i18n="culinary_stat3_title">Revenue Growth</h3>
+        <p class="text-gray-600 text-sm" data-i18n="culinary_stat3_desc">
+          Average increase in revenue for restaurants implementing culinary innovations
+        </p>
+      </div>
     </div>
   </div>
 </section>
+
+
 
 <!-- Section : 6 -->
-<section class="ml-trends">
-  <div class="container">
-    <h2 data-i18n="list_title">Our Approach to Data Science Career Development</h2>
-    <ul>
-      <li data-i18n="list_item1">Providing comprehensive data science courses and career support to aspiring professionals.</li>
-      <li data-i18n="list_item2">Equipping learners with programming skills, machine learning tools, and real-world project experience.</li>
-      <li data-i18n="list_item3">Training data scientists to deliver impactful insights and build successful careers.</li>
-      <li data-i18n="list_item4">Supplying learning resources, portfolio projects, and career guidance to students in need.</li>
-      <li data-i18n="list_item5">Creating awareness campaigns to promote the importance of data science skills for career success.</li>
-    </ul>
-  </div>
-</section>
 
-<!-- Section : 7 -->
-<section class="ml-future">
-  <div class="container">
-    <h2 data-i18n="future_title">The Road Ahead for Data Science Careers</h2>
-    <p style="text-align: justify;" data-i18n="future_para1">
-      The future of data science careers depends on quality education. By expanding comprehensive courses, 
-      building more practical training programs, and investing in career support, we can ensure no learner is left behind. 
-      Bridging the gap between skilled and unskilled professionals is crucial for career equality. 
-    </p>
-    <p style="text-align: justify;" data-i18n="future_para2">
-      With your support, we can create sustainable solutions—empowering learners with the skills 
-      and knowledge they need to build successful careers. Together, we can build a future where 
-      data science education is not a privilege, but a universal opportunity for every professional. 
-    </p>
-  </div>
-</section>
-
-<!-- Section : 8 -->
-<section class="contact-banner section-padding">
-    <div class="container">
-        <div class="contact-banner-content">
-          <h2 data-i18n="contact_title">Start Your Data Science Career Today</h2>
-          <p data-i18n="contact_para">Your commitment can transform your career. Join us in making data science education accessible for every professional, everywhere.</p>
-          <a href="contact.html" class="btn btn-primary" data-i18n="contact_btn">Enroll Now</a>
+<!-- AI Contact Banner Section -->
+<section class="ai-contact-banner bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-3xl p-8 md:p-12 lg:p-16 text-center">
+      <div class="max-w-4xl mx-auto">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="culinary_contact_badge">
+          Ready to Transform Your Menu?
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="culinary_contact_heading">
+          Start Your Culinary Innovation Journey
+        </h2>
+        <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-i18n="culinary_contact_desc">
+          Join us in our mission to transform restaurants with culinary innovation expertise and cutting-edge food solutions. Together, we can ensure no restaurant is left behind in the culinary revolution.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors" data-i18n="culinary_contact_btn">
+            <i class="fas fa-utensils mr-2"></i>
+            Get Started with Innovation
+          </a>
+          <a href="services.html" class="inline-flex items-center justify-center px-8 py-4 border-2 border-green-600 text-green-600 font-semibold rounded-xl hover:bg-green-600 hover:text-white transition-colors" data-i18n="culinary_explore_solutions">
+            <i class="fas fa-eye mr-2"></i>
+            Explore Culinary Solutions
+          </a>
         </div>
+        
+        <!-- Trust Indicators -->
+        <div class="mt-12 pt-8 border-t border-green-200">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-award text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="culinary_trust_quality">Quality Assurance</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-clock text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="culinary_trust_support">24/7 Support</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-check-circle text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="culinary_trust_results">Proven Results</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
+  </div>
 </section>
+
+
+
+
+<!-- Footer Section -->
+
+    
+     <!-- AI Footer -->
+     <footer class="ai-footer bg-gray-900 py-12 md:py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Main Footer Content -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mb-12">
+          
+          <!-- Brand & About -->
+          <div class="lg:col-span-1 pr-0 md:pr-4 lg:pr-6">
+            <div class="mb-6">
+              <img src="assets/images/stackly_logo_transparent.png" alt="Stackly AI Logo" class="h-12 w-auto">
+            </div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-6 text-justify" data-i18n="footer_about">
+              Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.
+            </p>
+            <div class="flex space-x-4">
+              <a href="https://www.facebook.com/" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                <i class="fab fa-facebook text-white text-sm"></i>
+              </a>
+              <a href="https://twitter.com/" class="w-10 h-10 bg-sky-500 rounded-full flex items-center justify-center hover:bg-sky-600 transition-colors">
+                <i class="fab fa-twitter text-white text-sm"></i>
+              </a>
+              <a href="https://www.linkedin.com/" class="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center hover:bg-blue-800 transition-colors">
+                <i class="fab fa-linkedin text-white text-sm"></i>
+              </a>
+              <a href="https://www.instagram.com/" class="w-10 h-10 bg-gradient-to-br from-yellow-400 via-red-500 to-purple-600 rounded-full flex items-center justify-center hover:from-yellow-500 hover:via-red-600 hover:to-purple-700 transition-all">
+                <i class="fab fa-instagram text-white text-sm"></i>
+              </a>
+            </div>
+          </div>
+  
+          <!-- Quick Links -->
+          <div class="pl-0 md:pl-8 lg:pl-32">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_quicklinks">Quick Links</h4>
+            <ul class="space-y-3">
+              <li><a href="home.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home">Home</a></li>
+              <li><a href="home2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home2">Home 2</a></li>
+              <li><a href="about.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_aboutus">About Us</a></li>
+              <li><a href="services.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_services">Services</a></li>
+              <li><a href="blog.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_blog">Blog</a></li>
+              <li><a href="contact.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_contact">Contact</a></li>
+            </ul>
+          </div>
+  
+          <!-- Restaurant Services -->
+          <div class="pr-0 md:pl-6 lg:pl-20">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_services_title">Restaurant Services</h4>
+            <ul class="space-y-3">
+              <li><a href="service1.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service1">Fine Dining</a></li>
+              <li><a href="service2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service2">Catering</a></li>
+              <li><a href="service3.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service3">Private Events</a></li>
+              <li><a href="service4.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service4">Takeout</a></li>
+              <li><a href="service5.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service5">Delivery</a></li>
+              <li><a href="service6.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service6">Special Menus</a></li>
+            </ul>
+          </div>
+  
+          <!-- Contact Info -->
+          <div class="pr-0 md:pl-8 lg:pl-24">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_contactinfo">Contact Info</h4>
+            <ul class="space-y-4">
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-envelope text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_email">contact@stackly.in</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-phone text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_phone">+1 (555) 123-4567</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-map-marker-alt text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_location">123 Hyderabad, India</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+  
+  
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-700 pt-8">
+          <div class="text-center">
+            <p class="text-gray-400 text-sm" data-i18n="footer_rights">&copy; 2025 Stackly Restaurant. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  
 
 
 <script>
@@ -305,7 +670,90 @@ const translations = {
     "contact": "Contact",
     "logout": "Logout",
 
-     "footer_about": "Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.",
+
+    "hero_title": "Culinary Trends & Food Innovation",
+    "culinary_blog_badge": "Culinary Innovation",
+    "culinary_blog_heading": "Culinary Trends & Food Innovation",
+    "culinary_blog_desc": "Discover the latest culinary trends and innovative food techniques that are revolutionizing the restaurant industry and transforming dining experiences.",
+    "culinary_blog_intro": "The culinary world is experiencing an unprecedented revolution driven by innovative techniques, sustainable practices, and cutting-edge technology. Chefs and restaurateurs are pushing boundaries with molecular gastronomy, plant-based innovations, and immersive dining experiences that were once unimaginable. This comprehensive guide explores how culinary trends and food innovation are reshaping the restaurant industry and creating extraordinary dining experiences.",
+    "culinary_molecular_title": "1. Molecular Gastronomy & Modern Techniques",
+    "culinary_molecular_content1": "Molecular gastronomy is revolutionizing how we approach cooking, using scientific principles to create extraordinary textures, flavors, and presentations. Chefs are employing techniques like spherification, foams, and gels to transform familiar ingredients into completely new experiences that challenge diners' perceptions.",
+    "culinary_molecular_content2": "These innovative techniques allow restaurants to create memorable, Instagram-worthy dishes that generate buzz and attract food enthusiasts. From liquid nitrogen ice cream to edible cocktails, molecular gastronomy is pushing the boundaries of what's possible in the kitchen.",
+    "culinary_plant_title": "2. Plant-Based Innovation & Alternative Proteins",
+    "culinary_plant_content1": "The plant-based revolution is transforming menus worldwide as chefs create innovative alternatives to traditional proteins. From mushroom-based steaks to jackfruit pulled pork, restaurants are developing creative plant-based dishes that appeal to both vegetarians and meat-eaters alike.",
+    "culinary_plant_content2": "These innovations are driven by sustainability concerns, health consciousness, and the desire for new flavor experiences. Chefs are using fermentation, precision fermentation, and advanced processing techniques to create plant-based products that rival their animal-based counterparts in taste and texture.",
+    "culinary_fermentation_title": "3. Fermentation & Ancient Preservation Techniques",
+    "culinary_fermentation_content1": "Fermentation is experiencing a renaissance as chefs rediscover ancient preservation techniques and apply them to modern cuisine. From kimchi and kombucha to koji and miso, fermented foods are adding complex umami flavors and health benefits to contemporary dishes.",
+    "culinary_fermentation_content2": "These traditional techniques are being elevated with modern understanding of microbiology, allowing chefs to create unique flavor profiles and extend the shelf life of ingredients naturally. Fermentation also supports sustainability by reducing food waste and creating new revenue streams from byproducts.",
+    "culinary_immersive_title": "4. Immersive Dining Experiences & Technology",
+    "culinary_immersive_content1": "Technology is transforming dining into multi-sensory experiences that engage all five senses. From projection mapping on plates to aroma diffusers and interactive tabletops, restaurants are creating immersive environments that tell stories and create lasting memories.",
+    "culinary_immersive_content2": "Virtual and augmented reality are being integrated into dining experiences, allowing guests to explore the origins of their food or witness the cooking process in new ways. These innovations are particularly appealing to younger diners who value experiential dining over traditional service models.",
+    "culinary_sustainable_title": "5. Sustainable Sourcing & Zero-Waste Cooking",
+    "culinary_sustainable_content1": "Sustainability is driving culinary innovation as chefs embrace zero-waste cooking and sustainable sourcing practices. From nose-to-tail butchery to root-to-stem vegetable preparation, restaurants are finding creative ways to use every part of an ingredient.",
+    "culinary_sustainable_content2": "Local sourcing, seasonal menus, and regenerative agriculture are becoming standard practices as diners demand transparency about their food's origin. Chefs are partnering with local farmers and foragers to create hyper-seasonal menus that celebrate regional ingredients and support local communities.",
+    "culinary_fusion_title": "6. Global Fusion & Cross-Cultural Innovation",
+    "culinary_fusion_content1": "Global fusion cuisine is reaching new heights as chefs blend techniques and ingredients from different cultures to create innovative dishes. This cross-cultural approach is breaking down culinary boundaries and creating entirely new flavor profiles that celebrate diversity.",
+    "culinary_fusion_content2": "Chefs are traveling more than ever, bringing back techniques and ingredients to create authentic yet innovative dishes. This global exchange is fostering cultural understanding through food while pushing the boundaries of what's possible in the kitchen.",
+    "culinary_conclusion_title": "Conclusion",
+    "culinary_conclusion_content1": "The culinary trends and food innovation revolution is fundamentally transforming how we approach dining and food preparation. By embracing molecular gastronomy, plant-based innovations, fermentation techniques, immersive experiences, sustainable practices, and global fusion, restaurants can create extraordinary dining experiences that captivate guests.",
+    "culinary_conclusion_content2": "Restaurants that successfully implement these culinary innovations gain significant competitive advantages through unique offerings, enhanced guest experiences, and sustainable operations. The future belongs to those who can harness the power of culinary innovation to transform ingredients into memorable experiences that drive restaurant success.",
+    "culinary_cta_title": "Ready to Transform Your Menu?",
+    "culinary_cta_content": "Contact our culinary innovation experts to discuss how these revolutionary approaches can be applied to your specific restaurant challenges. We're here to help you unlock the full potential of your culinary creativity.",
+    "culinary_cta_button": "Get Culinary Consultation",
+    "culinary_trust_quality": "Quality Assurance",
+    "culinary_trust_support": "24/7 Support",
+    "culinary_trust_results": "Proven Results",   
+    "culinary_text_trends": "Culinary Trends",
+    "culinary_text_innovation": "& Food Innovation",
+    "culinary_molecular_number": "1. Molecular Gastronomy & Modern Techniques",
+    "culinary_plant_number": "2. Plant-Based Innovation & Alternative Proteins",
+    "culinary_fermentation_number": "3. Fermentation & Ancient Preservation Techniques",
+    "culinary_immersive_number": "4. Immersive Dining Experiences & Technology",
+    "culinary_sustainable_number": "5. Sustainable Sourcing & Zero-Waste Cooking",
+    "culinary_fusion_number": "6. Global Fusion & Cross-Cultural Innovation",
+    "culinary_conclusion_key_takeaways": "Key Takeaways",
+    "culinary_benefit1_innovation": "Unique Dining Experiences",
+    "culinary_benefit2_sustainability": "Sustainable Operations",
+    "culinary_published_date": "Published: December 12, 2024",
+    "culinary_read_time": "15 min read",
+    "culinary_views": "12.5K views",
+    "culinary_author": "By Culinary Innovation Team",
+    "culinary_process_badge": "Innovation Process",
+    "culinary_process_title": "Our Culinary Innovation Process",
+    "culinary_process_desc": "We follow a proven methodology to successfully implement culinary innovations that transform your restaurant into a cutting-edge dining destination.",
+    "culinary_step1_title": "Trend Research",
+    "culinary_step1_desc": "Analyze current culinary trends and identify innovation opportunities for maximum guest impact.",
+    "culinary_step2_title": "Menu Innovation",
+    "culinary_step2_desc": "Design innovative menu concepts tailored to your restaurant's concept and target audience.",
+    "culinary_step3_title": "Technique Development",
+    "culinary_step3_desc": "Develop and perfect innovative cooking techniques for optimal flavor and presentation.",
+    "culinary_step4_title": "Culinary Launch",
+    "culinary_step4_desc": "Launch innovative dishes with comprehensive training and continuous refinement.",
+    "culinary_benefits_badge": "Innovation Impact",
+    "culinary_benefits_title": "Key Benefits of Culinary Innovation",
+    "culinary_benefits_desc": "Discover the transformative benefits that culinary innovation brings to your restaurant.",
+    "culinary_benefit1_title": "Unique Dining Experiences",
+    "culinary_benefit1_desc": "Create memorable, Instagram-worthy dishes that generate buzz and attract food enthusiasts.",
+    "culinary_benefit2_title": "Sustainable Operations",
+    "culinary_benefit2_desc": "Implement zero-waste cooking and sustainable sourcing for environmental responsibility.",
+    "culinary_benefit3_title": "Competitive Advantage",
+    "culinary_benefit3_desc": "Stand out from competitors with innovative techniques and cutting-edge culinary concepts.",
+    "culinary_success_badge": "Innovation Success Stories",
+    "culinary_success_title": "Real-World Culinary Innovation Success Stories",
+    "culinary_success_desc": "See how restaurants have transformed their dining experiences with our culinary innovation expertise.",
+    "culinary_stat1_title": "Guest Satisfaction",
+    "culinary_stat1_desc": "Of guests rate innovative dining experiences as exceptional",
+    "culinary_stat2_title": "Restaurants Transformed",
+    "culinary_stat2_desc": "Successful culinary innovation implementations across various cuisines",
+    "culinary_stat3_title": "Revenue Growth",
+    "culinary_stat3_desc": "Average increase in revenue for restaurants implementing culinary innovations",
+    "culinary_contact_badge": "Ready to Transform Your Menu?",
+    "culinary_contact_heading": "Start Your Culinary Innovation Journey",
+    "culinary_contact_desc": "Join us in our mission to transform restaurants with culinary innovation expertise and cutting-edge food solutions. Together, we can ensure no restaurant is left behind in the culinary revolution.",
+    "culinary_contact_btn": "Get Started with Innovation",
+    "culinary_explore_solutions": "Explore Culinary Solutions",
+
+    "footer_about": "Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.",
     "footer_quicklinks": "Quick Links",
     "footer_home": "Home",
     "footer_home2": "Home 2",
@@ -313,50 +761,18 @@ const translations = {
     "footer_services": "Services",
     "footer_blog": "Blog",
     "footer_contact": "Contact",
-    "footer_services_title": "Services",
-    "footer_service1": "Programming & Development",
-    "footer_service2": "Data Science & Analytics",
-    "footer_service3": "Digital Marketing",
-    "footer_service4": "Business & Entrepreneurship",
-    "footer_service5": "Cloud Computing & DevOps",
-    "footer_service6": "Career Development & Soft Skills",
+    "footer_services_title": "Restaurant Services",
+    "footer_service1": "Fine Dining",
+    "footer_service2": "Catering",
+    "footer_service3": "Private Events",
+    "footer_service4": "Takeout",
+    "footer_service5": "Delivery",
+    "footer_service6": "Special Menus",
     "footer_contactinfo": "Contact Info",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 Hyderabad, India",
-    "footer_rights": "© 2025 Stackly. All rights reserved.",
-     "hero_title": "Data Science Career Path",
-    "intro_title": "Building Your Future Through Data Science Skills",
-    "intro_para": "Data Science is a fundamental skill and a powerful pathway for breaking barriers in the modern job market. \n      Yet millions of professionals are denied access to quality education due to expensive courses, \n      lack of practical training, or outdated curriculum. \n      <br><br>\n      Data Science Career Path ensures that learners receive the knowledge, \n      skills, and opportunities they deserve. From providing comprehensive courses and hands-on projects \n      to building real-world portfolios, we empower professionals to make smarter career moves, achieve more, \n      and create competitive advantages for themselves and their future employers.",
-    "intro2_title": "Introduction",
-    "intro2_para1": "Data Science is more than coding—it is the foundation for career success, professional growth, and innovation. \n      Professionals who receive quality data science education are more likely to break free from career limitations, \n      lead more successful careers, and contribute positively to technological advancement. However, millions still face \n      barriers such as expensive courses, lack of practical training, and outdated learning materials.",
-    "intro2_para2": "Our mission is to eliminate these barriers by providing comprehensive data science courses, \n      hands-on projects, and access to industry-relevant skills. Through expert instruction, \n      practical training, and inclusive learning environments, we are creating pathways where \n      every learner can thrive and reach their full career potential.",
-    "strategies_title": "Key Pillars of Our Data Science Program",
-    "strategy1_title": "Programming Fundamentals",
-    "strategy1_para": "Mastering Python, R, and SQL for data manipulation, analysis, and statistical modeling.",
-    "strategy2_title": "Machine Learning",
-    "strategy2_para": "Learning supervised and unsupervised algorithms, model evaluation, and deployment strategies.",
-    "strategy3_title": "Data Visualization",
-    "strategy3_para": "Creating compelling visualizations and dashboards using modern tools like Tableau and Power BI.",
-    "strategy4_title": "Real-World Projects",
-    "strategy4_para": "Building portfolio projects with real datasets to showcase skills to potential employers.",
-    "challenges_title": "Challenges in Building a Data Science Career",
-    "challenges_para1": "Despite growing demand, millions of professionals are still without proper data science skills. Expensive courses, outdated curriculum, \n        lack of practical experience, and limited mentorship prevent them from accessing quality education. \n        Many learners who start data science struggle due to overwhelming content, insufficient \n        guidance, and lack of real-world projects.",
-    "challenges_para2": "The education gap is another challenge—without access to modern learning platforms and industry-relevant training, aspiring \n        data scientists are left behind. Addressing these obstacles requires comprehensive courses, practical \n        training, and career support to ensure every learner's right to quality data science education is fulfilled.",
-    "list_title": "Our Approach to Data Science Career Development",
-    "list_item1": "Providing comprehensive data science courses and career support to aspiring professionals.",
-    "list_item2": "Equipping learners with programming skills, machine learning tools, and real-world project experience.",
-    "list_item3": "Training data scientists to deliver impactful insights and build successful careers.",
-    "list_item4": "Supplying learning resources, portfolio projects, and career guidance to students in need.",
-    "list_item5": "Creating awareness campaigns to promote the importance of data science skills for career success.",
-    "future_title": "The Road Ahead for Data Science Careers",
-    "future_para1": "The future of data science careers depends on quality education. By expanding comprehensive courses, \n      building more practical training programs, and investing in career support, we can ensure no learner is left behind. \n      Bridging the gap between skilled and unskilled professionals is crucial for career equality.",
-    "future_para2": "With your support, we can create sustainable solutions—empowering learners with the skills \n      and knowledge they need to build successful careers. Together, we can build a future where \n      data science education is not a privilege, but a universal opportunity for every professional.",
-    "contact_title": "Start Your Data Science Career Today",
-    "contact_para": "Your commitment can transform your career. Join us in making data science education accessible for every professional, everywhere.",
-    "contact_btn": "Enroll Now",
-
-       
+    "footer_rights": "© 2025 Stackly Restaurant. All rights reserved.", 
   },
   ar: {
      "home": "الرئيسية",
@@ -379,58 +795,108 @@ const translations = {
     "contact": "اتصل بنا",
     "logout": "تسجيل الخروج",
 
-    "footer_about": "منصة أدوات الذكاء الاصطناعي الرائدة، تمكّن الشركات من خلال التعلم الآلي والأتمتة والتحليلات التنبؤية والحلول الذكية لدفع الابتكار والنمو.",
+    "hero_title": "الاتجاهات الطهوية والابتكار الغذائي",
+    "culinary_blog_badge": "الابتكار الطهوي",
+    "culinary_blog_heading": "الاتجاهات الطهوية والابتكار الغذائي",
+    "culinary_blog_desc": "اكتشف أحدث الاتجاهات الطهوية والتقنيات الغذائية المبتكرة التي تقوم بثورة في صناعة المطاعم وتحويل تجارب الطعام.",
+    "culinary_blog_intro": "العالم الطهوي يشهد ثورة غير مسبوقة مدفوعة بالتقنيات المبتكرة والممارسات المستدامة والتكنولوجيا المتطورة. الطهاة وأصحاب المطاعم يدفعون الحدود مع الطبخ الجزيئي والابتكارات النباتية وتجارب الطعام الغامرة التي كانت غير قابلة للتصور من قبل. يستكشف هذا الدليل الشامل كيف تقوم الاتجاهات الطهوية والابتكار الغذائي بإعادة تشكيل صناعة المطاعم وخلق تجارب طعام استثنائية.",
+    "culinary_molecular_title": "1. الطبخ الجزيئي والتقنيات الحديثة",
+    "culinary_molecular_content1": "الطبخ الجزيئي يقوم بثورة في كيفية تعاملنا مع الطهي، باستخدام المبادئ العلمية لخلق قوام ونكهات وعروض استثنائية. الطهاة يستخدمون تقنيات مثل التكور والرغاوي والجيلاتين لتحويل المكونات المألوفة إلى تجارب جديدة تماماً تتحدى تصورات الضيوف.",
+    "culinary_molecular_content2": "هذه التقنيات المبتكرة تسمح للمطاعم بخلق أطباق لا تُنسى وجديرة بالإنستغرام تولد ضجة وتجذب عشاق الطعام. من آيس كريم النيتروجين السائل إلى الكوكتيلات الصالحة للأكل، الطبخ الجزيئي يدفع حدود ما هو ممكن في المطبخ.",
+    "culinary_plant_title": "2. الابتكار النباتي والبروتينات البديلة",
+    "culinary_plant_content1": "الثورة النباتية تحول قوائم الطعام في جميع أنحاء العالم حيث يخلق الطهاة بدائل مبتكرة للبروتينات التقليدية. من شرائح اللحم القائمة على الفطر إلى لحم الخنزير المقطوع من جاك فروت، المطاعم تطور أطباق نباتية إبداعية تجذب النباتيين وآكلي اللحوم على حد سواء.",
+    "culinary_plant_content2": "هذه الابتكارات مدفوعة بمخاوف الاستدامة والوعي الصحي والرغبة في تجارب نكهات جديدة. الطهاة يستخدمون التخمير والتخمير الدقيق والتقنيات المتقدمة للمعالجة لخلق منتجات نباتية تنافس نظيراتها الحيوانية في الطعم والملمس.",
+    "culinary_fermentation_title": "3. التخمير وتقنيات الحفظ القديمة",
+    "culinary_fermentation_content1": "التخمير يشهد نهضة حيث يعيد الطهاة اكتشاف تقنيات الحفظ القديمة ويطبقونها على المطبخ الحديث. من الكيمتشي والكومبوتشا إلى الكوجي والميسو، الأطعمة المخمرة تضيف نكهات أومامي معقدة وفوائد صحية للأطباق المعاصرة.",
+    "culinary_fermentation_content2": "هذه التقنيات التقليدية يتم رفعها بالفهم الحديث لعلم الأحياء الدقيقة، مما يسمح للطهاة بخلق ملفات نكهات فريدة وإطالة عمر المكونات طبيعياً. التخمير يدعم أيضاً الاستدامة من خلال تقليل هدر الطعام وخلق مصادر دخل جديدة من المنتجات الثانوية.",
+    "culinary_immersive_title": "4. تجارب الطعام الغامرة والتكنولوجيا",
+    "culinary_immersive_content1": "التكنولوجيا تحول الطعام إلى تجارب متعددة الحواس تشرك جميع الحواس الخمس. من إسقاط الخرائط على الأطباق إلى ناشرات العطور والطاولات التفاعلية، المطاعم تخلق بيئات غامرة تحكي قصصاً وتخلق ذكريات دائمة.",
+    "culinary_immersive_content2": "الواقع الافتراضي والمعزز يتم دمجهما في تجارب الطعام، مما يسمح للضيوف باستكشاف أصول طعامهم أو مشاهدة عملية الطهي بطرق جديدة. هذه الابتكارات جذابة بشكل خاص للضيوف الأصغر سناً الذين يقدرون الطعام التجريبي على نماذج الخدمة التقليدية.",
+    "culinary_sustainable_title": "5. التوريد المستدام والطبخ صفر النفايات",
+    "culinary_sustainable_content1": "الاستدامة تقود الابتكار الطهوي حيث يتبنى الطهاة طبخ صفر النفايات وممارسات التوريد المستدامة. من ذبح الأنف إلى الذيل إلى تحضير الخضروات من الجذر إلى الساق، المطاعم تجد طرقاً إبداعية لاستخدام كل جزء من المكون.",
+    "culinary_sustainable_content2": "التوريد المحلي والقوائم الموسمية والزراعة المتجددة تصبح ممارسات معيارية حيث يطالب الضيوف بالشفافية حول أصل طعامهم. الطهاة يتشاركون مع المزارعين المحليين وجامعي الطعام لخلق قوائم فائقة الموسمية تحتفل بالمكونات الإقليمية وتدعم المجتمعات المحلية.",
+    "culinary_fusion_title": "6. الانصهار العالمي والابتكار عبر الثقافات",
+    "culinary_fusion_content1": "مطبخ الانصهار العالمي يصل إلى آفاق جديدة حيث يخلط الطهاة التقنيات والمكونات من ثقافات مختلفة لخلق أطباق مبتكرة. هذا النهج عبر الثقافات يكسر الحدود الطهوية ويخلق ملفات نكهات جديدة تماماً تحتفل بالتنوع.",
+    "culinary_fusion_content2": "الطهاة يسافرون أكثر من أي وقت مضى، ويعودون بالتقنيات والمكونات لخلق أطباق أصيلة ومبتكرة. هذا التبادل العالمي يعزز الفهم الثقافي من خلال الطعام بينما يدفع حدود ما هو ممكن في المطبخ.",
+    "culinary_conclusion_title": "الخلاصة",
+    "culinary_conclusion_content1": "ثورة الاتجاهات الطهوية والابتكار الغذائي تغير بشكل أساسي كيفية تعاملنا مع الطعام وإعداد الطعام. من خلال تبني الطبخ الجزيئي والابتكارات النباتية وتقنيات التخمير والتجارب الغامرة والممارسات المستدامة والانصهار العالمي، يمكن للمطاعم خلق تجارب طعام استثنائية تسحر الضيوف.",
+    "culinary_conclusion_content2": "المطاعم التي تنفذ بنجاح هذه الابتكارات الطهوية تحقق مزايا تنافسية كبيرة من خلال العروض الفريدة وتجارب الضيوف المحسنة والعمليات المستدامة. المستقبل ينتمي لأولئك الذين يمكنهم تسخير قوة الابتكار الطهوي لتحويل المكونات إلى تجارب لا تُنسى تقود نجاح المطعم.",
+    "culinary_cta_title": "مستعد لتحويل قائمتك؟",
+    "culinary_cta_content": "اتصل بخبراء الابتكار الطهوي لدينا لمناقشة كيف يمكن تطبيق هذه النهج الثورية على تحديات مطعمك المحددة. نحن هنا لمساعدتك على فتح الإمكانات الكاملة لإبداعك الطهوي.",
+    "culinary_cta_button": "احصل على استشارة طهوية",
+    "culinary_trust_quality": "ضمان الجودة",
+    "culinary_trust_support": "دعم على مدار الساعة",
+    "culinary_trust_results": "نتائج مثبتة",
+    "culinary_text_trends": "الاتجاهات الطهوية",
+    "culinary_text_innovation": "والابتكار الغذائي",
+    "culinary_molecular_number": "1. الطبخ الجزيئي والتقنيات الحديثة",
+    "culinary_plant_number": "2. الابتكار النباتي والبروتينات البديلة",
+    "culinary_fermentation_number": "3. التخمير وتقنيات الحفظ القديمة",
+    "culinary_immersive_number": "4. تجارب الطعام الغامرة والتكنولوجيا",
+    "culinary_sustainable_number": "5. التوريد المستدام والطبخ صفر النفايات",
+    "culinary_fusion_number": "6. الانصهار العالمي والابتكار عبر الثقافات",
+    "culinary_conclusion_key_takeaways": "النقاط الرئيسية",
+    "culinary_benefit1_innovation": "تجارب طعام فريدة",
+    "culinary_benefit2_sustainability": "عمليات مستدامة",
+    "culinary_published_date": "نُشر: 15 ديسمبر 2024",
+    "culinary_read_time": "15 دقيقة قراءة",
+    "culinary_views": "12.5 ألف مشاهدة",
+    "culinary_author": "بواسطة فريق الابتكار الطهوي",
+    "culinary_process_badge": "عملية الابتكار",
+    "culinary_process_title": "عملية الابتكار الطهوي لدينا",
+    "culinary_process_desc": "نتبع منهجية مثبتة لتنفيذ الابتكارات الطهوية بنجاح التي تحول مطعمك إلى وجهة طعام متطورة.",
+    "culinary_step1_title": "بحث الاتجاهات",
+    "culinary_step1_desc": "حلل الاتجاهات الطهوية الحالية وحدد فرص الابتكار لأقصى تأثير على الضيوف.",
+    "culinary_step2_title": "ابتكار القائمة",
+    "culinary_step2_desc": "صمم مفاهيم قائمة مبتكرة مصممة خصيصاً لمفهوم مطعمك وجمهورك المستهدف.",
+    "culinary_step3_title": "تطوير التقنيات",
+    "culinary_step3_desc": "طور وأتقن تقنيات الطهي المبتكرة للنكهة والعرض الأمثل.",
+    "culinary_step4_title": "إطلاق الطهي",
+    "culinary_step4_desc": "أطلق أطباق مبتكرة مع تدريب شامل والتحسين المستمر.",
+    "culinary_benefits_badge": "تأثير الابتكار",
+    "culinary_benefits_title": "الفوائد الرئيسية للابتكار الطهوي",
+    "culinary_benefits_desc": "اكتشف الفوائد التحويلية التي يجلبها الابتكار الطهوي لمطعمك.",
+    "culinary_benefit1_title": "تجارب طعام فريدة",
+    "culinary_benefit1_desc": "خلق أطباق لا تُنسى وجديرة بالإنستغرام تولد ضجة وتجذب عشاق الطعام.",
+    "culinary_benefit2_title": "عمليات مستدامة",
+    "culinary_benefit2_desc": "تنفيذ طبخ صفر النفايات والتوريد المستدام للمسؤولية البيئية.",
+    "culinary_benefit3_title": "ميزة تنافسية",
+    "culinary_benefit3_desc": "تميز عن المنافسين بالتقنيات المبتكرة ومفاهيم الطهي المتطورة.",
+    "culinary_success_badge": "قصص نجاح الابتكار",
+    "culinary_success_title": "قصص نجاح الابتكار الطهوي في العالم الحقيقي",
+    "culinary_success_desc": "شاهد كيف حولت المطاعم تجارب طعامها بخبرتنا في الابتكار الطهوي.",
+    "culinary_stat1_title": "رضا الضيوف",
+    "culinary_stat1_desc": "من الضيوف يقيمون تجارب الطعام المبتكرة كاستثنائية",
+    "culinary_stat2_title": "مطاعم محولة",
+    "culinary_stat2_desc": "تنفيذات ابتكار طهوي ناجحة عبر مطابخ متنوعة",
+    "culinary_stat3_title": "نمو الإيرادات",
+    "culinary_stat3_desc": "متوسط الزيادة في الإيرادات للمطاعم المنفذة للابتكارات الطهوية",
+    "culinary_contact_badge": "مستعد لتحويل قائمتك؟",
+    "culinary_contact_heading": "ابدأ رحلة الابتكار الطهوي",
+    "culinary_contact_desc": "انضم إلينا في مهمتنا لتحويل المطاعم بخبرة الابتكار الطهوي والحلول الغذائية المتطورة. معاً، يمكننا ضمان عدم تخلف أي مطعم عن الثورة الطهوية.",
+    "culinary_contact_btn": "ابدأ مع الابتكار",
+    "culinary_explore_solutions": "استكشف الحلول الطهوية",
+
+    "footer_about": "تقديم تجارب طعام استثنائية بمكونات طازجة ومطبخ مبتكر وضيافة دافئة ولحظات لا تُنسى. تمكين الضيوف للاستمتاع بالنكهات الأصيلة وخلق ذكريات دائمة مع العائلة والأصدقاء.",
     "footer_quicklinks": "روابط سريعة",
     "footer_home": "الرئيسية",
-    "footer_home2": "الصفحة الرئيسية 2",
+    "footer_home2": "الرئيسية 2",
     "footer_aboutus": "معلومات عنا",
     "footer_services": "الخدمات",
-    "footer_blog": "مدونة",
+    "footer_blog": "المدونة",
     "footer_contact": "اتصل بنا",
-    "footer_services_title": "الخدمات",
-    "footer_service1": "البرمجة والتطوير",
-    "footer_service2": "علم البيانات والتحليلات",
-    "footer_service3": "التسويق الرقمي",
-    "footer_service4": "الأعمال والريادة",
-    "footer_service5": "الحوسبة السحابية وعمليات التطوير",
-    "footer_service6": "تطوير المسار المهني والمهارات الشخصية",
+    "footer_services_title": "خدمات المطاعم",
+    "footer_service1": "طعام راقي",
+    "footer_service2": "خدمة الطعام",
+    "footer_service3": "أحداث خاصة",
+    "footer_service4": "طلبات خارجية",
+    "footer_service5": "توصيل",
+    "footer_service6": "قوائم خاصة",
     "footer_contactinfo": "معلومات الاتصال",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 حيدر أباد، الهند",
-    "footer_rights": "© 2025 Stackly. جميع الحقوق محفوظة.",
-  
-    "hero_title": "مسار مهنة علم البيانات",
-    "intro_title": "بناء مستقبلك من خلال مهارات علم البيانات",
-    "intro_para": "علم البيانات مهارة أساسية ومسار قوي لكسر الحواجز في سوق العمل الحديث. \n      ومع ذلك، يُحرم ملايين المهنيين من الوصول إلى تعليم جيد بسبب الدورات المكلفة، \n      نقص التدريب العملي، أو المناهج القديمة. \n      <br><br>\n      مسار مهنة علم البيانات يضمن أن يحصل المتعلمون على المعرفة، \n      المهارات، والفرص التي يستحقونها. من توفير دورات شاملة ومشاريع عملية \n      إلى بناء محافظ واقعية، نحن نمكّن المهنيين من اتخاذ قرارات مهنية أذكى، تحقيق المزيد، \n      وخلق مزايا تنافسية لأنفسهم ولموظفيهم المستقبليين.",
-    "intro2_title": "مقدمة",
-    "intro2_para1": "علم البيانات أكثر من مجرد ترميز—إنه الأساس لنجاح مهني، نمو مهني، وابتكار. \n      المهنيون الذين يتلقون تعليمًا جيدًا في علم البيانات أكثر عرضة لكسر القيود المهنية، \n      قيادة مهن أكثر نجاحًا، والمساهمة بشكل إيجابي في التقدم التكنولوجي. ومع ذلك، ما زال الملايين يواجهون \n      حواجز مثل الدورات المكلفة، نقص التدريب العملي، والمواد التعليمية القديمة.",
-    "intro2_para2": "مهمتنا هي القضاء على هذه الحواجز من خلال توفير دورات شاملة في علم البيانات، \n      مشاريع عملية، والوصول إلى المهارات ذات الصلة بالصناعة. من خلال التعليم من الخبراء، \n      التدريب العملي، وبيئات التعلم الشاملة، نحن نخلق مسارات يستطيع فيها \n      كل متعلم الازدهار والوصول إلى كامل إمكاناته المهنية.",
-    "strategies_title": "ركائز برنامج علم البيانات لدينا",
-    "strategy1_title": "أساسيات البرمجة",
-    "strategy1_para": "إتقان Python وR وSQL لمعالجة البيانات والتحليل والنمذجة الإحصائية.",
-    "strategy2_title": "التعلم الآلي",
-    "strategy2_para": "تعلم الخوارزميات الخاضعة للإشراف وغير الخاضعة للإشراف وتقييم النماذج واستراتيجيات النشر.",
-    "strategy3_title": "تصور البيانات",
-    "strategy3_para": "إنشاء تصورات مقنعة ولوحات معلومات باستخدام أدوات حديثة مثل Tableau وPower BI.",
-    "strategy4_title": "مشاريع واقعية",
-    "strategy4_para": "بناء مشاريع محفظة مع مجموعات بيانات حقيقية لإظهار المهارات لأصحاب العمل المحتملين.",
-    "challenges_title": "التحديات في بناء مهنة علم البيانات",
-    "challenges_para1": "على الرغم من الطلب المتزايد، ما زال ملايين المهنيين بدون مهارات علم بيانات مناسبة. الدورات المكلفة، المناهج القديمة، \n        نقص الخبرة العملية، والإرشاد المحدود يمنعهم من الوصول إلى تعليم جيد. \n        العديد من المتعلمين الذين يبدأون علم البيانات يعانون من المحتوى الساحق، التوجيه \n        غير الكافي، ونقص المشاريع الواقعية.",
-    "challenges_para2": "فجوة التعليم تمثل تحديًا آخر—فمن دون الوصول إلى منصات التعلم الحديثة والتدريب ذي الصلة بالصناعة، يتخلف علماء البيانات الطموحون عن الركب. معالجة هذه العقبات تتطلب دورات شاملة، تدريب عملي، \n        ودعم مهني لضمان تحقيق حق كل متعلم في تعليم علم البيانات الجيد.",
-    "list_title": "نهجنا نحو تطوير مهنة علم البيانات",
-    "list_item1": "تقديم دورات شاملة في علم البيانات ودعم مهني للمهنيين الطموحين.",
-    "list_item2": "تجهيز المتعلمين بمهارات البرمجة وأدوات التعلم الآلي وخبرة المشاريع الواقعية.",
-    "list_item3": "تدريب علماء البيانات على تقديم رؤى مؤثرة وبناء مهن ناجحة.",
-    "list_item4": "تزويد الطلاب المحتاجين بموارد التعلم ومشاريع المحفظة والإرشاد المهني.",
-    "list_item5": "إنشاء حملات توعية للترويج لأهمية مهارات علم البيانات لنجاح مهني.",
-    "future_title": "الطريق إلى الأمام لمهن علم البيانات",
-    "future_para1": "مستقبل مهن علم البيانات يعتمد على التعليم الجيد. من خلال توسيع الدورات الشاملة، \n      بناء المزيد من برامج التدريب العملي، والاستثمار في الدعم المهني، يمكننا ضمان عدم ترك أي متعلم خلف الركب. \n      سد الفجوة بين المهنيين المهرة وغير المهرة أمر بالغ الأهمية للمساواة المهنية.",
-    "future_para2": "بدعمكم، يمكننا خلق حلول مستدامة—تمكين المتعلمين بالمهارات \n      والمعرفة التي يحتاجونها لبناء مهن ناجحة. معًا، يمكننا بناء مستقبل يكون فيه \n      تعليم علم البيانات ليس امتيازًا، بل فرصة عالمية لكل مهني.",
-    "contact_title": "ابدأ مهنة علم البيانات اليوم",
-    "contact_para": "التزامك يمكن أن يحول مهنتك. انضم إلينا في جعل تعليم علم البيانات متاحًا لكل مهني، في كل مكان.",
-    "contact_btn": "سجل الآن",
-
+    "footer_rights": "© 2025 Stackly Restaurant. جميع الحقوق محفوظة.",
      },
   he: {
     "home": "בית",
@@ -453,7 +919,91 @@ const translations = {
     "contact": "צור קשר",
     "logout": "התנתק",
 
-    "footer_about": "פלטפורמת כלי בינה מלאכותית מובילה, המעצימה עסקים באמצעות למידת מכונה, אוטומציה, אנליטיקה חיזויית ופתרונות חכמים לקדם חדשנות וצמיחה.",
+
+    "hero_title": "מגמות קולינריות וחדשנות מזון",
+    "culinary_blog_badge": "חדשנות קולינרית",
+    "culinary_blog_heading": "מגמות קולינריות וחדשנות מזון",
+    "culinary_blog_desc": "גלה את המגמות הקולינריות העדכניות ביותר וטכניקות מזון חדשניות שמחוללות מהפכה בתעשיית המסעדות ומשנות חוויות אכילה.",
+    "culinary_blog_intro": "העולם הקולינרי חווה מהפכה חסרת תקדים המונעת על ידי טכניקות חדשניות, פרקטיקות ברות קיימא וטכנולוגיה מתקדמת. שפים ובעלי מסעדות דוחפים את הגבולות עם גסטרונומיה מולקולרית, חדשנות צמחונית וחוויות אכילה חווייתיות שהיו בלתי נתפסות בעבר. מדריך מקיף זה חוקר כיצד מגמות קולינריות וחדשנות מזון מעצבות מחדש את תעשיית המסעדות ויוצרות חוויות אכילה יוצאות דופן.",
+    "culinary_molecular_title": "1. גסטרונומיה מולקולרית וטכניקות מודרניות",
+    "culinary_molecular_content1": "גסטרונומיה מולקולרית מחוללת מהפכה באופן שבו אנו ניגשים לבישול, תוך שימוש בעקרונות מדעיים ליצירת מרקמים, טעמים וצגות יוצאות דופן. שפים משתמשים בטכניקות כמו ספיריפיקציה, קצף וג'לים כדי להפוך מרכיבים מוכרים לחוויות חדשות לחלוטין שמאתגרות את תפיסות הסועדים.",
+    "culinary_molecular_content2": "טכניקות חדשניות אלה מאפשרות למסעדות ליצור מנות בלתי נשכחות וראויות לאינסטגרם שיוצרות באזז ומושכות חובבי אוכל. מקרטיב חנקן נוזלי ועד קוקטיילים אכילים, גסטרונומיה מולקולרית דוחפת את הגבולות של מה שאפשר במטבח.",
+    "culinary_plant_title": "2. חדשנות צמחונית וחלבונים חלופיים",
+    "culinary_plant_content1": "המהפכה הצמחונית משנה תפריטים ברחבי העולם כששפים יוצרים חלופות חדשניות לחלבונים מסורתיים. מסטייקים מבוססי פטריות ועד בשר חזיר מג'ק פרוט, מסעדות מפתחות מנות צמחוניות יצירתיות שמושכות גם צמחונים וגם אוכלי בשר.",
+    "culinary_plant_content2": "חדשנויות אלה מונעות על ידי חששות קיימות, מודעות בריאותית והרצון לחוויות טעם חדשות. שפים משתמשים בהתססה, התססה מדויקת וטכניקות עיבוד מתקדמות ליצירת מוצרים צמחוניים שמתחרים במקביליהם החייתיים בטעם ובמרקם.",
+    "culinary_fermentation_title": "3. התססה וטכניקות שימור עתיקות",
+    "culinary_fermentation_content1": "התססה חווה רנסנס כששפים מגלים מחדש טכניקות שימור עתיקות ומחילים אותן על המטבח המודרני. מקימצ'י וקומבוצ'ה ועד קוג'י ומיסו, מזונות מותססים מוסיפים טעמי אוממי מורכבים ויתרונות בריאותיים למנות עכשוויות.",
+    "culinary_fermentation_content2": "טכניקות מסורתיות אלה מועלות עם הבנה מודרנית של מיקרוביולוגיה, המאפשרת לשפים ליצור פרופילי טעם ייחודיים ולהאריך את חיי המדף של מרכיבים באופן טבעי. התססה גם תומכת בקיימות על ידי הפחתת בזבוז מזון ויצירת מקורות הכנסה חדשים ממוצרי לוואי.",
+    "culinary_immersive_title": "4. חוויות אכילה חווייתיות וטכנולוגיה",
+    "culinary_immersive_content1": "טכנולוגיה הופכת אכילה לחוויות רב-חושיות שמערבות את כל חמשת החושים. מהקרנת מפות על צלחות ועד מפיצי ריח ושולחנות אינטראקטיביים, מסעדות יוצרות סביבות חווייתיות שמספרות סיפורים ויוצרות זיכרונות מתמשכים.",
+    "culinary_immersive_content2": "מציאות וירטואלית ומוגברת משולבות בחוויות אכילה, המאפשרות לאורחים לחקור את מקורות המזון שלהם או לצפות בתהליך הבישול בדרכים חדשות. חדשנויות אלה מושכות במיוחד אורחים צעירים יותר שמעריכים אכילה חווייתית על פני מודלי שירות מסורתיים.",
+    "culinary_sustainable_title": "5. אספקה בת קיימא ובישול אפס פסולת",
+    "culinary_sustainable_content1": "קיימות מניעה חדשנות קולינרית כששפים מאמצים בישול אפס פסולת ופרקטיקות אספקה בת קיימא. משחיטה מהאף לזנב ועד הכנת ירקות מהשורש לגבעול, מסעדות מוצאות דרכים יצירתיות להשתמש בכל חלק מהמרכיב.",
+    "culinary_sustainable_content2": "אספקה מקומית, תפריטים עונתיים וחקלאות מתחדשת הופכים לפרקטיקות סטנדרטיות כשסועדים דורשים שקיפות לגבי מקור המזון שלהם. שפים משתפים פעולה עם חקלאים מקומיים ואוספי מזון ליצירת תפריטים על-עונתיים שחוגגים מרכיבים אזוריים ותומכים בקהילות מקומיות.",
+    "culinary_fusion_title": "6. פיוז'ן גלובלי וחדשנות בין-תרבותית",
+    "culinary_fusion_content1": "מטבח פיוז'ן גלובלי מגיע לגבהים חדשים כששפים מערבבים טכניקות ומרכיבים מתרבויות שונות ליצירת מנות חדשניות. גישה בין-תרבותית זו שוברת גבולות קולינריים ויוצרת פרופילי טעם חדשים לחלוטין שחוגגים גיוון.",
+    "culinary_fusion_content2": "שפים נוסעים יותר מאי פעם, חוזרים עם טכניקות ומרכיבים ליצירת מנות אותנטיות אך חדשניות. חילופי גלובליים אלה מטפחים הבנה תרבותית דרך מזון תוך דחיפת הגבולות של מה שאפשר במטבח.",
+    "culinary_conclusion_title": "סיכום",
+    "culinary_conclusion_content1": "מהפכת המגמות הקולינריות וחדשנות המזון משנה באופן יסודי את האופן שבו אנו ניגשים לאכילה והכנת מזון. על ידי אימוץ גסטרונומיה מולקולרית, חדשנות צמחונית, טכניקות התססה, חוויות חווייתיות, פרקטיקות בת קיימא ופיוז'ן גלובלי, מסעדות יכולות ליצור חוויות אכילה יוצאות דופן שמקסימות אורחים.",
+    "culinary_conclusion_content2": "מסעדות המממשות בהצלחה חדשנויות קולינריות אלה משיגות יתרונות תחרותיים משמעותיים דרך הצעות ייחודיות, חוויות אורחים משופרות ופעולות בת קיימא. העתיד שייך לאלה שיכולים לשלוט בכוח החדשנות הקולינרית כדי להפוך מרכיבים לחוויות בלתי נשכחות המניעות הצלחת מסעדה.",
+    "culinary_cta_title": "מוכן להפוך את התפריט שלך?",
+    "culinary_cta_content": "צור קשר עם מומחי החדשנות הקולינרית שלנו כדי לדון איך גישות מהפכניות אלה יכולות להיות מיושמות על אתגרי המסעדה הספציפיים שלך. אנחנו כאן כדי לעזור לך לפתוח את הפוטנציאל המלא של היצירתיות הקולינרית שלך.",
+    "culinary_cta_button": "קבל ייעוץ קולינרי",
+    "culinary_trust_quality": "הבטחת איכות",
+    "culinary_trust_support": "תמיכה 24/7",
+    "culinary_trust_results": "תוצאות מוכחות",
+    "culinary_text_trends": "מגמות קולינריות",
+    "culinary_text_innovation": "וחדשנות מזון",
+    "culinary_molecular_number": "1. גסטרונומיה מולקולרית וטכניקות מודרניות",
+    "culinary_plant_number": "2. חדשנות צמחונית וחלבונים חלופיים",
+    "culinary_fermentation_number": "3. התססה וטכניקות שימור עתיקות",
+    "culinary_immersive_number": "4. חוויות אכילה חווייתיות וטכנולוגיה",
+    "culinary_sustainable_number": "5. אספקה בת קיימא ובישול אפס פסולת",
+    "culinary_fusion_number": "6. פיוז'ן גלובלי וחדשנות בין-תרבותית",
+    "culinary_conclusion_key_takeaways": "נקודות מפתח",
+    "culinary_benefit1_innovation": "חוויות אכילה ייחודיות",
+    "culinary_benefit2_sustainability": "פעולות בת קיימא",
+    "culinary_published_date": "פורסם: 15 בדצמבר 2024",
+    "culinary_read_time": "15 דקות קריאה",
+    "culinary_views": "12.5 אלף צפיות",
+    "culinary_author": "על ידי צוות חדשנות קולינרית",
+    "culinary_process_badge": "תהליך חדשנות",
+    "culinary_process_title": "תהליך החדשנות הקולינרית שלנו",
+    "culinary_process_desc": "אנו עוקבים אחר מתודולוגיה מוכחת ליישום מוצלח של חדשנויות קולינריות שמשנות את המסעדה שלך ליעד אכילה מתקדם.",
+    "culinary_step1_title": "מחקר מגמות",
+    "culinary_step1_desc": "נתח מגמות קולינריות נוכחיות וזהה הזדמנויות חדשנות להשפעה מקסימלית על אורחים.",
+    "culinary_step2_title": "חדשנות תפריט",
+    "culinary_step2_desc": "עצב מושגי תפריט חדשניים המותאמים לקונצפט המסעדה שלך ולקהל היעד.",
+    "culinary_step3_title": "פיתוח טכניקות",
+    "culinary_step3_desc": "פתח ושכלל טכניקות בישול חדשניות לטעם והצגה אופטימליים.",
+    "culinary_step4_title": "השקה קולינרית",
+    "culinary_step4_desc": "השק מנות חדשניות עם הכשרה מקיפה ושיפור מתמשך.",
+    "culinary_benefits_badge": "השפעת חדשנות",
+    "culinary_benefits_title": "יתרונות מפתח של חדשנות קולינרית",
+    "culinary_benefits_desc": "גלה את היתרונות המהפכניים שהחדשנות הקולינרית מביאה למסעדה שלך.",
+    "culinary_benefit1_title": "חוויות אכילה ייחודיות",
+    "culinary_benefit1_desc": "צור מנות בלתי נשכחות וראויות לאינסטגרם שיוצרות באזז ומושכות חובבי אוכל.",
+    "culinary_benefit2_title": "פעולות בת קיימא",
+    "culinary_benefit2_desc": "יישם בישול אפס פסולת ואספקה בת קיימא לאחריות סביבתית.",
+    "culinary_benefit3_title": "יתרון תחרותי",
+    "culinary_benefit3_desc": "הבדל מהמתחרים עם טכניקות חדשניות ומושגים קולינריים מתקדמים.",
+    "culinary_success_badge": "סיפורי הצלחה בחדשנות",
+    "culinary_success_title": "סיפורי הצלחה אמיתיים בחדשנות קולינרית",
+    "culinary_success_desc": "ראה כיצד מסעדות שינו את חוויות האכילה שלהן עם המומחיות שלנו בחדשנות קולינרית.",
+    "culinary_stat1_title": "שביעות רצון אורחים",
+    "culinary_stat1_desc": "מהאורחים מדרגים חוויות אכילה חדשניות כחריגות",
+    "culinary_stat2_title": "מסעדות שהומרו",
+    "culinary_stat2_desc": "יישומי חדשנות קולינרית מוצלחים במטבחים מגוונים",
+    "culinary_stat3_title": "צמיחת הכנסות",
+    "culinary_stat3_desc": "עלייה ממוצעת בהכנסות למסעדות המממשות חדשנויות קולינריות",
+    "culinary_contact_badge": "מוכן להפיכת התפריט שלך?",
+    "culinary_contact_heading": "התחל את מסע החדשנות הקולינרית",
+    "culinary_contact_desc": "הצטרף אלינו במשימה שלנו להפיכת מסעדות עם מומחיות חדשנות קולינרית ופתרונות מזון מתקדמים. יחד, נוכל להבטיח שאף מסעדה לא תישאר מאחור במהפכה הקולינרית.",
+    "culinary_contact_btn": "התחל עם חדשנות",
+    "culinary_explore_solutions": "חקור פתרונות קולינריים",
+
+     // Footer
+     "footer_about": "מספקים חוויות אוכל יוצאות דופן עם מרכיבים טריים, מטבח חדשני, אירוח חם ורגעים בלתי נשכחים. מעצימים אורחים ליהנות מטעמים אותנטיים וליצור זיכרונות מתמשכים עם משפחה וחברים.",
     "footer_quicklinks": "קישורים מהירים",
     "footer_home": "בית",
     "footer_home2": "בית 2",
@@ -461,50 +1011,18 @@ const translations = {
     "footer_services": "שירותים",
     "footer_blog": "בלוג",
     "footer_contact": "צור קשר",
-    "footer_services_title": "שירותים",
-    "footer_service1": "תכנות ופיתוח",
-    "footer_service2": "מדעי הנתונים ואנליטיקה",
-    "footer_service3": "שיווק דיגיטלי",
-    "footer_service4": "עסקים ויזמות",
-    "footer_service5": "מחשוב ענן ו‑DevOps",
-    "footer_service6": "פיתוח קריירה ומיומנויות רכות",
+    "footer_services_title": "שירותי מסעדה",
+    "footer_service1": "אוכל מעודן",
+    "footer_service2": "שירות אוכל",
+    "footer_service3": "אירועים מיוחדים",
+    "footer_service4": "הזמנות חוץ",
+    "footer_service5": "משלוחים",
+    "footer_service6": "תפריטים מיוחדים",
     "footer_contactinfo": "פרטי קשר",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 היידראבאד, הודו",
-    "footer_rights": "© 2025 Stackly. כל הזכויות שמורות.",
-
-     "hero_title": "נתיב קריירה במדעי נתונים",
-    "intro_title": "בונים את העתיד שלכם באמצעות מיומנויות מדעי נתונים",
-    "intro_para": "מדעי נתונים הם מיומנות בסיסית ונתיב עוצמתי לשבירת מחסומים בשוק העבודה המודרני. \n      ובכל זאת מיליוני אנשי מקצוע מנועים מגישה לחינוך איכותי בשל קורסים יקרים, \n      חוסר בהכשרה מעשית או תוכנית לימודים מיושנת. \n      <br><br>\n      נתיב קריירה במדעי נתונים מבטיח שלומדים יקבלו את הידע, \n      המיומנויות וההזדמנויות המגיעים להם. מאספקת קורסים מקיפים ופרויקטים מעשיים \n      ועד לבניית תיקי עבודות בעולם האמיתי, אנו מעניקים לאנשי מקצוע את היכולת לקבל החלטות קריירה חכמות יותר, להשיג יותר, \n      וליצור יתרונות תחרותיים עבור עצמם ועבור מעסיקיהם העתידיים.",
-    "intro2_title": "הקדמה",
-    "intro2_para1": "מדעי נתונים הם יותר מקידוד—הם הבסיס להצלחה בקריירה, צמיחה מקצועית וחדשנות. \n      אנשי מקצוע שמקבלים חינוך איכותי במדעי נתונים נוטים יותר להשתחרר ממגבלות קריירה, \n      להוביל קריירות מוצלחות יותר, ולתרום להתקדמות טכנולוגית באופן חיובי. עם זאת, מיליונים עדיין מתמודדים עם \n      מחסומים כמו קורסים יקרים, חוסר בהכשרה מעשית וחומרי למידה מיושנים.",
-    "intro2_para2": "המשימה שלנו היא להסיר מחסומים אלו באמצעות אספקת קורסים מקיפים במדעי נתונים, \n      פרויקטים מעשיים וגישה למיומנויות רלוונטיות לתעשייה. באמצעות הוראה ממומחים, \n      הכשרה מעשית וסביבות למידה מכלילות, אנו יוצרים נתיבים שבהם \n      כל לומד יכול לשגשג ולהגיע למלוא הפוטנציאל הקריירי שלו.",
-    "strategies_title": "עמודי התווך המרכזיים של תוכנית מדעי הנתונים שלנו",
-    "strategy1_title": "יסודות תכנות",
-    "strategy1_para": "שליטה ב-Python, R ו-SQL למניפולציה של נתונים, ניתוח ומודלים סטטיסטיים.",
-    "strategy2_title": "למידת מכונה",
-    "strategy2_para": "למידת אלגוריתמים מונחי ומונחי לא-מונחי, הערכת מודלים ואסטרטגיות פריסה.",
-    "strategy3_title": "חזותיות נתונים",
-    "strategy3_para": "יצירת חזותיות מרתקות ולוחות מחוונים באמצעות כלים מודרניים כמו Tableau ו-Power BI.",
-    "strategy4_title": "פרויקטים בעולם האמיתי",
-    "strategy4_para": "בניית פרויקטי תיק עבודות עם מערכי נתונים אמיתיים להצגת מיומנויות למעסיקים פוטנציאליים.",
-    "challenges_title": "אתגרים בבניית קריירה במדעי נתונים",
-    "challenges_para1": "למרות הביקוש הגובר, מיליוני אנשי מקצוע עדיין ללא מיומנויות מדעי נתונים מתאימות. קורסים יקרים, תוכנית לימודים מיושנת, \n        חוסר בניסיון מעשי והנחיה מוגבלת מונעים מהם גישה לחינוך איכותי. \n        לומדים רבים שמתחילים מדעי נתונים נאבקים בשל תוכן מכריע, הנחיה \n        לא מספקת וחוסר בפרויקטים בעולם האמיתי.",
-    "challenges_para2": "פער החינוך הוא אתגר נוסף—ללא גישה לפלטפורמות למידה מודרניות והכשרה רלוונטית לתעשייה, מדעני נתונים שואפים נותרים מאחור. טיפול במכשולים אלו דורש קורסים מקיפים, הכשרה מעשית, \n        ותמיכה בקריירה כדי להבטיח שמימוש זכותו של כל לומד לחינוך איכותי במדעי נתונים יתממש.",
-    "list_title": "הגישה שלנו לפיתוח קריירה במדעי נתונים",
-    "list_item1": "מתן קורסים מקיפים במדעי נתונים ותמיכה בקריירה לאנשי מקצוע שואפים.",
-    "list_item2": "ציוד לומדים במיומנויות תכנות, כלי למידת מכונה וניסיון בפרויקטים בעולם האמיתי.",
-    "list_item3": "הכשרת מדעני נתונים להעניק תובנות משמעותיות ולבנות קריירות מוצלחות.",
-    "list_item4": "אספקת משאבי למידה, פרויקטי תיק עבודות והנחיה בקריירה לסטודנטים נזקקים.",
-    "list_item5": "יצירת קמפיינים להעלאת מודעות לקידום חשיבות מיומנויות מדעי נתונים להצלחה בקריירה.",
-    "future_title": "הדרך קדימה לקריירות מדעי נתונים",
-    "future_para1": "עתיד קריירות מדעי נתונים תלוי בחינוך איכותי. באמצעות הרחבת קורסים מקיפים, \n      בניית תוכניות הכשרה מעשיות נוספות והשקעה בתמיכה בקריירה, נוכל להבטיח שאף לומד לא יישאר מאחור. \n      צמצום הפער בין אנשי מקצוע מיומנים ללא מיומנים הוא חיוני לשוויון קריירה.",
-    "future_para2": "בעזרת התמיכה שלכם, נוכל ליצור פתרונות בני קיימא—העצמת לומדים עם המיומנויות \n      והידע שהם צריכים כדי לבנות קריירות מוצלחות. יחד, נוכל לבנות עתיד שבו \n      חינוך מדעי נתונים אינו פריבילגיה, אלא הזדמנות אוניברסלית לכל איש מקצוע.",
-    "contact_title": "התחילו את קריירת מדעי הנתונים שלכם היום",
-    "contact_para": "המחויבות שלכם יכולה להפוך את הקריירה שלכם. הצטרפו אלינו בהנגשת חינוך מדעי נתונים לכל איש מקצוע, בכל מקום.",
-    "contact_btn": "הירשמו עכשיו",
-
+    "footer_rights": "© 2025 Stackly Restaurant. כל הזכויות שמורות.",
   
   }
 };
@@ -574,9 +1092,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-    
-
-
 <!-- Section : 1 -->
 
 <style>
@@ -642,7 +1157,23 @@ document.addEventListener("DOMContentLoaded", () => {
     opacity: 0;
   }
 
+  .ai-hero-button {
+    display: inline-block;
+    padding: 14px 36px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(90deg, #00f7ff, #007bff);
+    border-radius: 12px;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+  }
 
+  .ai-hero-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00f7ff, 0 0 25px #007bff;
+  }
 
   /* Animations */
   @keyframes aiSlideIn {
@@ -682,465 +1213,489 @@ document.addEventListener("DOMContentLoaded", () => {
     .ai-hero-paragraph { font-size: 0.9rem; }
   }
 </style>
-<!-- 🔷 HERO SECTION END -->
 
-
-
-
-
-
-<style>
-/* General */
-section { width: 100%; padding: 50px 20px; box-sizing: border-box; }
-.container { max-width: 1450px; margin: auto; }
-
-/* Hero */
-.ml-hero {
-  background: #0b1945;
-  color: white;
-  text-align: center;
-  padding: 80px 20px;
-}
-.ml-hero h1 { font-size: 2.8rem; margin-bottom: 15px; }
-.ml-hero p { font-size: 1.2rem; }
-
-/* Intro */
-.ml-intro h2 { font-size: 2rem; margin-bottom: 15px; }
-.ml-intro p { margin-bottom: 15px; font-size: 1.1rem; line-height: 1.6; }
-
-/* Applications */
-.ml-applications { background: #edf0ee; }
-.app-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
-  margin-top: 20px;
-}
-.app-card {
-  background: white;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
-.app-card h3 { color: #0b1945; margin-bottom: 10px; }
-
-/* Challenges */
-.ml-challenges .container {
-  display: flex; align-items: center; gap: 40px; flex-wrap: wrap;
-}
-.challenge-content { flex: 1 1 600px; }
-.challenge-image { flex: 1 1 600px; text-align: center; }
-.challenge-image img { width: 100%; max-width: 550px; border-radius: 20px; }
-
-/* Trends */
-.ml-trends { background: black; color: white; }
-.ml-trends h2 { margin-bottom: 20px; }
-.ml-trends ul { list-style: none; padding: 0; }
-.ml-trends li { margin-bottom: 12px; font-size: 1.1rem; }
-
-/* Future */
-.ml-future { background: white; }
-.ml-future h2 { font-size: 2rem; margin-bottom: 15px; }
-.ml-future p { margin-bottom: 15px; font-size: 1.1rem; line-height: 1.6; }
-
-/* Responsive */
-@media (max-width: 768px) {
-  .app-grid { grid-template-columns: 1fr; }
-  .ml-hero h1 { font-size: 2rem; }
-  .ml-hero p { font-size: 1rem; }
-  .challenge-content h2 { font-size: 1.6rem; }
-}
-</style>
-
-
-
-
-
-
-
-
-
-   
-
-
-<style>
-    .contact-banner {
-        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
-                    url('https://images.pexels.com/photos/8867275/pexels-photo-8867275.jpeg');
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        text-align: center;
-        color: #ffffff;
-        padding: 80px 20px; /* Added padding */
-    }
-
-    .contact-banner-content h2 {
-        font-size: 2.5rem;
-        font-weight: 700;
-        margin-bottom: 1rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 1.2rem;
-        margin-bottom: 2rem;
-        max-width: 700px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .contact-banner .btn-primary {
-        background: #000000;
-        color: #ffffff;
-        padding: 12px 28px;
-        border-radius: 8px;
-        font-weight: 600;
-        text-decoration: none;
-        transition: all 0.3s ease-in-out;
-    }
-
-    .contact-banner .btn-primary:hover {
-        background: #ffffff;
-        color: #000000;
-        transform: translateY(-3px);
-        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    }
-
-    /* Tablet adjustments */
-@media (max-width: 992px) {
-    .contact-banner {
-        padding: 60px 20px;
-        background-attachment: scroll; /* avoid fixed issues on tabs */
-    }
-
-    .contact-banner-content h2 {
-        font-size: 2rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 1rem;
-        padding: 0 15px;
-    }
-}
-
-/* Mobile adjustments */
-@media (max-width: 600px) {
-    .contact-banner {
-        padding: 40px 15px;
-        background-attachment: scroll; /* fixed disabled for mobile */
-    }
-
-    .contact-banner-content h2 {
-        font-size: 1.6rem;
-        line-height: 1.3;
-        margin-bottom: 0.8rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 0.95rem;
-        line-height: 1.6;
-        text-align: justify;
-        margin-bottom: 1.5rem;
-    }
-
-    .contact-banner .btn-primary {
-        width: 100%;
-        max-width: 280px;
-        display: inline-block;
-        font-size: 0.95rem;
-        padding: 10px 20px;
-    }
-}
-
-</style>
-  
-
-
-
-
-
-
- <!-- Footer -->
-     <!-- Footer -->
-<footer class="site-footer">
-  <div class="footer-wrapper">
-    <div class="footer-grid">
-
-      <!-- Brand & About -->
-      <div class="footer-block footer-brand footer-block1">
-        <div class="footer-logo">
-          <img src="assets/images/stackly_logo_transparent.png" alt="logo">
-        </div>
-
-        <p style="text-align: justify;" data-i18n="footer_about">
-          Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.
-        </p>
-
-        <div class="social-links">
-          <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
-          <a href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
-          <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
-          <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-
-      <!-- Quick Links -->
-      <div class="footer-block footer-block2">
-        <h4 data-i18n="footer_quicklinks">Quick Links</h4>
-        <ul>
-          <li><a href="home.html"><span data-i18n="footer_home">Home</span></a></li>
-          <li><a href="home2.html"><span data-i18n="footer_home2">Home 2</span></a></li>
-          <li><a href="about.html"><span data-i18n="footer_aboutus">About Us</span></a></li>
-          <li><a href="services.html"><span data-i18n="footer_services">Services</span></a></li>
-          <li><a href="blog.html"><span data-i18n="footer_blog">Blog</span></a></li>
-          <li><a href="contact.html"><span data-i18n="footer_contact">Contact</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Services -->
-      <div class="footer-block footer-block3">
-        <h4 data-i18n="footer_services_title">Services</h4>
-        <ul>
-          <li><a href="service1.html"><span data-i18n="footer_service1">Programming & Development</span></a></li>
-          <li><a href="service2.html"><span data-i18n="footer_service2">Data Science & Analytics</span></a></li>
-          <li><a href="service3.html"><span data-i18n="footer_service3">Digital Marketing</span></a></li>
-          <li><a href="service4.html"><span data-i18n="footer_service4">Business & Entrepreneurship</span></a></li>
-          <li><a href="service5.html"><span data-i18n="footer_service5">Cloud Computing & DevOps</span></a></li>
-          <li><a href="service6.html"><span data-i18n="footer_service6">Career Development & Soft Skills</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="footer-block footer-block4">
-        <h4 data-i18n="footer_contactinfo">Contact Info</h4>
-        <ul>
-          <li><i class="fas fa-envelope"></i> <span data-i18n="footer_email">contact@stackly.in</span></li>
-          <li><i class="fas fa-phone"></i> <span data-i18n="footer_phone">+1 (555) 123-4567</span></li>
-          <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_location">123 Hyderabad, India</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Bottom -->
-    <div class="footer-bottom-bar">
-      <p data-i18n="footer_rights">&copy; 2025 Stackly. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
-
-
-<!-- Styles -->
-<style>
-.site-footer {
-  background: #0a0a0a;
-  color: #fff;
-  padding: 50px 20px 20px;
-  font-family: Arial, sans-serif;
-}
-
-.footer-wrapper {
-  max-width: 1200px; /* keeps equal left-right padding */
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.footer-block2 {
-  padding-inline-start: 100px; /* works for both ltr & rtl */
-}
-
-.footer-block3 {
-  padding-inline-start: 80px; /* works for both ltr & rtl */
-}
-
-.footer-block4 {
-  padding-inline-start: 60px; /* works for both ltr & rtl */
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 40px;
-  margin-bottom: 30px;
-}
-
-
-.footer-block h4 {
-  font-size: 1.2rem;
-  margin-bottom: 15px;
-  color: #f4f4f4;
-}
-
-.footer-block ul {
-  list-style: none;
-  padding: 0;
-}
-
-.footer-block ul li {
-  margin-bottom: 10px;
-  color: #ddd;
-}
-
-.footer-block ul li a {
-  color: #ddd;
-  text-decoration: none;
-  transition: color 0.3s;
-}
-
-.footer-block ul li a:hover {
-  color: #a68e4c;
-}
-
-.footer-bottom-bar {
-  text-align: center;
-  border-top: 1px solid rgba(255,255,255,0.1);
-  padding-top: 15px;
-  font-size: 0.9rem;
-  color: #bbb;
-}
-
-/* Responsive */
-@media (max-width: 900px) {
-  .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-  }
-}
-
-@media (max-width: 600px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    text-align: left;
-  }
-  .footer-block2{
-      padding-left: 0px;
-  }
-  .footer-block3{
-      padding-left: 0px;
-  }
-
-    .footer-block4{
-      padding-left: 0px;
-    }
-}
-</style>
 
 
 
 </div>
 
     <script src="assets/js/script.js"></script>
+
+<script>
+// Theme toggle functionality
+document.addEventListener('DOMContentLoaded', function() {
+  const toggleBtn = document.getElementById('toggleBtn');
+  let darkMode = localStorage.getItem('darkMode') === 'true';
+
+  function applyTheme() {
+    if (darkMode) {
+      document.body.classList.add('dark-mode');
+      toggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+    } else {
+      document.body.classList.remove('dark-mode');
+      toggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+    }
+  }
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      darkMode = !darkMode;
+      localStorage.setItem('darkMode', darkMode);
+      applyTheme();
+    });
+    applyTheme();
+  }
+});
+</script>
 </body>
 </html>
 
 <style>
-/* --- DARK MODE OVERRIDES --- */
-body.dark-mode {
+/* --- DARK MODE STYLES --- */
+
+/* AI Implementation Blog Section Dark Mode */
+body.dark-mode .ai-implementation-blog {
   background: #181a20 !important;
+}
+
+body.dark-mode .ai-implementation-blog .bg-white {
+  background: #181a20 !important;
+}
+
+/* AI Implementation Blog Text Dark Mode */
+body.dark-mode .ai-implementation-blog .text-black {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .header,
-body.dark-mode .nav-menu,
-body.dark-mode .dropdown-menu,
+body.dark-mode .ai-implementation-blog .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-gray-700 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-gray-500 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Badge Dark Mode */
+body.dark-mode .ai-implementation-blog .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Content Dark Mode */
+body.dark-mode .ai-implementation-blog .prose {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .prose h3 {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .prose p {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .prose .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Conclusion Section Dark Mode */
+body.dark-mode .ai-implementation-blog .bg-gradient-to-r {
+  background: linear-gradient(to right, rgba(0, 247, 255, 0.1), rgba(0, 247, 255, 0.05)) !important;
+}
+
+body.dark-mode .ai-implementation-blog .from-green-50 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-implementation-blog .to-green-100 {
+  background: rgba(0, 247, 255, 0.05) !important;
+}
+
+/* AI Implementation Blog Meta Icons Dark Mode */
+body.dark-mode .ai-implementation-blog .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Border Dark Mode */
+body.dark-mode .ai-implementation-blog .border-gray-200 {
+  border-color: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* AI Implementation Process Section Dark Mode */
+body.dark-mode .ai-implementation-process {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-gray-100 {
+  background: #181a20 !important;
+}
+
+/* AI Implementation Process Text Dark Mode */
+body.dark-mode .ai-implementation-process .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Badge Dark Mode */
+body.dark-mode .ai-implementation-process .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-process .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Step Icons Dark Mode */
+body.dark-mode .ai-implementation-process .bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Implementation Process Step Text Dark Mode */
+body.dark-mode .ai-implementation-process .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+/* AI Benefits Section Dark Mode */
+body.dark-mode .ai-benefits {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-benefits .bg-white {
+  background: #181a20 !important;
+}
+
+/* AI Benefits Text Dark Mode */
+body.dark-mode .ai-benefits .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-benefits .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-benefits .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Benefits Badge Dark Mode */
+body.dark-mode .ai-benefits .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-benefits .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Benefits Icons Dark Mode */
+body.dark-mode .ai-benefits .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-benefits .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Success Stories Section Dark Mode */
+body.dark-mode .ai-success-stories {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-success-stories .bg-gray-100 {
+  background: #181a20 !important;
+}
+
+/* AI Success Stories Text Dark Mode */
+body.dark-mode .ai-success-stories .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-success-stories .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-success-stories .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Success Stories Badge Dark Mode */
+body.dark-mode .ai-success-stories .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-success-stories .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Section Dark Mode */
+body.dark-mode .ai-contact-banner {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-white {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-gradient-to-r {
+  background: linear-gradient(to right, rgba(0, 247, 255, 0.1), rgba(0, 247, 255, 0.05)) !important;
+}
+
+body.dark-mode .ai-contact-banner .from-green-50 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-contact-banner .to-green-100 {
+  background: rgba(0, 247, 255, 0.05) !important;
+}
+
+/* AI Contact Banner Text Dark Mode */
+body.dark-mode .ai-contact-banner .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Badge Dark Mode */
+body.dark-mode .ai-contact-banner .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Buttons Dark Mode */
+body.dark-mode .ai-contact-banner .bg-green-600 {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-contact-banner .border-green-600 {
+  border-color: #00f7ff !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .border-green-600:hover {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+}
+
+/* AI Contact Banner Trust Indicators Dark Mode */
+body.dark-mode .ai-contact-banner .border-green-200 {
+  border-color: rgba(0, 247, 255, 0.2) !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+/* AI Footer Dark Mode */
+body.dark-mode .ai-footer {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .ai-footer .bg-gray-900 {
+  background: #1a1d24 !important;
+}
+
+/* AI Footer Text Dark Mode */
+body.dark-mode .ai-footer .text-white {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-300 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-400 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-footer .text-green-400 {
+  color: #00f7ff !important;
+}
+
+/* AI Footer Links Dark Mode */
+body.dark-mode .ai-footer a:hover {
+  color: #00f7ff !important;
+}
+
+/* AI Footer Social Icons Dark Mode */
+body.dark-mode .ai-footer .bg-blue-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-600:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-sky-500 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-sky-500:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-700 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-700:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #00f7ff, #00d4e6) !important;
+}
+
+body.dark-mode .ai-footer .bg-gradient-to-br:hover {
+  background: linear-gradient(to bottom right, #00d4e6, #00b8cc) !important;
+}
+
+/* AI Footer Contact Icons Dark Mode */
+body.dark-mode .ai-footer .w-8.h-8.bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .w-8.h-8.bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Footer Border Dark Mode */
+body.dark-mode .ai-footer .border-gray-700 {
+  border-color: rgba(0, 247, 255, 0.2) !important;
+}
+
+/* Header Dark Mode */
+body.dark-mode .header {
+  background: #1a1d24 !important;
+  border-bottom: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .nav-menu {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .dropdown-menu {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
 body.dark-mode .navigation {
-  background: #23272f !important;
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .logo h2 {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .logo h2,
-body.dark-mode .nav-link,
+body.dark-mode .nav-link {
+  color: #e0e0e0 !important;
+}
+
 body.dark-mode .nav-item a {
   color: #e0e0e0 !important;
 }
 
+/* Toggle Button Dark Mode */
 body.dark-mode .toggle-btn {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
+  background: #1a1d24 !important;
+  color: #00f7ff !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
 }
 
+body.dark-mode .toggle-btn:hover {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* Avatar Dark Mode */
 body.dark-mode .avatar-circle {
   background: #00f7ff !important;
   color: #181a20 !important;
 }
 
+/* Language Switcher Dark Mode */
+body.dark-mode .lang-switcher {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
+}
 
-
-body.dark-mode .ai-glow,
-body.dark-mode .ai-hero-title,
-body.dark-mode .ai-hero-paragraph {
+body.dark-mode .lang-switcher select {
+  background: #1a1d24 !important;
   color: #e0e0e0 !important;
-  text-shadow: none !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
 }
 
-body.dark-mode .ml-hero {
-  background: #23272f !important;
-  color: #00f7ff !important;
-}
-
-body.dark-mode .ml-intro,
-body.dark-mode .ml-applications,
-body.dark-mode .ml-challenges,
-body.dark-mode .ml-trends,
-body.dark-mode .ml-future {
-  background: #23272f !important;
+body.dark-mode .lang-switcher select option {
+  background: #1a1d24 !important;
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .app-card,
-body.dark-mode .challenge-content,
-body.dark-mode .challenge-image img {
-  background: #181a20 !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
+/* Mobile Menu Dark Mode */
+body.dark-mode .mobile-menu-wrapper {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
 }
 
-body.dark-mode .app-card h3,
-body.dark-mode .ml-intro h2,
-body.dark-mode .ml-challenges h2,
-body.dark-mode .ml-trends h2,
-body.dark-mode .ml-future h2 {
-  color: #00f7ff !important;
+body.dark-mode .hamburger-menu {
+  background: #1a1d24 !important;
 }
 
-body.dark-mode .ml-trends {
-  background: #181a20 !important;
-  color: #00f7ff !important;
-}
-
-body.dark-mode .ml-trends ul li {
-  color: #00f7ff !important;
-}
-
-body.dark-mode .contact-banner {
-  background: #23272f !important;
+body.dark-mode .hamburger-menu li a {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .contact-banner .btn-primary {
-  background: #00f7ff !important;
-  color: #181a20 !important;
+body.dark-mode .hamburger {
+  background: #e0e0e0 !important;
 }
 
-body.dark-mode .contact-banner .btn-primary:hover {
-  background: #181a20 !important;
-  color: #00f7ff !important;
-}
-
-body.dark-mode .footer,
-body.dark-mode .footer-content,
-body.dark-mode .footer-section,
-body.dark-mode .footer-bottom {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
-}
-
-body.dark-mode .footer-section h3,
-body.dark-mode .footer-section h4,
-body.dark-mode .footer-bottom p {
-  color: #00f7ff !important;
-}
-
-body.dark-mode .social-links a {
-  color: #00f7ff !important;
-}
 </style>

@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stackly - Education</title>
+    <title>Stackly - Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
@@ -13,10 +14,7 @@
     <div class="spinner"></div>
 </div>
 
-<div id="content" style="display:none;"></div>
-
-
-  <!-- Sticky Header -->
+<!-- Sticky Header -->
   <header class="header">
   <div class="container">
     <div class="nav-wrapper">
@@ -139,121 +137,516 @@
 <!-- Section : 1 -->
 <section class="ai-hero-section">
   <video autoplay muted loop playsinline class="ai-hero-bg-video">
-    <source src="video/site53_b1.mp4" type="video/mp4">
+    <source src="video/site85_b1.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
 
   <div class="ai-hero-overlay">
     <div class="ai-hero-content">
-      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="hero_title">Programming Mastery Guide</h1>
+      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="hero_title">Restaurant Management Best Practices</h1>
     </div>
   </div>
 </section>
 
+
 <!-- Section : 2 -->
-<section class="blog-intro">
-  <div class="container">
-    <h2 class="section-heading" data-i18n="intro_heading">Mastering Programming for Career Success</h2>
-    <p class="section-subtext" style="text-align: justify;" data-i18n="intro_para">
-      Programming remains one of the most transformative skills for modern professionals worldwide. 
-      The Programming Mastery Guide is not just about coding—it's about building practical applications, 
-      solving real-world problems, and creating opportunities for unprecedented career growth. Through comprehensive courses, 
-      hands-on projects, and expert instruction, we ensure that every learner can master programming 
-      to advance their career and drive innovation.
-      <br><br>
-      With cutting-edge curriculum, we're building comprehensive learning solutions that address career challenges at their core— 
-      from web development to mobile apps, empowering learners through practical coding and real-world project experience. 
-      Together, we can revolutionize how people learn programming and unlock potential with knowledge and skills.  
-    </p>
-    
+
+<!-- AI Implementation Blog Section -->
+<section class="ai-implementation-blog bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+      <!-- Blog Header -->
+      <div class="text-center mb-12">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="restaurant_blog_badge">
+          <i class="fas fa-utensils mr-2"></i>
+          Restaurant Management Guide
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="restaurant_blog_heading">
+          <span class="text-green-600" data-i18n="restaurant_text_management">Restaurant Management</span>
+          <span class="text-black" data-i18n="restaurant_text_practices">Best Practices</span>
+        </h2>
+        <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="restaurant_blog_desc">
+          Discover proven strategies and methodologies for successfully managing restaurant operations. Learn from industry experts and real-world success stories.
+        </p>
+      </div>
+
+      <!-- Blog Content -->
+      <div class="prose prose-lg max-w-none">
+        <div class="space-y-8 text-gray-600 leading-relaxed">
+          <!-- Introduction -->
+          <div class="text-lg">
+            <p data-i18n="restaurant_blog_intro">
+              Restaurant management has become a critical factor in modern dining success. However, many establishments struggle with operational challenges due to lack of proper planning, inadequate staff training, and insufficient customer service preparation. This comprehensive guide outlines the essential best practices that separate successful restaurant operations from costly failures.
+            </p>
+          </div>
+
+          <!-- Main Content Sections -->
+          <div class="space-y-12">
+            <!-- Section 1: Staff Training -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="restaurant_staff_title">
+                <span class="text-green-600" data-i18n="restaurant_staff_number">1. Prioritize Staff Training</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="restaurant_staff_content1">
+                  The foundation of any successful restaurant operation lies in the quality of your staff training. Before opening your doors, establishments must conduct comprehensive training programs to assess service standards, food safety protocols, and customer interaction skills across all team members.
+                </p>
+                <p data-i18n="restaurant_staff_content2">
+                  Well-trained, knowledgeable staff is not just a prerequisite—it's the cornerstone that determines the success or failure of your restaurant operations. Invest in robust training frameworks and establish clear service standards that align with your business objectives.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 2: Clear Menu Strategy -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="restaurant_menu_title">
+                <span class="text-green-600" data-i18n="restaurant_menu_number">2. Define Clear Menu Strategy</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="restaurant_menu_content1">
+                  Restaurant operations without clear menu strategy is like cooking without a recipe. Start by identifying specific customer preferences that your menu can satisfy, establish measurable profitability criteria, and align your culinary offerings with overall business goals.
+                </p>
+                <p data-i18n="restaurant_menu_content2">
+                  This strategic approach ensures that your menu investments deliver tangible customer value and provide a clear roadmap for measuring return on investment. Focus on creating memorable dining experiences rather than just serving food for its own sake.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 3: Customer Experience -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="restaurant_customer_title">
+                <span class="text-green-600" data-i18n="restaurant_customer_number">3. Focus on Customer Experience</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="restaurant_customer_content1">
+                  Rather than attempting to serve every customer type from day one, successful restaurants begin with focused customer experience strategies. These targeted approaches allow teams to learn, iterate, and refine their service before expanding to broader markets.
+                </p>
+                <p data-i18n="restaurant_customer_content2">
+                  Customer experience initiatives provide valuable insights into service challenges, customer satisfaction patterns, and business impact, enabling more informed decisions about broader operational improvements. This approach minimizes risk while maximizing customer loyalty opportunities.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 4: Inventory Management -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="restaurant_inventory_title">
+                <span class="text-green-600" data-i18n="restaurant_inventory_number">4. Invest in Inventory Management</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="restaurant_inventory_content1">
+                  Restaurant success depends heavily on having the right ingredients with the right quality. Invest in comprehensive inventory management systems that optimize existing supply chains and consider bringing in specialized suppliers where needed.
+                </p>
+                <p data-i18n="restaurant_inventory_content2">
+                  Foster a culture of continuous improvement and create cross-functional teams that combine culinary expertise with deep operational knowledge. This collaborative approach ensures that inventory solutions are both cost-effective and quality-focused.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 5: Quality Control -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="restaurant_quality_title">
+                <span class="text-green-600" data-i18n="restaurant_quality_number">5. Implement Continuous Quality Control</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="restaurant_quality_content1">
+                  Restaurant operations require ongoing quality monitoring and optimization to maintain standards and adapt to changing customer expectations. Establish comprehensive quality control frameworks that track food quality, service consistency, and customer satisfaction metrics.
+                </p>
+                <p data-i18n="restaurant_quality_content2">
+                  Regular quality assessments and performance evaluation ensure that your restaurant continues to deliver excellence as your business evolves. This proactive approach prevents quality degradation and maintains optimal customer satisfaction.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 6: Financial Management -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="restaurant_financial_title">
+                <span class="text-green-600" data-i18n="restaurant_financial_number">6. Ensure Financial Management</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="restaurant_financial_content1">
+                  As restaurant operations become more complex, financial management considerations become increasingly critical. Implement robust cost control measures, ensure compliance with financial regulations, and establish clear budgeting guidelines.
+                </p>
+                <p data-i18n="restaurant_financial_content2">
+                  This includes profit margin protection, expense transparency, and cost optimization strategies that build financial stability and ensure responsible restaurant operations. Financial management should be built into the restaurant system from the ground up, not added as an afterthought.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Conclusion -->
+          <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-2xl p-8 mt-12">
+            <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="restaurant_conclusion_title">
+              <span data-i18n="restaurant_conclusion_key_takeaways">Key Takeaways</span>
+            </h3>
+            <div class="space-y-4 text-lg text-gray-700">
+              <p data-i18n="restaurant_conclusion_content1">
+                Successful restaurant management is a journey that requires careful planning, continuous learning, and adaptive execution. By following these best practices—prioritizing staff training, defining clear menu strategy, focusing on customer experience, investing in inventory management, implementing quality control, and ensuring financial management—restaurants can significantly increase their chances of operational success.
+              </p>
+              <p data-i18n="restaurant_conclusion_content2">
+                Remember that restaurant management is not just about serving food; it's about creating memorable experiences, empowering your team, and building sustainable competitive advantages. With the right approach and commitment, effective management can become a powerful driver of restaurant growth and customer satisfaction.
+              </p>
+            </div>
+          </div>
+
+          <!-- Article Meta -->
+          <div class="mt-12 pt-8 border-t border-gray-200">
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 text-sm text-gray-500">
+              <div class="flex items-center">
+                <i class="fas fa-calendar mr-2 text-green-600"></i>
+                <span data-i18n="restaurant_published_date">Published: December 15, 2024</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-clock mr-2 text-green-600"></i>
+                <span data-i18n="restaurant_read_time">15 min read</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-eye mr-2 text-green-600"></i>
+                <span data-i18n="restaurant_views">12.5K views</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-user mr-2 text-green-600"></i>
+                <span data-i18n="restaurant_author">By Restaurant Management Team</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
   </div>
 </section>
 
 <!-- Section : 3 -->
-<section class="blog-content">
-  <div class="container narrow">
-    <h2 class="section-heading" data-i18n="content_heading">Why Programming Mastery Matters</h2>
-    <p data-i18n="content_para1">
-      Millions of professionals struggle with outdated skills and limited career opportunities every day. By mastering programming languages and modern development practices, 
-      we are not only addressing immediate career challenges but also improving problem-solving capabilities, 
-      technical expertise, and competitive advantage in the job market. 
-    </p>
 
-    <p data-i18n="content_para2">
-      Our courses focus on practical coding skills, real-world projects, and partnering with learners 
-      to create long-term career transformation. The Programming Mastery Guide is more than education—it's about creating a smarter, 
-      more skilled, and more successful professional ecosystem where every learner has the tools to thrive. 
-    </p>
+<!-- AI Implementation Process Section -->
+<section class="ai-implementation-process bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="restaurant_process_badge">
+        Management Process
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="restaurant_process_title">
+        Our Restaurant Management Process
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="restaurant_process_desc">
+        We follow a proven methodology to successfully manage restaurant operations that transform your dining experience and drive measurable customer satisfaction.
+      </p>
+    </div>
+
+    <!-- Process Steps -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      <!-- Step 1: Planning -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-clipboard-list text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="restaurant_step1_title">Planning</h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_step1_desc">
+          Analyze your restaurant needs and identify operational opportunities for maximum customer satisfaction.
+        </p>
+      </div>
+
+      <!-- Step 2: Setup -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-utensils text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="restaurant_step2_title">Setup</h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_step2_desc">
+          Create custom restaurant operations tailored to your specific dining concept.
+        </p>
+      </div>
+
+      <!-- Step 3: Operations -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-users text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="restaurant_step3_title">Operations</h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_step3_desc">
+          Train staff, optimize workflows, and test procedures for optimal service and reliability.
+        </p>
+      </div>
+
+      <!-- Step 4: Excellence -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-star text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="restaurant_step4_title">Excellence</h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_step4_desc">
+          Launch with comprehensive monitoring and continuous service improvement.
+        </p>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- Section : 4 -->
-<section class="tax-planning-highlights">
-  <div class="container">
-    <h2 class="section-heading" data-i18n="highlights_heading">Key Highlights of Our Programming Courses</h2>
-    <div class="trends-grid">
-      <div class="trend-card">
-        <h3 data-i18n="highlight1_title">Hands-On Projects</h3>
-        <p data-i18n="highlight1_desc">Building real-world applications and projects to develop practical coding skills and portfolio development.</p>
+
+<!-- AI Benefits Section -->
+<section class="ai-benefits bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="restaurant_benefits_badge">
+        Business Impact
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="restaurant_benefits_title">
+        Key Benefits of Restaurant Management
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="restaurant_benefits_desc">
+        Discover the transformative benefits that effective restaurant management brings to your establishment.
+      </p>
+    </div>
+
+    <!-- Benefits Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+      <!-- Benefit 1 -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-chart-line text-green-600 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="restaurant_benefit1_title">
+          <span data-i18n="restaurant_benefit1_efficiency">Improved Efficiency</span>
+        </h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_benefit1_desc">
+          Streamline operations and optimize workflows for 40% productivity gains.
+        </p>
       </div>
-      <div class="trend-card">
-        <h3 data-i18n="highlight2_title">Expert Instruction</h3>
-        <p data-i18n="highlight2_desc">Learning from industry professionals who provide mentorship and guidance for career advancement.</p>
+
+      <!-- Benefit 2 -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-brain text-green-600 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="restaurant_benefit2_title">
+          <span data-i18n="restaurant_benefit2_satisfaction">Customer Satisfaction</span>
+        </h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_benefit2_desc">
+          Deliver exceptional dining experiences that build customer loyalty and positive reviews.
+        </p>
       </div>
-      <div class="trend-card">
-        <h3 data-i18n="highlight3_title">Modern Technologies</h3>
-        <p data-i18n="highlight3_desc">Mastering current programming languages and frameworks that are in high demand in the job market.</p>
-      </div>
-      <div class="trend-card">
-        <h3 data-i18n="highlight4_title">Career Support</h3>
-        <p data-i18n="highlight4_desc">Empowering learners with job placement assistance and career development resources for success.</p>
+
+      <!-- Benefit 3 -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-dollar-sign text-green-600 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="restaurant_benefit3_title">Profit Optimization</h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_benefit3_desc">
+          Increase profitability by up to 30% through efficient operations and cost control.
+        </p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Section: 5 -->
-<section class="blog-image-highlight">
-  <div class="container">
-    <img src="https://i.pinimg.com/1200x/b1/70/f3/b170f38632dd8804206fccaef4916240.jpg" alt="Programming Mastery Guide" />
-    <p class="caption" data-i18n="image_caption1">Sharing Knowledge, Spreading Success</p>
-    <p class="caption" data-i18n="image_caption2">
-      Every course we offer represents more than education—it represents knowledge, skill development, and the power of coding. 
-      Through comprehensive programs and expert instruction, we reach learners who need career transformation most. Together, we can ensure that 
-      professionals not only learn but also excel and find career success for a better future.
-    </p>
+<!-- Section : 5 -->
+
+<!-- AI Success Stories Section -->
+<section class="ai-success-stories bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="restaurant_success_badge">
+        Success Stories
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="restaurant_success_title">
+        Real-World Restaurant Success Stories
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="restaurant_success_desc">
+        See how restaurants have transformed their operations with our management expertise.
+      </p>
+    </div>
+
+    <!-- Success Stats -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Stat 1 -->
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="95">95%</div>
+        <h3 class="text-xl font-bold text-black mb-2" data-i18n="restaurant_stat1_title">Customer Satisfaction</h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_stat1_desc">
+          Of restaurants achieve excellent customer satisfaction ratings
+        </p>
+      </div>
+
+      <!-- Stat 2 -->
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="50">50+</div>
+        <h3 class="text-xl font-bold text-black mb-2" data-i18n="restaurant_stat2_title">Restaurants Managed</h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_stat2_desc">
+          Successful restaurant operations across various cuisines
+        </p>
+      </div>
+
+      <!-- Stat 3 -->
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="3">3x</div>
+        <h3 class="text-xl font-bold text-black mb-2" data-i18n="restaurant_stat3_title">Revenue Growth</h3>
+        <p class="text-gray-600 text-sm" data-i18n="restaurant_stat3_desc">
+          Average revenue increase for our managed restaurants
+        </p>
+      </div>
+    </div>
   </div>
 </section>
+
+
 
 <!-- Section : 6 -->
-<section class="tax-future">
-  <div class="container">
-    <div class="future-content">
-      <h2 data-i18n="future_heading">The Road Ahead in Programming Education</h2>
-      <p style="text-align: justify;" data-i18n="future_para1">
-        Career transformation is a challenge we can overcome—if we work together. Our mission is to expand programming education networks, 
-        build stronger industry partnerships, and invest in skill-driven initiatives that reduce career limitations. 
-        With every course and every coding project, we move closer to a world where no learner is left behind.
-      </p>
-      <p style="text-align: justify;" data-i18n="future_para2">
-        The future of professional development lies in practical skills—supporting hands-on learning, reducing knowledge gaps, 
-        and empowering learners with programming capabilities. By joining hands, we can create a skill-powered tomorrow where 
-        every professional grows up skilled and every learner has the knowledge they need to thrive.
-      </p>
+
+<!-- AI Contact Banner Section -->
+<section class="ai-contact-banner bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-3xl p-8 md:p-12 lg:p-16 text-center">
+      <div class="max-w-4xl mx-auto">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="restaurant_contact_badge">
+          Ready to Excel?
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="restaurant_contact_heading">
+          Start Your Restaurant Management Journey
+        </h2>
+        <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-i18n="restaurant_contact_desc">
+          Join us in our mission to transform restaurants with management expertise and innovative solutions. Together, we can ensure no establishment is left behind in the culinary excellence revolution.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors" data-i18n="restaurant_contact_btn">
+            <i class="fas fa-utensils mr-2"></i>
+            Get Started with Management
+          </a>
+          <a href="services.html" class="inline-flex items-center justify-center px-8 py-4 border-2 border-green-600 text-green-600 font-semibold rounded-xl hover:bg-green-600 hover:text-white transition-colors" data-i18n="restaurant_explore_solutions">
+            <i class="fas fa-eye mr-2"></i>
+            Explore Restaurant Services
+          </a>
+        </div>
+        
+        <!-- Trust Indicators -->
+        <div class="mt-12 pt-8 border-t border-green-200">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-shield-alt text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="restaurant_trust_quality">Quality Assurance</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-clock text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="restaurant_trust_support">24/7 Support</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-check-circle text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="restaurant_trust_results">Proven Results</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- Section : 7 -->
-<section class="contact-banner section-padding">
-    <div class="container">
-        <div class="contact-banner-content">
-          <h2 data-i18n="contact_heading">Start Your Programming Journey</h2>
-          <p data-i18n="contact_para">Join us in our mission to transform careers with programming mastery and coding skills. Together, we can make sure no learner is left behind.</p>
-          <a href="contact.html" class="btn btn-primary" data-i18n="contact_btn">Enroll Now</a>
-        </div>        
-    </div>
-</section>
+
+
+
+<!-- Footer Section -->
+
+    
+     <!-- AI Footer -->
+     <footer class="ai-footer bg-gray-900 py-12 md:py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Main Footer Content -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mb-12">
+          
+          <!-- Brand & About -->
+          <div class="lg:col-span-1 pr-0 md:pr-4 lg:pr-6">
+            <div class="mb-6">
+              <img src="assets/images/stackly_logo_transparent.png" alt="Stackly AI Logo" class="h-12 w-auto">
+            </div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-6 text-justify" data-i18n="footer_about">
+              Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.
+            </p>
+            <div class="flex space-x-4">
+              <a href="https://www.facebook.com/" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                <i class="fab fa-facebook text-white text-sm"></i>
+              </a>
+              <a href="https://twitter.com/" class="w-10 h-10 bg-sky-500 rounded-full flex items-center justify-center hover:bg-sky-600 transition-colors">
+                <i class="fab fa-twitter text-white text-sm"></i>
+              </a>
+              <a href="https://www.linkedin.com/" class="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center hover:bg-blue-800 transition-colors">
+                <i class="fab fa-linkedin text-white text-sm"></i>
+              </a>
+              <a href="https://www.instagram.com/" class="w-10 h-10 bg-gradient-to-br from-yellow-400 via-red-500 to-purple-600 rounded-full flex items-center justify-center hover:from-yellow-500 hover:via-red-600 hover:to-purple-700 transition-all">
+                <i class="fab fa-instagram text-white text-sm"></i>
+              </a>
+            </div>
+          </div>
+  
+          <!-- Quick Links -->
+          <div class="pl-0 md:pl-8 lg:pl-32">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_quicklinks">Quick Links</h4>
+            <ul class="space-y-3">
+              <li><a href="home.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home">Home</a></li>
+              <li><a href="home2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home2">Home 2</a></li>
+              <li><a href="about.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_aboutus">About Us</a></li>
+              <li><a href="services.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_services">Services</a></li>
+              <li><a href="blog.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_blog">Blog</a></li>
+              <li><a href="contact.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_contact">Contact</a></li>
+            </ul>
+          </div>
+  
+          <!-- Restaurant Services -->
+          <div class="pr-0 md:pl-6 lg:pl-20">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_services_title">Restaurant Services</h4>
+            <ul class="space-y-3">
+              <li><a href="service1.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service1">Fine Dining</a></li>
+              <li><a href="service2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service2">Catering</a></li>
+              <li><a href="service3.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service3">Private Events</a></li>
+              <li><a href="service4.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service4">Takeout</a></li>
+              <li><a href="service5.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service5">Delivery</a></li>
+              <li><a href="service6.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service6">Special Menus</a></li>
+            </ul>
+          </div>
+  
+          <!-- Contact Info -->
+          <div class="pr-0 md:pl-8 lg:pl-24">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_contactinfo">Contact Info</h4>
+            <ul class="space-y-4">
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-envelope text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_email">contact@stackly.in</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-phone text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_phone">+1 (555) 123-4567</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-map-marker-alt text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_location">123 Hyderabad, India</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+  
+  
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-700 pt-8">
+          <div class="text-center">
+            <p class="text-gray-400 text-sm" data-i18n="footer_rights">&copy; 2025 Stackly Restaurant. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  
+
+  
 
 
 <script>
@@ -280,7 +673,90 @@ const translations = {
     "contact": "Contact",
     "logout": "Logout",
 
-     "footer_about": "Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.",
+
+    "hero_title": "Restaurant Management Best Practices",
+    "restaurant_blog_badge": "Restaurant Management Guide",
+    "restaurant_blog_heading": "Restaurant Management Best Practices",
+    "restaurant_blog_desc": "Discover proven strategies and methodologies for successfully managing restaurant operations. Learn from industry experts and real-world success stories.",
+    "restaurant_blog_intro": "Restaurant management has become a critical factor in modern dining success. However, many establishments struggle with operational challenges due to lack of proper planning, inadequate staff training, and insufficient customer service preparation. This comprehensive guide outlines the essential best practices that separate successful restaurant operations from costly failures.",
+    "restaurant_staff_title": "1. Prioritize Staff Training",
+    "restaurant_staff_content1": "The foundation of any successful restaurant operation lies in the quality of your staff training. Before opening your doors, establishments must conduct comprehensive training programs to assess service standards, food safety protocols, and customer interaction skills across all team members.",
+    "restaurant_staff_content2": "Well-trained, knowledgeable staff is not just a prerequisite—it's the cornerstone that determines the success or failure of your restaurant operations. Invest in robust training frameworks and establish clear service standards that align with your business objectives.",
+    "restaurant_menu_title": "2. Define Clear Menu Strategy",
+    "restaurant_menu_content1": "Restaurant operations without clear menu strategy is like cooking without a recipe. Start by identifying specific customer preferences that your menu can satisfy, establish measurable profitability criteria, and align your culinary offerings with overall business goals.",
+    "restaurant_menu_content2": "This strategic approach ensures that your menu investments deliver tangible customer value and provide a clear roadmap for measuring return on investment. Focus on creating memorable dining experiences rather than just serving food for its own sake.",
+    "restaurant_customer_title": "3. Focus on Customer Experience",
+    "restaurant_customer_content1": "Rather than attempting to serve every customer type from day one, successful restaurants begin with focused customer experience strategies. These targeted approaches allow teams to learn, iterate, and refine their service before expanding to broader markets.",
+    "restaurant_customer_content2": "Customer experience initiatives provide valuable insights into service challenges, customer satisfaction patterns, and business impact, enabling more informed decisions about broader operational improvements. This approach minimizes risk while maximizing customer loyalty opportunities.",
+    "restaurant_inventory_title": "4. Invest in Inventory Management",
+    "restaurant_inventory_content1": "Restaurant success depends heavily on having the right ingredients with the right quality. Invest in comprehensive inventory management systems that optimize existing supply chains and consider bringing in specialized suppliers where needed.",
+    "restaurant_inventory_content2": "Foster a culture of continuous improvement and create cross-functional teams that combine culinary expertise with deep operational knowledge. This collaborative approach ensures that inventory solutions are both cost-effective and quality-focused.",
+    "restaurant_quality_title": "5. Implement Continuous Quality Control",
+    "restaurant_quality_content1": "Restaurant operations require ongoing quality monitoring and optimization to maintain standards and adapt to changing customer expectations. Establish comprehensive quality control frameworks that track food quality, service consistency, and customer satisfaction metrics.",
+    "restaurant_quality_content2": "Regular quality assessments and performance evaluation ensure that your restaurant continues to deliver excellence as your business evolves. This proactive approach prevents quality degradation and maintains optimal customer satisfaction.",
+    "restaurant_financial_title": "6. Ensure Financial Management",
+    "restaurant_financial_content1": "As restaurant operations become more complex, financial management considerations become increasingly critical. Implement robust cost control measures, ensure compliance with financial regulations, and establish clear budgeting guidelines.",
+    "restaurant_financial_content2": "This includes profit margin protection, expense transparency, and cost optimization strategies that build financial stability and ensure responsible restaurant operations. Financial management should be built into the restaurant system from the ground up, not added as an afterthought.",
+    "restaurant_conclusion_title": "Key Takeaways",
+    "restaurant_conclusion_content1": "Successful restaurant management is a journey that requires careful planning, continuous learning, and adaptive execution. By following these best practices—prioritizing staff training, defining clear menu strategy, focusing on customer experience, investing in inventory management, implementing quality control, and ensuring financial management—restaurants can significantly increase their chances of operational success.",
+    "restaurant_conclusion_content2": "Remember that restaurant management is not just about serving food; it's about creating memorable experiences, empowering your team, and building sustainable competitive advantages. With the right approach and commitment, effective management can become a powerful driver of restaurant growth and customer satisfaction.",
+    "ai_trust_support": "24/7 Support",
+    "ai_trust_results": "Proven Results",
+    "ai_conclusion_key_takeaways": "Key Takeaways",
+    "restaurant_published_date": "Published: December 15, 2024",
+    "restaurant_read_time": "15 min read",
+    "restaurant_views": "12.5K views",
+    "restaurant_author": "By Restaurant Management Team",
+    "restaurant_process_badge": "Management Process",
+    "restaurant_process_title": "Our Restaurant Management Process",
+    "restaurant_process_desc": "We follow a proven methodology to successfully manage restaurant operations that transform your dining experience and drive measurable customer satisfaction.",
+    "restaurant_step1_title": "Planning",
+    "restaurant_step1_desc": "Analyze your restaurant needs and identify operational opportunities for maximum customer satisfaction.",
+    "restaurant_step2_title": "Setup",
+    "restaurant_step2_desc": "Create custom restaurant operations tailored to your specific dining concept.",
+    "restaurant_step3_title": "Operations",
+    "restaurant_step3_desc": "Train staff, optimize workflows, and test procedures for optimal service and reliability.",
+    "restaurant_step4_title": "Excellence",
+    "restaurant_step4_desc": "Launch with comprehensive monitoring and continuous service improvement.",
+    "restaurant_benefits_badge": "Business Impact",
+    "restaurant_benefits_title": "Key Benefits of Restaurant Management",
+    "restaurant_benefits_desc": "Discover the transformative benefits that effective restaurant management brings to your establishment.",
+    "restaurant_benefit1_title": "Improved Efficiency",
+    "restaurant_benefit1_desc": "Streamline operations and optimize workflows for 40% productivity gains.",
+    "restaurant_benefit2_title": "Customer Satisfaction",
+    "restaurant_benefit2_desc": "Deliver exceptional dining experiences that build customer loyalty and positive reviews.",
+    "restaurant_benefit3_title": "Profit Optimization",
+    "restaurant_benefit3_desc": "Increase profitability by up to 30% through efficient operations and cost control.",
+    "restaurant_success_badge": "Success Stories",
+    "restaurant_success_title": "Real-World Restaurant Success Stories",
+    "restaurant_success_desc": "See how restaurants have transformed their operations with our management expertise.",
+    "restaurant_stat1_title": "Customer Satisfaction",
+    "restaurant_stat1_desc": "Of restaurants achieve excellent customer satisfaction ratings",
+    "restaurant_stat2_title": "Restaurants Managed",
+    "restaurant_stat2_desc": "Successful restaurant operations across various cuisines",
+    "restaurant_stat3_title": "Revenue Growth",
+    "restaurant_stat3_desc": "Average revenue increase for our managed restaurants",
+    "restaurant_contact_badge": "Ready to Excel?",
+    "restaurant_contact_heading": "Start Your Restaurant Management Journey",
+    "restaurant_contact_desc": "Join us in our mission to transform restaurants with management expertise and innovative solutions. Together, we can ensure no establishment is left behind in the culinary excellence revolution.",
+    "restaurant_explore_solutions": "Explore Restaurant Services",
+    "restaurant_trust_quality": "Quality Assurance",
+    "restaurant_trust_support": "24/7 Support",
+    "restaurant_trust_results": "Proven Results",
+    "restaurant_text_management": "Restaurant Management",
+    "restaurant_text_practices": "Best Practices",
+    "restaurant_staff_number": "1. Prioritize Staff Training",
+    "restaurant_menu_number": "2. Define Clear Menu Strategy",
+    "restaurant_customer_number": "3. Focus on Customer Experience",
+    "restaurant_inventory_number": "4. Invest in Inventory Management",
+    "restaurant_quality_number": "5. Implement Continuous Quality Control",
+    "restaurant_financial_number": "6. Ensure Financial Management",
+    "restaurant_conclusion_key_takeaways": "Key Takeaways",
+    "restaurant_benefit1_efficiency": "Improved Efficiency",
+    "restaurant_benefit2_satisfaction": "Customer Satisfaction",
+    
+     // Footer translations
+     "footer_about": "Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.",
     "footer_quicklinks": "Quick Links",
     "footer_home": "Home",
     "footer_home2": "Home 2",
@@ -288,44 +764,21 @@ const translations = {
     "footer_services": "Services",
     "footer_blog": "Blog",
     "footer_contact": "Contact",
-    "footer_services_title": "Services",
-    "footer_service1": "Programming & Development",
-    "footer_service2": "Data Science & Analytics",
-    "footer_service3": "Digital Marketing",
-    "footer_service4": "Business & Entrepreneurship",
-    "footer_service5": "Cloud Computing & DevOps",
-    "footer_service6": "Career Development & Soft Skills",
+    "footer_services_title": "Restaurant Services",
+    "footer_service1": "Fine Dining",
+    "footer_service2": "Catering",
+    "footer_service3": "Private Events",
+    "footer_service4": "Takeout",
+    "footer_service5": "Delivery",
+    "footer_service6": "Special Menus",
     "footer_contactinfo": "Contact Info",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 Hyderabad, India",
-    "footer_rights": "© 2025 Stackly. All rights reserved.",
-     
-     "hero_title": "Programming Mastery Guide",
-    "intro_heading": "Mastering Programming for Career Success",
-    "intro_para": "Programming remains one of the most transformative skills for modern professionals worldwide. \n      The Programming Mastery Guide is not just about coding—it's about building practical applications, \n      solving real-world problems, and creating opportunities for unprecedented career growth. Through comprehensive courses, \n      hands-on projects, and expert instruction, we ensure that every learner can master programming \n      to advance their career and drive innovation.\n      <br><br>\n      With cutting-edge curriculum, we're building comprehensive learning solutions that address career challenges at their core— \n      from web development to mobile apps, empowering learners through practical coding and real-world project experience. \n      Together, we can revolutionize how people learn programming and unlock potential with knowledge and skills.",
-    "content_heading": "Why Programming Mastery Matters",
-    "content_para1": "Millions of professionals struggle with outdated skills and limited career opportunities every day. By mastering programming languages and modern development practices, \n      we are not only addressing immediate career challenges but also improving problem-solving capabilities, \n      technical expertise, and competitive advantage in the job market.",
-    "content_para2": "Our courses focus on practical coding skills, real-world projects, and partnering with learners \n      to create long-term career transformation. The Programming Mastery Guide is more than education—it's about creating a smarter, \n      more skilled, and more successful professional ecosystem where every learner has the tools to thrive.",
-    "highlights_heading": "Key Highlights of Our Programming Courses",
-    "highlight1_title": "Hands-On Projects",
-    "highlight1_desc": "Building real-world applications and projects to develop practical coding skills and portfolio development.",
-    "highlight2_title": "Expert Instruction",
-    "highlight2_desc": "Learning from industry professionals who provide mentorship and guidance for career advancement.",
-    "highlight3_title": "Modern Technologies",
-    "highlight3_desc": "Mastering current programming languages and frameworks that are in high demand in the job market.",
-    "highlight4_title": "Career Support",
-    "highlight4_desc": "Empowering learners with job placement assistance and career development resources for success.",
-    "image_caption1": "Sharing Knowledge, Spreading Success",
-    "image_caption2": "Every course we offer represents more than education—it represents knowledge, skill development, and the power of coding. \n      Through comprehensive programs and expert instruction, we reach learners who need career transformation most. Together, we can ensure that \n      professionals not only learn but also excel and find career success for a better future.",
-    "future_heading": "The Road Ahead in Programming Education",
-    "future_para1": "Career transformation is a challenge we can overcome—if we work together. Our mission is to expand programming education networks, \n        build stronger industry partnerships, and invest in skill-driven initiatives that reduce career limitations. \n        With every course and every coding project, we move closer to a world where no learner is left behind.",
-    "future_para2": "The future of professional development lies in practical skills—supporting hands-on learning, reducing knowledge gaps, \n        and empowering learners with programming capabilities. By joining hands, we can create a skill-powered tomorrow where \n        every professional grows up skilled and every learner has the knowledge they need to thrive.",
-    "contact_heading": "Start Your Programming Journey",
-    "contact_para": "Join us in our mission to transform careers with programming mastery and coding skills. Together, we can make sure no learner is left behind.",
-    "contact_btn": "Enroll Now",
+    "footer_rights": "© 2025 Stackly Restaurant. All rights reserved.",
 
-       
+    
+    
   },
   ar: {
      "home": "الرئيسية",
@@ -348,52 +801,113 @@ const translations = {
     "contact": "اتصل بنا",
     "logout": "تسجيل الخروج",
 
-    "footer_about": "منصة أدوات الذكاء الاصطناعي الرائدة، تمكّن الشركات من خلال التعلم الآلي والأتمتة والتحليلات التنبؤية والحلول الذكية لدفع الابتكار والنمو.",
+    
+    // Footer
+    "footer_about": "تقديم تجارب طعام استثنائية بمكونات طازجة ومطبخ مبتكر وضيافة دافئة ولحظات لا تُنسى. تمكين الضيوف للاستمتاع بالنكهات الأصيلة وخلق ذكريات دائمة مع العائلة والأصدقاء.",
     "footer_quicklinks": "روابط سريعة",
     "footer_home": "الرئيسية",
-    "footer_home2": "الصفحة الرئيسية 2",
+    "footer_home2": "الرئيسية 2",
     "footer_aboutus": "معلومات عنا",
     "footer_services": "الخدمات",
-    "footer_blog": "مدونة",
+    "footer_blog": "المدونة",
     "footer_contact": "اتصل بنا",
-    "footer_services_title": "الخدمات",
-    "footer_service1": "البرمجة والتطوير",
-    "footer_service2": "علم البيانات والتحليلات",
-    "footer_service3": "التسويق الرقمي",
-    "footer_service4": "الأعمال والريادة",
-    "footer_service5": "الحوسبة السحابية وعمليات التطوير",
-    "footer_service6": "تطوير المسار المهني والمهارات الشخصية",
+    "footer_services_title": "خدمات المطاعم",
+    "footer_service1": "طعام راقي",
+    "footer_service2": "خدمة الطعام",
+    "footer_service3": "أحداث خاصة",
+    "footer_service4": "طلبات خارجية",
+    "footer_service5": "توصيل",
+    "footer_service6": "قوائم خاصة",
     "footer_contactinfo": "معلومات الاتصال",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 حيدر أباد، الهند",
-    "footer_rights": "© 2025 Stackly. جميع الحقوق محفوظة.",
-  
-    "hero_title": "دليل إتقان البرمجة",
-    "intro_heading": "إتقان البرمجة لنجاح مهني",
-    "intro_para": "تظل البرمجة أحد أكثر المهارات التحويلية للمهنيين الحديثين في جميع أنحاء العالم. \n      دليل إتقان البرمجة ليس مجرد ترميز—إنه بناء تطبيقات عملية، \n      حل المشاكل الواقعية، وخلق فرص لنمو مهني غير مسبوق. من خلال دورات شاملة، \n      مشاريع عملية، وتعليم من الخبراء، نضمن أن كل متعلم يمكنه إتقان البرمجة \n      لتطوير مهنته ودفع الابتكار.\n      <br><br>\n      بمناهج متطورة، نبني حلول تعليمية شاملة تعالج تحديات مهنية في جوهرها— \n      من تطوير الويب إلى تطبيقات الهاتف المحمول، تمكين المتعلمين من خلال الترميز العملي وخبرة المشاريع الواقعية. \n      معًا، يمكننا إحداث ثورة في طريقة تعلم الناس للبرمجة وإطلاق الإمكانات بالمعرفة والمهارات.",
-    "content_heading": "لماذا يعتبر إتقان البرمجة مهمًا",
-    "content_para1": "تعاني ملايين المهنيين من المهارات القديمة وفرص مهنية محدودة كل يوم. من خلال إتقان لغات البرمجة وممارسات التطوير الحديثة، \n      نحن لا نعالج التحديات المهنية الفورية فحسب، بل نحسن أيضًا قدرات حل المشاكل، \n      الخبرة التقنية، والميزة التنافسية في سوق العمل.",
-    "content_para2": "تركز دوراتنا على مهارات الترميز العملية، المشاريع الواقعية، والشراكة مع المتعلمين \n      لخلق تحول مهني طويل الأمد. دليل إتقان البرمجة أكثر من مجرد تعليم—إنه خلق نظام بيئي مهني أذكى، \n      أكثر مهارة، وأكثر نجاحًا حيث يملك كل متعلم الأدوات للازدهار.",
-    "highlights_heading": "أبرز ملامح دورات البرمجة لدينا",
-    "highlight1_title": "مشاريع عملية",
-    "highlight1_desc": "بناء تطبيقات ومشاريع واقعية لتطوير مهارات الترميز العملية وتطوير المحفظة.",
-    "highlight2_title": "تعليم من الخبراء",
-    "highlight2_desc": "التعلم من المهنيين في الصناعة الذين يقدمون الإرشاد والتوجيه للتقدم المهني.",
-    "highlight3_title": "تقنيات حديثة",
-    "highlight3_desc": "إتقان لغات البرمجة وإطارات العمل الحالية التي مطلوبة بشدة في سوق العمل.",
-    "highlight4_title": "دعم مهني",
-    "highlight4_desc": "تمكين المتعلمين بمساعدة التوظيف وموارد التطوير المهني للنجاح.",
-    "image_caption1": "مشاركة المعرفة، نشر النجاح",
-    "image_caption2": "كل دورة نقدمها تمثل أكثر من مجرد تعليم—إنها تمثل المعرفة، تطوير المهارات، وقوة الترميز. \n      من خلال البرامج الشاملة والتعليم من الخبراء، نصل إلى المتعلمين الذين يحتاجون إلى التحول المهني أكثر. معًا، يمكننا ضمان أن \n      المهنيين لا يتعلمون فحسب، بل يتفوقون ويجدون النجاح المهني من أجل مستقبل أفضل.",
-    "future_heading": "الطريق إلى الأمام في تعليم البرمجة",
-    "future_para1": "التحول المهني تحدٍ يمكننا التغلب عليه—إذا عملنا معًا. مهمتنا هي توسيع شبكات تعليم البرمجة، \n        بناء شراكات صناعية أقوى، والاستثمار في مبادرات يقودها المهارات تقلل من القيود المهنية. \n        مع كل دورة وكل مشروع ترميز، نقترب أكثر من عالم لا يُترك فيه أي متعلم خلف الركب.",
-    "future_para2": "مستقبل التطوير المهني يكمن في المهارات العملية—دعم التعلم العملي، تقليل فجوات المعرفة، \n        وتمكين المتعلمين بقدرات البرمجة. من خلال الانضمام معًا، يمكننا خلق غد مدعوم بالمهارات حيث \n        ينمو كل مهني بمهارة ويملك كل متعلم المعرفة التي يحتاجها للازدهار.",
-    "contact_heading": "ابدأ رحلة البرمجة الخاصة بك",
-    "contact_para": "انضم إلينا في مهمتنا لتحويل المهن بإتقان البرمجة ومهارات الترميز. معًا، يمكننا التأكد من أن لا يُترك أي متعلم خلف الركب.",
-    "contact_btn": "سجل الآن",
+    "footer_rights": "© 2025 Stackly Restaurant. جميع الحقوق محفوظة.",
+
+    "hero_title": "أفضل ممارسات إدارة المطاعم",
+"restaurant_blog_badge": "دليل إدارة المطاعم",
+"restaurant_blog_heading": "أفضل ممارسات إدارة المطاعم",
+"restaurant_blog_desc": "اكتشف استراتيجيات ومنهجيات مثبتة لإدارة عمليات المطاعم بنجاح. تعلّم من خبراء الصناعة وقصص النجاح الواقعية.",
+"restaurant_blog_intro": "أصبحت إدارة المطاعم عاملًا حاسمًا في نجاح المطاعم الحديثة. ومع ذلك، تواجه العديد من المنشآت تحديات تشغيلية بسبب نقص التخطيط السليم، وعدم كفاية تدريب الموظفين، وضعف التحضير لخدمة العملاء. يقدّم هذا الدليل الشامل الممارسات الأساسية التي تميز العمليات الناجحة في المطاعم عن تلك التي تتكبّد خسائر.",
+"restaurant_staff_title": "1. إعطاء الأولوية لتدريب الموظفين",
+"restaurant_staff_content1": "تكمن أساسيات أي عملية مطعم ناجحة في جودة تدريب فريق العمل. قبل افتتاح أبوابك، يجب على المنشآت إجراء برامج تدريب شاملة لتقييم معايير الخدمة، وبروتوكولات سلامة الغذاء، ومهارات التفاعل مع العميل عبر جميع أعضاء الفريق.",
+"restaurant_staff_content2": "الموظفون المدربون جيدًا، والمعرفة لديهم ليست مجرد مطلب مسبق — إنما هي حجر الزاوية الذي يُحدّد نجاح أو فشل عمليات المطعم. استثمر في أُطر تدريب قوية وحدّد معايير خدمة واضحة تتماشى مع أهداف عملك.",
+"restaurant_menu_title": "2. تحديد استراتيجية قائمة طعام واضحة",
+"restaurant_menu_content1": "تشغيل مطعم بدون استراتيجية قائمة واضحة يشبه الطهي بدون وصفة. ابدأ بتحديد تفضيلات العملاء التي يمكن لقائمتك تلبيةها، وضع معايير ربحية قابلة للقياس، ومواءمة عروضك الطهوية مع أهداف العمل العامة.",
+"restaurant_menu_content2": "تضمن هذه المقاربة الاستراتيجية أن استثماراتك في القائمة تقدّم قيمة حقيقية للعميل وتوفّر خارطة طريق واضحة لقياس العائد على الاستثمار. ركّز على خلق تجارب طعام لا تُنسى بدلًا من مجرد تقديم الطعام لمجرد الطعام.",
+"restaurant_customer_title": "3. التركيز على تجربة العميل",
+"restaurant_customer_content1": "بدلًا من محاولة خدمة كل نوع من العملاء من اليوم الأول، تبدأ المطاعم الناجحة باستراتيجيات تجربة عميل مركّزة. تتيح هذه المقاربات المستهدفة للفرق تعلّمًا أفضل، وتكرار التجربة، وصقل الخدمة قبل التوسّع إلى أسواق أوسع.",
+"restaurant_customer_content2": "تقدّم مبادرات تجربة العميل رؤى قيّمة حول تحديات الخدمة، وأنماط رضا العملاء، وتأثير الأعمال، مما يمكّن من اتخاذ قرارات أكثر استنارة بشأن التحسينات التشغيلية الأوسع. هذه المقاربة تُقلّل المخاطر وتُعظّم فرص ولاء العملاء.",
+"restaurant_inventory_title": "4. الاستثمار في إدارة المخزون",
+"restaurant_inventory_content1": "يعتمد نجاح المطعم بدرجة كبيرة على توفر المكونات الصحيحة بجودة صحيحة. استثمر في أنظمة إدارة مخزون شاملة تُحسّن سلاسل التوريد القائمة واعتبر الاستعانة بموردين متخصصين عند الحاجة.",
+"restaurant_inventory_content2": "غذّ ثقافة التحسين المستمر وكون فرقًا عابرة للوظائف تجمع بين الخبرة الطهوية والمعرفة العميقة بالتشغيل. هذه المقاربة التعاونية تضمن أن حلول المخزون فعّالة من حيث التكلفة ومركّزة على الجودة.",
+"restaurant_quality_title": "5. تنفيذ مراقبة جودة مستمرة",
+"restaurant_quality_content1": "تتطلب عمليات المطعم مراقبة جودة مستمرة وتحوّلاً مستدامًا للحفاظ على المعايير ومواكبة توقعات العملاء المتغيّرة. أنشئ أُطرًا شاملة لمراقبة الجودة تتعقّب جودة الطعام، واتساق الخدمة، ومقاييس رضا العملاء.",
+"restaurant_quality_content2": "تضمن التقييمات الدورية للجودة وتقييم الأداء أن يواصل مطعمك تقديم التميز مع تطوّر عملك. هذه المقاربة الاستباقية تمنع تدهور الجودة وتحافظ على أقصى درجات رضا العملاء.",
+"restaurant_financial_title": "6. ضمان الإدارة المالية",
+"restaurant_financial_content1": "مع ازدياد تعقيد عمليات المطاعم، تصبح اعتبارات الإدارة المالية أكثر حرجًا. طبّق تدابير قوية للرقابة على التكاليف، وتأكد من الامتثال للوائح المالية، وأرسِ خطوط إرشاد واضحة للميزانية.",
+"restaurant_financial_content2": "يتضمّن ذلك حماية هوامش الربح، وشفافية النفقات، واستراتيجيات تحسين التكاليف التي تبني استقرارًا ماليًا وتضمن تشغيل مطعم بمسؤولية. يجب أن تُبنى الإدارة المالية في نظام المطعم من الأساس، وليس أن تُضاف لاحقًا.",
+"restaurant_conclusion_title": "أهم النقاط",
+"restaurant_conclusion_content1": "إدارة المطاعم الناجحة هي رحلة تتطلب تخطيطًا دقيقًا، وتعلّمًا مستمرًا، وتنفيذًا تكيفيًا. باتّباع هذه الممارسات — إعطاء الأولوية لتدريب الموظفين، وتحديد استراتيجية قائمة طعام واضحة، والتركيز على تجربة العميل، والاستثمار في إدارة المخزون، وتنفيذ مراقبة الجودة، وضمان الإدارة المالية — يمكن للمطاعم أن تزيد بشكل كبير فرص نجاحها التشغيلي.",
+"restaurant_conclusion_content2": "تذكّر أن إدارة المطاعم ليست مجرد تقديم الطعام؛ إنها عن خلق تجارب لا تُنسى، وتمكين فريقك، وبناء مزايا تنافسية مستدامة. مع النهج والالتزام المناسبين، يمكن للإدارة الفعّالة أن تصبح عامل نمو قويًا للمطعم ورضا العميل.",
+"ai_trust_support": "دعم 24/7",
+"ai_trust_results": "نتائج مثبتة",
+"ai_conclusion_key_takeaways": "أهم النقاط",
+"restaurant_published_date": "نُشر: 15 ديسمبر 2024",
+"restaurant_read_time": "مدة القراءة: 15 دقيقة",
+"restaurant_views": "12.5 ألف مشاهدة",
+"restaurant_author": "بواسطة فريق إدارة المطاعم",
+"restaurant_process_badge": "عملية الإدارة",
+"restaurant_process_title": "عملية إدارة المطاعم لدينا",
+"restaurant_process_desc": "نتبع منهجية مثبتة لإدارة عمليات المطاعم بنجاح تُحوّل تجربة الطعام وتُحقّق رضا العملاء القابل للقياس.",
+"restaurant_step1_title": "التخطيط",
+"restaurant_step1_desc": "حلّل احتياجات مطعمك وحدّد الفرص التشغيلية لزيادة رضا العملاء إلى الحد الأقصى.",
+"restaurant_step2_title": "الإعداد",
+"restaurant_step2_desc": "أنشئ عمليات تشغيل مطعميّة مخصصة لمفهومك الغذائي المحدد.",
+"restaurant_step3_title": "العمليات",
+"restaurant_step3_desc": "درب الموظفين، وحسّن سير العمل، واختبر الإجراءات لخدمة وأداء مثاليين.",
+"restaurant_step4_title": "التميّز",
+"restaurant_step4_desc": "انطلق بمراقبة شاملة وتحسين مستمر للخدمة.",
+"restaurant_benefits_badge": "تأثير العمل",
+"restaurant_benefits_title": "الفوائد الرئيسية لإدارة المطاعم",
+"restaurant_benefits_desc": "اكتشف الفوائد التحولية التي تحققها الإدارة الفعّالة للمطاعم.",
+"restaurant_benefit1_title": "كفاءة محسّنة",
+"restaurant_benefit1_desc": "بسّط العمليات وحسّن سير العمل لتحقيق مكاسب إنتاجية بنسبة 40٪.",
+"restaurant_benefit2_title": "رضا العملاء",
+"restaurant_benefit2_desc": "قدّم تجارب طعام استثنائية تُبني ولاء العملاء وتقييمات إيجابية.",
+"restaurant_benefit3_title": "تحسين الربحية",
+"restaurant_benefit3_desc": "زدّ الربحية حتى 30٪ من خلال كفاءة التشغيل والرقابة على التكلفة.",
+"restaurant_success_badge": "قصص النجاح",
+"restaurant_success_title": "قصص نجاح مطاعم واقعية",
+"restaurant_success_desc": "شاهد كيف تحولت المطاعم عملياتها بفضل خبرتنا الإدارية.",
+"restaurant_stat1_title": "رضا العملاء",
+"restaurant_stat1_desc": "من المطاعم تحقق تقييمات ممتازة لرضا العملاء",
+"restaurant_stat2_title": "المطاعم التي أُديرت",
+"restaurant_stat2_desc": "عمليات مطاعم ناجحة عبر مطابخ متنوعة",
+"restaurant_stat3_title": "نمو الإيرادات",
+"restaurant_stat3_desc": "متوسط زيادة الإيرادات لمطاعمنا المُدارة",
+"restaurant_contact_badge": "هل أنت مستعد للتميّز؟",
+"restaurant_contact_heading": "ابدأ رحلتك في إدارة المطاعم",
+"restaurant_contact_desc": "انضمّ إلينا في مهمتنا لتحويل المطاعم بخبرة إدارية وحلول مبتكرة. معًا، يمكننا ضمان ألا يُترك أي منشأة خارج ثورة التميّز الغذائي.",
+"restaurant_explore_solutions": "استكشاف خدمات المطاعم",
+"restaurant_trust_quality": "ضمان الجودة",
+"restaurant_trust_support": "دعم 24/7",
+"restaurant_trust_results": "نتائج مثبتة",
+"restaurant_text_management": "إدارة المطاعم",
+"restaurant_text_practices": "أفضل الممارسات",
+"restaurant_staff_number": "1. إعطاء الأولوية لتدريب الموظفين",
+"restaurant_menu_number": "2. تحديد استراتيجية قائمة طعام واضحة",
+"restaurant_customer_number": "3. التركيز على تجربة العميل",
+"restaurant_inventory_number": "4. الاستثمار في إدارة المخزون",
+"restaurant_quality_number": "5. تنفيذ مراقبة جودة مستمرة",
+"restaurant_financial_number": "6. ضمان الإدارة المالية",
+"restaurant_conclusion_key_takeaways": "أهم النقاط",
+"restaurant_benefit1_efficiency": "كفاءة محسّنة",
+"restaurant_benefit2_satisfaction": "رضا العملاء",
 
 
+    
+   
      },
   he: {
     "home": "בית",
@@ -416,7 +930,10 @@ const translations = {
     "contact": "צור קשר",
     "logout": "התנתק",
 
-    "footer_about": "פלטפורמת כלי בינה מלאכותית מובילה, המעצימה עסקים באמצעות למידת מכונה, אוטומציה, אנליטיקה חיזויית ופתרונות חכמים לקדם חדשנות וצמיחה.",
+    
+
+
+    "footer_about": "מספקים חוויות אוכל יוצאות דופן עם מרכיבים טריים, מטבח חדשני, אירוח חם ורגעים בלתי נשכחים. מעצימים אורחים ליהנות מטעמים אותנטיים וליצור זיכרונות מתמשכים עם משפחה וחברים.",
     "footer_quicklinks": "קישורים מהירים",
     "footer_home": "בית",
     "footer_home2": "בית 2",
@@ -424,43 +941,102 @@ const translations = {
     "footer_services": "שירותים",
     "footer_blog": "בלוג",
     "footer_contact": "צור קשר",
-    "footer_services_title": "שירותים",
-    "footer_service1": "תכנות ופיתוח",
-    "footer_service2": "מדעי הנתונים ואנליטיקה",
-    "footer_service3": "שיווק דיגיטלי",
-    "footer_service4": "עסקים ויזמות",
-    "footer_service5": "מחשוב ענן ו‑DevOps",
-    "footer_service6": "פיתוח קריירה ומיומנויות רכות",
+    "footer_services_title": "שירותי בינה מלאכותית",
+    "footer_service1": "עוזר קוד",
+    "footer_service2": "ניתוח נתונים",
+    "footer_service3": "שיווק תוכן",
+    "footer_service4": "בינה עסקית",
+    "footer_service5": "תשתית ענן",
+    "footer_service6": "פרודוקטיביות",
     "footer_contactinfo": "פרטי קשר",
-    "footer_email": "contact@stackly.in",
+    "footer_email": "contact@stackly.ai",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 היידראבאד, הודו",
-    "footer_rights": "© 2025 Stackly. כל הזכויות שמורות.",
+    "footer_rights": "© 2025 Stackly Restaurant. כל הזכויות שמורות.",
 
-    "hero_title": "מדריך שליטה בתכנות",
-    "intro_heading": "שליטה בתכנות להצלחה מקצועית",
-    "intro_para": "תכנות נותר אחד הכישורים הטרנספורמטיביים ביותר עבור אנשי מקצוע מודרניים ברחבי העולם. \n      מדריך השליטה בתכנות אינו רק על קידוד—זה על בניית יישומים מעשיים, \n      פתרון בעיות בעולם האמיתי, ויצירת הזדמנויות לצמיחה מקצועית חסרת תקדים. באמצעות קורסים מקיפים, \n      פרויקטים מעשיים והוראה ממומחים, אנו מבטיחים שכל לומד יכול לשלוט בתכנות \n      לקדם את הקריירה שלו ולקדם חדשנות.\n      <br><br>\n      עם תוכנית לימודים מתקדמת, אנו בונים פתרונות למידה מקיפים שמטפלים באתגרי קריירה ביסודם— \n      מפיתוח אתרים ועד אפליקציות ניידות, העצמת לומדים באמצעות קידוד מעשי וחווית פרויקטים בעולם האמיתי. \n      יחד, נוכל לחולל מהפכה באופן שבו אנשים לומדים תכנות ולשחרר פוטנציאל עם ידע ומיומנויות.",
-    "content_heading": "מדוע שליטה בתכנות חשובה",
-    "content_para1": "מיליוני אנשי מקצוע מתמודדים עם מיומנויות מיושנות והזדמנויות קריירה מוגבלות מדי יום. על ידי שליטה בשפות תכנות ופרקטיקות פיתוח מודרניות, \n      אנו לא רק מטפלים באתגרי קריירה מיידיים אלא גם משפרים יכולות פתרון בעיות, \n      מומחיות טכנית, ויתרון תחרותי בשוק העבודה.",
-    "content_para2": "הקורסים שלנו מתמקדים במיומנויות קידוד מעשיות, פרויקטים בעולם האמיתי, ושותפות עם לומדים \n      כדי ליצור טרנספורמציה מקצועית לטווח ארוך. מדריך השליטה בתכנות הוא יותר מחינוך—זה על יצירת מערכת אקולוגית מקצועית חכמה יותר, \n      מיומנת יותר ומוצלחת יותר שבה לכל לומד יש הכלים לשגשג.",
-    "highlights_heading": "עיקרי קורסי התכנות שלנו",
-    "highlight1_title": "פרויקטים מעשיים",
-    "highlight1_desc": "בניית יישומים ופרויקטים בעולם האמיתי לפתח מיומנויות קידוד מעשיות ופיתוח תיק עבודות.",
-    "highlight2_title": "הוראה ממומחים",
-    "highlight2_desc": "למידה מאנשי מקצוע בתעשייה המספקים חונכות והדרכה לקידום קריירה.",
-    "highlight3_title": "טכנולוגיות מודרניות",
-    "highlight3_desc": "שליטה בשפות תכנות ומסגרות עבודה נוכחיות הנמצאות בביקוש גבוה בשוק העבודה.",
-    "highlight4_title": "תמיכה בקריירה",
-    "highlight4_desc": "העצמת לומדים עם סיוע בהשמה ומשאבי פיתוח קריירה להצלחה.",
-    "image_caption1": "משתפים ידע, מפיצים הצלחה",
-    "image_caption2": "כל קורס שאנו מציעים מייצג יותר מחינוך—הוא מייצג ידע, פיתוח מיומנויות וכוח הקידוד. \n      באמצעות תוכניות מקיפות והוראה ממומחים, אנו מגיעים ללומדים הזקוקים לטרנספורמציה מקצועית ביותר. יחד, נוכל להבטיח ש \n      אנשי מקצוע לא רק לומדים אלא גם מצליחים ומוצאים הצלחה מקצועית למחר טוב יותר.",
-    "future_heading": "הדרך קדימה בחינוך תכנות",
-    "future_para1": "טרנספורמציה מקצועית היא אתגר שנוכל להתגבר עליו—אם נעבוד יחד. המשימה שלנו היא להרחיב רשתות חינוך תכנות, \n        לבנות שותפויות תעשייתיות חזקות יותר ולהשקיע ביוזמות מונעות מיומנויות שמפחיתות מגבלות קריירה. \n        עם כל קורס וכל פרויקט קידוד, אנו מתקרבים לעולם שבו אף לומד לא נשאר מאחור.",
-    "future_para2": "עתיד פיתוח מקצועי טמון במיומנויות מעשיות—תמיכה בלמידה מעשית, הפחתת פערי ידע, \n        והעצמת לומדים עם יכולות תכנות. על ידי הצטרפות יחד, נוכל ליצור מחר מונע מיומנויות שבו \n        כל איש מקצוע גדל מיומן וכל לומד מקבל את הידע שהוא זקוק לו כדי לשגשג.",
-    "contact_heading": "התחילו את מסע התכנות שלכם",
-    "contact_para": "הצטרפו אלינו במשימתנו להפוך קריירות עם שליטה בתכנות ומיומנויות קידוד. יחד, נוכל לוודא שאף לומד לא נשאר מאחור.",
-    "contact_btn": "הירשמו עכשיו"
+    "hero_title": "שיטות עבודה מומלצות לניהול מסעדות",
+"restaurant_blog_badge": "מדריך לניהול מסעדות",
+"restaurant_blog_heading": "שיטות עבודה מומלצות לניהול מסעדות",
+"restaurant_blog_desc": "גלה אסטרטגיות ומתודולוגיות מוכחות לניהול תפעול מסעדות בהצלחה. למד מאנשי מקצוע בענף ומסיפורי הצלחה אמיתיים.",
+"restaurant_blog_intro": "ניהול מסעדה הפך לגורם מכריע בהצלחת מסעדות מודרניות. עם זאת, מתקשות רבות בהתמודדות עם אתגרים תפעוליים בשל חוסר תכנון נכון, הכשרה לקויה של עובדים והכנה לקויה לשירות לקוחות. מדריך מקיף זה מפרט את שיטות העבודה החיוניות שמבדלות בין תפעול מסעדות מצליח לבין כשל בזבזני.",
+"restaurant_staff_title": "1. העניקו עדיפות להכשרת צוות",
+"restaurant_staff_content1": "הבסיס לכל תפעול מסעדה מצליח טמון באיכות ההכשרה של הצוות. לפני פתיחת הדלתות, על בתי העסק לבצע תוכניות הכשרה מקיפות כדי להעריך את תקני השירות, פרוטוקולי בטיחות מזון ומיומנויות אינטראקציה עם לקוחות בקרב כל חברי הצוות.",
+"restaurant_staff_content2": "צוותים מיומנים היטב ובעלי ידע אינם רק דרישה מוקדמת—הם אבן יסוד שמכריעה את הצלחת או כישלון תפעול המסעדה. השקיעו במבני הכשרה חזקים והגדירו תקני שירות ברורים שמתאימים למטרות העסק שלכם.",
+"restaurant_menu_title": "2. הגדר אסטרטגיית תפריט ברורה",
+"restaurant_menu_content1": "ניהול מסעדה ללא אסטרטגיית תפריט ברורה הוא כמו בישול ללא מתכון. התחילו בזיהוי העדפות הלקוחות שהתפריט שלכם יכול לענות עליהן, קבעו קריטריוני רווח ניתנים למדידה והתאימו את הצעות הקולינריה שלכם למטרות העסק הכוללות.",
+"restaurant_menu_content2": "גישה אסטרטגית זו מבטיחה כי ההשקעות בתפריט יספקו ערך ממשי ללקוח ויספקו מפת דרך ברורה למדידת החזר על ההשקעה. התמקדו ביצירת חוויות אכילה בלתי נשכחות במקום רק בהגשת אוכל לשמו.",
+"restaurant_customer_title": "3. התמקדות בחוויית הלקוח",
+"restaurant_customer_content1": "במקום לנסות לשרת את כל סוגי הלקוחות מהיום הראשון, מסעדות מצליחות מתחילות באסטרטגיות חוויית לקוח ממוקדות. גישות ממוקדות אלו מאפשרות לצוותים ללמוד, לחזור ולשפר את השירות לפני התרחבות לשווקים רחבים יותר.",
+"restaurant_customer_content2": "יוזמות חוויית לקוח מספקות תובנות יקרות ערך על אתגרי שירות, דפוסי שביעות רצון לקוחות והשפעת העסק, מה שמניע קבלת החלטות מושכלת יותר לגבי שיפורים תפעוליים רחבים יותר. גישה זו מצמצמת סיכון וממקסמת הזדמנויות לנאמנות לקוחות.",
+"restaurant_inventory_title": "4. השקעה בניהול מלאי",
+"restaurant_inventory_content1": "ההצלחה של מסעדה תלויה במידה רבה בהימצאות המרכיבים הנכונים באיכות נכונה. השקיעו במערכות ניהול מלאי מקיפות שמאופטמות את שרשרות האספקה הקיימות והתחשבו בהבאת ספקים מתמחים במידת הצורך.",
+"restaurant_inventory_content2": "טפחו תרבות של שיפור מתמיד ויצרו צוותים חוצי-פונקציות שמחברים בין מומחיות קולינרית לבין ידע תפעולי עמוק. גישה שיתופית זו מבטיחה שפתרונות המלאי יהיו גם חסכוניים וגם ממוקדי איכות.",
+"restaurant_quality_title": "5. יישום בקרת איכות מתמשכת",
+"restaurant_quality_content1": "תפעול מסעדה דורש ניטור איכות שוטף ואופטימיזציה כדי לשמר את הסטנדרטים ולהתאים לציפיות הלקוחות המשתנות. הקימו מסגרות בקרת איכות מקיפות שמנטרות איכות מזון, עקביות השירות ומדדי שביעות רצון לקוחות.",
+"restaurant_quality_content2": "הערכות ביצוע ואבחונים רגילים מבטיחים שהמסעדה שלכם ממשיכה לספק מצוינות ככל שהעסק מתפתח. גישה פרואקטיבית זו מונעת הידרדרות באיכות ומבטיחה את שביעות רצון הלקוחות בגבוה.",
+"restaurant_financial_title": "6. הבטחת ניהול פיננסי",
+"restaurant_financial_content1": "ככל שתפעול המסעדה מתרכב, כך גם שיקולי ניהול פיננסי הופכים קריטיים. יישמו אמצעי בקרה חזקים על עלויות, הבטיחו עמידה בתקנות פיננסיות וייסדו קווים מנחים תקציביים ברורים.",
+"restaurant_financial_content2": "כולל הגנה על מרווחי הרווח, שקיפות בהוצאות ואסטרטגיות אופטימיזציה של עלויות שמבנות יציבות פיננסית ומבטיחות ניהול מסעדה אחראי. ניהול פיננסי צריך להיות משולב במערכת המסעדה מהיסוד, לא כמרכיב שנוסף מאוחר יותר.",
+"restaurant_conclusion_title": "מסקנות עיקריות",
+"restaurant_conclusion_content1": "ניהול מסעדה מוצלח הוא מסע שדורש תכנון מדויק, למידה מתמשכת וביצוע מותאם. באמצעות עמידה בשיטות העבודה הללו — מתן עדיפות להכשרת צוות, הגדרת אסטרטגיית תפריט ברורה, התמקדות בחוויית הלקוח, השקעה בניהול מלאי, יישום בקרת איכות והבטחת ניהול פיננסי — ניתן לשפר באופן משמעותי את סיכויי ההצלחה התפעולית של מסעדות.",
+"restaurant_conclusion_content2": "זכרו כי ניהול מסעדה אינו רק הגשת אוכל; מדובר ביצירת חוויות בלתי נשכחות, העצמת הצוות שלכם ובניית יתרונות תחרותיים ברי קיימא. עם הגישה הנכונה וההתחייבות הנכונה, ניהול יעיל יכול להפוך למניע צמיחה עוצמתי למסעדה ולשביעות רצון הלקוח.",
+"ai_trust_support": "תמיכה 24/7",
+"ai_trust_results": "תוצאות מוכחות",
+"ai_conclusion_key_takeaways": "מסקנות עיקריות",
+"restaurant_published_date": "פורסם: 15 דצמבר 2024",
+"restaurant_read_time": "זמן קריאה: 15 דקות",
+"restaurant_views": "12.5 אלף צפיות",
+"restaurant_author": "מאת צוות ניהול המסעדות",
+"restaurant_process_badge": "תהליך הניהול",
+"restaurant_process_title": "תהליך ניהול המסעדות שלנו",
+"restaurant_process_desc": "אנו פועלים לפי מתודולוגיה מוכחת לניהול תפעול מסעדות בהצלחה שממירה את חוויית האכילה ומניעה מדדי שביעות הלקוחות.",
+"restaurant_step1_title": "תכנון",
+"restaurant_step1_desc": "נתחו את הצרכים של המסעדה שלכם וזיהו הזדמנויות תפעוליות למקסום שביעות הלקוחות.",
+"restaurant_step2_title": "הקמה",
+"restaurant_step2_desc": "צור תפעולים מותאמים למטבח שלך ולמושג הקולינרי הספציפי שלך.",
+"restaurant_step3_title": "תפעול",
+"restaurant_step3_desc": "הכשירו צוות, אופטמו תזרימי עבודה ובדקו נהלים עבור שירות ואמינות אופטימליים.",
+"restaurant_step4_title": "מצוינות",
+"restaurant_step4_desc": "השק את ההשקה בניטור מקיף ושיפור מתמשך של השירות.",
+"restaurant_benefits_badge": "השפעת העסק",
+"restaurant_benefits_title": "היתרונות המרכזיים של ניהול מסעדות",
+"restaurant_benefits_desc": "גלה את היתרונות הטרנספורמטיביים שמביאה ניהול אפקטיבי של מסעדות.",
+"restaurant_benefit1_title": "יעילות משופרת",
+"restaurant_benefit1_desc": "ייעל תפעולים ואופטם תזרימי עבודה להשגת עלייה של 40% בפרודוקטיביות.",
+"restaurant_benefit2_title": "שביעות רצון הלקוחות",
+"restaurant_benefit2_desc": "הצע חוויות אכילה יוצאות דופן שמבנות נאמנות לקוחות וביקורות חיוביות.",
+"restaurant_benefit3_title": "אופטימיזציית רווחים",
+"restaurant_benefit3_desc": "הגדל רווחיות עד ל 30% באמצעות תפעול יעיל ובקרה על עלויות.",
+"restaurant_success_badge": "סיפורי הצלחה",
+"restaurant_success_title": "סיפורי הצלחה אמיתיים של מסעדות",
+"restaurant_success_desc": "ראה איך מסעדות שינו את תפעוליהן בעזרת ההתמחות שלנו בניהול.",
+"restaurant_stat1_title": "שביעות רצון הלקוחות",
+"restaurant_stat1_desc": "מתוך המסעדות משיגים דירוגי שביעות רצון מצוינים",
+"restaurant_stat2_title": "מסעדות שנוהלו",
+"restaurant_stat2_desc": "תפעולים מצליחים של מסעדות במגוון מטבחים",
+"restaurant_stat3_title": "גידול בהכנסות",
+"restaurant_stat3_desc": "הגידול הממוצע בהכנסות של המסעדות שאנו מנהלים",
+"restaurant_contact_badge": "מוכנים להצטיין?",
+"restaurant_contact_heading": "התחילו את מסע ניהול המסעדות שלכם",
+"restaurant_contact_desc": "הצטרפו אלינו במשימתנו להפוך מסעדות עם מומחיות ניהולית ופתרונות חדשניים. יחד, נוודא שלא תישאר אף מסעדה מחוץ למהפכת ה-Excelence הקולינרית.",
+"restaurant_explore_solutions": "חקור שירותי מסעדות",
+"restaurant_trust_quality": "אבטחת איכות",
+"restaurant_trust_support": "תמיכה 24/7",
+"restaurant_trust_results": "תוצאות מוכחות",
+"restaurant_text_management": "ניהול מסעדות",
+"restaurant_text_practices": "שיטות עבודה מומלצות",
+"restaurant_staff_number": "1. העניקו עדיפות להכשרת צוות",
+"restaurant_menu_number": "2. הגדר אסטרטגיית תפריט ברורה",
+"restaurant_customer_number": "3. התמקדות בחוויית הלקוח",
+"restaurant_inventory_number": "4. השקעה בניהול מלאי",
+"restaurant_quality_number": "5. יישום בקרת איכות מתמשכת",
+"restaurant_financial_number": "6. הבטחת ניהול פיננסי",
+"restaurant_conclusion_key_takeaways": "מסקנות עיקריות",
+"restaurant_benefit1_efficiency": "יעילות משופרת",
+"restaurant_benefit2_satisfaction": "שביעות רצון הלקוחות",
 
+     
+    
   
   }
 };
@@ -655,603 +1231,485 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-
-
-
-
-<style>
-/* 🌟 Future Section */
-.ai-future {
-  background: #edf0ee;
-  color: rgb(0, 0, 0);
-  padding: 50px;
-  width: 100%;
-  box-sizing: border-box;
-}
-
-.ai-future .container {
-  max-width: 1450px;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  gap: 40px;
-  flex-wrap: wrap;
-}
-
-.future-content {
-  flex: 1 1 600px;
-}
-
-.future-content h2 {
-  font-size: 2.4rem;
-  margin-bottom: 18px;
-}
-
-.future-content p {
-  font-size: 1.1rem;
-  line-height: 1.7;
-  margin-bottom: 16px;
-}
-
-.future-image {
-  flex: 1 1 600px;
-  text-align: center;
-}
-
-.future-image img {
-  width: 100%;
-  max-width: 600px;
-  border-radius: 20px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
-}
-
-/* 📱 Mobile Responsive */
-@media (max-width: 992px) {
-  .ai-future .container {
-    flex-direction: column;
-    text-align: center;
-  }
-  .future-content h2 {
-    font-size: 2rem;
-  }
-  .future-content p {
-    font-size: 1rem;
-  }
-}
-
-@media (max-width: 768px) {
-  .ai-future {
-    padding: 40px 20px;
-  }
-  .future-content h2 {
-    font-size: 1.8rem;
-  }
-  .future-content p {
-    font-size: 0.95rem;
-    line-height: 1.6;
-  }
-}
-
-@media (max-width: 480px) {
-  .ai-future {
-    padding: 30px 15px;
-  }
-  .future-content h2 {
-    font-size: 1.6rem;
-  }
-  .future-content p {
-    font-size: 0.9rem;
-    line-height: 1.5;
-  }
-}
-</style>
-
-
-
-<style>
-/* 🌟 Global */
-section { width: 100%; padding: 50px 20px; }
-.container { max-width: 1450px; margin: auto; }
-.container.narrow { max-width: 950px; }
-.section-heading { text-align: center; font-size: 2.2rem; margin-bottom: 20px; color: black; }
-.section-subtext { text-align: center; max-width: 850px; margin: auto; color: #333; }
-
-/* Blog Intro */
-.blog-intro { background: #edf0ee; }
-
-/* Blog Image Container */
-.blog-image-container {
-  text-align: center;
-  margin: 30px 0;
-  padding: 20px 0;
-}
-
-.blog-featured-image {
-  width: 100%;
-  max-width: 800px;
-  height: auto;
-  min-height: 300px;
-  max-height: 500px;
-  object-fit: cover;
-  border-radius: 15px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-  transition: all 0.3s ease;
-}
-
-.blog-featured-image:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
-}
-
-/* Blog Content */
-.blog-content p { font-size: 1.1rem; line-height: 1.8; color: #222; margin-bottom: 20px; text-align: justify; }
-
-/* AI Trends Grid */
-.ai-trends-2024 { background: white; }
-.trends-grid {
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px;
-  max-width: 1200px; margin: auto;
-}
-.trend-card {
-  background: #edf0ee; padding: 25px; border-radius: 15px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: 0.3s;
-}
-.trend-card:hover { transform: translateY(-5px); }
-.trend-card h3 { color: 
-#0b1945; margin-bottom: 10px; font-size: 1.3rem; }
-.trend-card p { color: #333; }
-
-/* Image Highlight */
-.blog-image-highlight { background: #f9f9f9; text-align: center; }
-.blog-image-highlight img {
-  width: 100%; max-width: 1200px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.2);
-}
-.blog-image-highlight .caption { margin-top: 12px; font-size: 1rem; color: #555; }
-
-/* Newsletter */
-.blog-newsletter { background: 
-#0b1945; color: white; text-align: center; }
-.blog-newsletter h2 { font-size: 2rem; }
-.blog-newsletter p { font-size: 1.1rem; margin-top: 10px; }
-.blog-newsletter form { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-top: 20px; }
-.blog-newsletter input {
-  padding: 12px 15px; border-radius: 30px; border: none;
-  width: 300px; max-width: 100%;
-}
-.blog-newsletter button {
-  background: white; color: 
-#a68e4c; border: none; font-weight: 600;
-  padding: 12px 25px; border-radius: 30px; cursor: pointer; transition: 0.3s;
-}
-.blog-newsletter button:hover { background: black; color: white; }
-
-/* 📱 Responsive */
-@media (max-width: 992px) {
-  .trends-grid { grid-template-columns: 1fr; }
-  .blog-featured-image {
-    min-height: 280px;
-    max-height: 400px;
-  }
-}
-
-@media (max-width: 768px) {
-  .section-heading { font-size: 2rem; }
-  .section-subtext { font-size: 1rem; }
-  .blog-content p { font-size: 1.05rem; }
-  .trend-card { padding: 20px; }
-  .trend-card h3 { font-size: 1.25rem; }
-}
-
-@media (max-width: 576px) {
-  .section-heading { font-size: 1.8rem; }
-  .blog-content p { font-size: 1rem; }
-  .trend-card h3 { font-size: 1.2rem; }
-  .blog-featured-image {
-    min-height: 250px;
-    max-height: 350px;
-    border-radius: 10px;
-  }
-  .blog-image-container {
-    margin: 20px 0;
-    padding: 15px 0;
-  }
-  .trend-card { padding: 15px; }
-}
-
-@media (max-width: 480px) {
-  .section-heading { font-size: 1.6rem; }
-  .section-subtext { font-size: 0.95rem; }
-  .blog-content p { font-size: 0.95rem; line-height: 1.6; }
-  .trend-card { padding: 12px; }
-  .trend-card h3 { font-size: 1.1rem; }
-  .trend-card p { font-size: 0.9rem; }
-}
-</style>
-
-
-
-
-
-<style>
-    .contact-banner {
-        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
-                    url('https://images.pexels.com/photos/8867275/pexels-photo-8867275.jpeg');
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        text-align: center;
-        color: #ffffff;
-        padding: 80px 20px; /* Added padding */
-    }
-
-    .contact-banner-content h2 {
-        font-size: 2.5rem;
-        font-weight: 700;
-        margin-bottom: 1rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 1.2rem;
-        margin-bottom: 2rem;
-        max-width: 700px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .contact-banner .btn-primary {
-        background: #000000;
-        color: #ffffff;
-        padding: 12px 28px;
-        border-radius: 8px;
-        font-weight: 600;
-        text-decoration: none;
-        transition: all 0.3s ease-in-out;
-    }
-
-    .contact-banner .btn-primary:hover {
-        background: #ffffff;
-        color: #000000;
-        transform: translateY(-3px);
-        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    }
-
-    /* Tablet adjustments */
-@media (max-width: 992px) {
-    .contact-banner {
-        padding: 60px 20px;
-        background-attachment: scroll; /* avoid fixed issues on tabs */
-    }
-
-    .contact-banner-content h2 {
-        font-size: 2rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 1rem;
-        padding: 0 15px;
-    }
-}
-
-/* Mobile adjustments */
-@media (max-width: 600px) {
-    .contact-banner {
-        padding: 40px 15px;
-        background-attachment: scroll; /* fixed disabled for mobile */
-    }
-
-    .contact-banner-content h2 {
-        font-size: 1.6rem;
-        line-height: 1.3;
-        margin-bottom: 0.8rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 0.95rem;
-        line-height: 1.6;
-        text-align: justify;
-        margin-bottom: 1.5rem;
-    }
-
-    .contact-banner .btn-primary {
-        width: 100%;
-        max-width: 280px;
-        display: inline-block;
-        font-size: 0.95rem;
-        padding: 10px 20px;
-    }
-}
-
-</style>
-  
-
-
- <!-- Footer -->
-<!-- Footer -->
-<footer class="site-footer">
-  <div class="footer-wrapper">
-    <div class="footer-grid">
-
-      <!-- Brand & About -->
-      <div class="footer-block footer-brand footer-block1">
-        <div class="footer-logo">
-          <img src="assets/images/stackly_logo_transparent.png" alt="logo">
-        </div>
-
-        <p style="text-align: justify;" data-i18n="footer_about">
-          Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.
-        </p>
-
-        <div class="social-links">
-          <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
-          <a href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
-          <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
-          <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-
-      <!-- Quick Links -->
-      <div class="footer-block footer-block2">
-        <h4 data-i18n="footer_quicklinks">Quick Links</h4>
-        <ul>
-          <li><a href="home.html"><span data-i18n="footer_home">Home</span></a></li>
-          <li><a href="home2.html"><span data-i18n="footer_home2">Home 2</span></a></li>
-          <li><a href="about.html"><span data-i18n="footer_aboutus">About Us</span></a></li>
-          <li><a href="services.html"><span data-i18n="footer_services">Services</span></a></li>
-          <li><a href="blog.html"><span data-i18n="footer_blog">Blog</span></a></li>
-          <li><a href="contact.html"><span data-i18n="footer_contact">Contact</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Services -->
-      <div class="footer-block footer-block3">
-        <h4 data-i18n="footer_services_title">Services</h4>
-        <ul>
-          <li><a href="service1.html"><span data-i18n="footer_service1">Food Distribution</span></a></li>
-          <li><a href="service2.html"><span data-i18n="footer_service2">Education Support</span></a></li>
-          <li><a href="service3.html"><span data-i18n="footer_service3">Healthcare Camps</span></a></li>
-          <li><a href="service4.html"><span data-i18n="footer_service4">Women Empowerment</span></a></li>
-          <li><a href="service5.html"><span data-i18n="footer_service5">Child Welfare</span></a></li>
-          <li><a href="service6.html"><span data-i18n="footer_service6">Disaster Relief</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="footer-block footer-block4">
-        <h4 data-i18n="footer_contactinfo">Contact Info</h4>
-        <ul>
-          <li><i class="fas fa-envelope"></i> <span data-i18n="footer_email">contact@stackly.in</span></li>
-          <li><i class="fas fa-phone"></i> <span data-i18n="footer_phone">+1 (555) 123-4567</span></li>
-          <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_location">123 Hyderabad, India</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Bottom -->
-    <div class="footer-bottom-bar">
-      <p data-i18n="footer_rights">&copy; 2025 Stackly. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
-
-
-<!-- Styles -->
-<style>
-.site-footer {
-  background: #0a0a0a;
-  color: #fff;
-  padding: 50px 20px 20px;
-  font-family: Arial, sans-serif;
-}
-
-.footer-wrapper {
-  max-width: 1200px; /* keeps equal left-right padding */
-  margin: 0 auto;
-  padding: 0 20px;
-}
-.footer-block2 {
-  padding-inline-start: 100px; /* works for both ltr & rtl */
-}
-
-.footer-block3 {
-  padding-inline-start: 80px; /* works for both ltr & rtl */
-}
-
-.footer-block4 {
-  padding-inline-start: 60px; /* works for both ltr & rtl */
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 40px;
-  margin-bottom: 30px;
-}
-
-
-.footer-block h4 {
-  font-size: 1.2rem;
-  margin-bottom: 15px;
-  color: #f4f4f4;
-}
-
-.footer-block ul {
-  list-style: none;
-  padding: 0;
-}
-
-.footer-block ul li {
-  margin-bottom: 10px;
-  color: #ddd;
-}
-
-.footer-block ul li a {
-  color: #ddd;
-  text-decoration: none;
-  transition: color 0.3s;
-}
-
-.footer-block ul li a:hover {
-  color: #a68e4c;
-}
-
-.footer-bottom-bar {
-  text-align: center;
-  border-top: 1px solid rgba(255,255,255,0.1);
-  padding-top: 15px;
-  font-size: 0.9rem;
-  color: #bbb;
-}
-
-/* Responsive */
-@media (max-width: 900px) {
-  .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-  }
-}
-
-@media (max-width: 600px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    text-align: left;
-  }
-  .footer-block2{
-      padding-left: 0px;
-  }
-
-  .footer-block3{
-      padding-left: 0px;
-  }
-
-    .footer-block4{
-      padding-left: 0px;
-    }
-}
-</style>
-
-
-
 </div>
 
     <script src="assets/js/script.js"></script>
+
+<script>
+// Theme toggle functionality
+document.addEventListener('DOMContentLoaded', function() {
+  const toggleBtn = document.getElementById('toggleBtn');
+  let darkMode = localStorage.getItem('darkMode') === 'true';
+
+  function applyTheme() {
+    if (darkMode) {
+      document.body.classList.add('dark-mode');
+      toggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+    } else {
+      document.body.classList.remove('dark-mode');
+      toggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+    }
+  }
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      darkMode = !darkMode;
+      localStorage.setItem('darkMode', darkMode);
+      applyTheme();
+    });
+    applyTheme();
+  }
+});
+</script>
 </body>
 </html>
 
 <style>
-/* --- DARK MODE OVERRIDES --- */
-body.dark-mode {
+/* --- DARK MODE STYLES --- */
+
+/* AI Implementation Blog Section Dark Mode */
+body.dark-mode .ai-implementation-blog {
   background: #181a20 !important;
+}
+
+body.dark-mode .ai-implementation-blog .bg-white {
+  background: #181a20 !important;
+}
+
+/* AI Implementation Blog Text Dark Mode */
+body.dark-mode .ai-implementation-blog .text-black {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .header,
-body.dark-mode .nav-menu,
-body.dark-mode .dropdown-menu,
+body.dark-mode .ai-implementation-blog .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-gray-700 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-gray-500 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Badge Dark Mode */
+body.dark-mode .ai-implementation-blog .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Content Dark Mode */
+body.dark-mode .ai-implementation-blog .prose {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .prose h3 {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .prose p {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .prose .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Conclusion Section Dark Mode */
+body.dark-mode .ai-implementation-blog .bg-gradient-to-r {
+  background: linear-gradient(to right, rgba(0, 247, 255, 0.1), rgba(0, 247, 255, 0.05)) !important;
+}
+
+body.dark-mode .ai-implementation-blog .from-green-50 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-implementation-blog .to-green-100 {
+  background: rgba(0, 247, 255, 0.05) !important;
+}
+
+/* AI Implementation Blog Meta Icons Dark Mode */
+body.dark-mode .ai-implementation-blog .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Border Dark Mode */
+body.dark-mode .ai-implementation-blog .border-gray-200 {
+  border-color: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* AI Implementation Process Section Dark Mode */
+body.dark-mode .ai-implementation-process {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-gray-100 {
+  background: #181a20 !important;
+}
+
+/* AI Implementation Process Text Dark Mode */
+body.dark-mode .ai-implementation-process .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Badge Dark Mode */
+body.dark-mode .ai-implementation-process .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-process .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Step Icons Dark Mode */
+body.dark-mode .ai-implementation-process .bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Implementation Process Step Text Dark Mode */
+body.dark-mode .ai-implementation-process .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+/* AI Benefits Section Dark Mode */
+body.dark-mode .ai-benefits {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-benefits .bg-white {
+  background: #181a20 !important;
+}
+
+/* AI Benefits Text Dark Mode */
+body.dark-mode .ai-benefits .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-benefits .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-benefits .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Benefits Badge Dark Mode */
+body.dark-mode .ai-benefits .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-benefits .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Benefits Icons Dark Mode */
+body.dark-mode .ai-benefits .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-benefits .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Success Stories Section Dark Mode */
+body.dark-mode .ai-success-stories {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-success-stories .bg-gray-100 {
+  background: #181a20 !important;
+}
+
+/* AI Success Stories Text Dark Mode */
+body.dark-mode .ai-success-stories .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-success-stories .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-success-stories .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Success Stories Badge Dark Mode */
+body.dark-mode .ai-success-stories .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-success-stories .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Section Dark Mode */
+body.dark-mode .ai-contact-banner {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-white {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-gradient-to-r {
+  background: linear-gradient(to right, rgba(0, 247, 255, 0.1), rgba(0, 247, 255, 0.05)) !important;
+}
+
+body.dark-mode .ai-contact-banner .from-green-50 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-contact-banner .to-green-100 {
+  background: rgba(0, 247, 255, 0.05) !important;
+}
+
+/* AI Contact Banner Text Dark Mode */
+body.dark-mode .ai-contact-banner .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Badge Dark Mode */
+body.dark-mode .ai-contact-banner .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Buttons Dark Mode */
+body.dark-mode .ai-contact-banner .bg-green-600 {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-contact-banner .border-green-600 {
+  border-color: #00f7ff !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .border-green-600:hover {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+}
+
+/* AI Contact Banner Trust Indicators Dark Mode */
+body.dark-mode .ai-contact-banner .border-green-200 {
+  border-color: rgba(0, 247, 255, 0.2) !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+/* AI Footer Dark Mode */
+body.dark-mode .ai-footer {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .ai-footer .bg-gray-900 {
+  background: #1a1d24 !important;
+}
+
+/* AI Footer Text Dark Mode */
+body.dark-mode .ai-footer .text-white {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-300 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-400 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-footer .text-green-400 {
+  color: #00f7ff !important;
+}
+
+/* AI Footer Links Dark Mode */
+body.dark-mode .ai-footer a:hover {
+  color: #00f7ff !important;
+}
+
+/* AI Footer Social Icons Dark Mode */
+body.dark-mode .ai-footer .bg-blue-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-600:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-sky-500 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-sky-500:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-700 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-700:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #00f7ff, #00d4e6) !important;
+}
+
+body.dark-mode .ai-footer .bg-gradient-to-br:hover {
+  background: linear-gradient(to bottom right, #00d4e6, #00b8cc) !important;
+}
+
+/* AI Footer Contact Icons Dark Mode */
+body.dark-mode .ai-footer .w-8.h-8.bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .w-8.h-8.bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Footer Border Dark Mode */
+body.dark-mode .ai-footer .border-gray-700 {
+  border-color: rgba(0, 247, 255, 0.2) !important;
+}
+
+/* Header Dark Mode */
+body.dark-mode .header {
+  background: #1a1d24 !important;
+  border-bottom: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .nav-menu {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .dropdown-menu {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
 body.dark-mode .navigation {
-  background: #23272f !important;
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .logo h2 {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .logo h2,
-body.dark-mode .nav-link,
+body.dark-mode .nav-link {
+  color: #e0e0e0 !important;
+}
+
 body.dark-mode .nav-item a {
   color: #e0e0e0 !important;
 }
 
+/* Toggle Button Dark Mode */
 body.dark-mode .toggle-btn {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
+  background: #1a1d24 !important;
+  color: #00f7ff !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
 }
 
+body.dark-mode .toggle-btn:hover {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* Avatar Dark Mode */
 body.dark-mode .avatar-circle {
   background: #00f7ff !important;
   color: #181a20 !important;
 }
 
+/* Language Switcher Dark Mode */
+body.dark-mode .lang-switcher {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
+}
 
-
-body.dark-mode .ai-glow,
-body.dark-mode .ai-hero-title,
-body.dark-mode .ai-hero-paragraph {
+body.dark-mode .lang-switcher select {
+  background: #1a1d24 !important;
   color: #e0e0e0 !important;
-  text-shadow: none !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
 }
 
-body.dark-mode .blog-intro,
-body.dark-mode .blog-content,
-body.dark-mode .ai-trends-2024,
-body.dark-mode .trends-grid,
-body.dark-mode .trend-card,
-body.dark-mode .blog-image-highlight,
-body.dark-mode .ai-future,
-body.dark-mode .future-content,
-body.dark-mode .future-image img,
-body.dark-mode .blog-newsletter,
-body.dark-mode .contact-banner,
-body.dark-mode .footer,
-body.dark-mode .footer-content,
-body.dark-mode .footer-section,
-body.dark-mode .footer-bottom {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
-}
-
-body.dark-mode .trend-card h3,
-body.dark-mode .section-heading,
-body.dark-mode .ai-trends-2024 h2,
-body.dark-mode .future-content h2,
-body.dark-mode .footer-section h3,
-body.dark-mode .footer-section h4,
-body.dark-mode .footer-bottom p {
-  color: #00f7ff !important;
-}
-
-body.dark-mode .trend-card,
-body.dark-mode .blog-card {
-  background: #181a20 !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
-}
-
-body.dark-mode .btn,
-body.dark-mode .btn-primary,
-body.dark-mode .blog-newsletter button {
-  background: #00f7ff !important;
-  color: #181a20 !important;
-}
-
-body.dark-mode .btn:hover,
-body.dark-mode .btn-primary:hover,
-body.dark-mode .blog-newsletter button:hover {
-  background: #181a20 !important;
-  color: #00f7ff !important;
-}
-
-body.dark-mode .caption,
-body.dark-mode .section-subtext,
-body.dark-mode .blog-content p,
-body.dark-mode .trend-card p,
-body.dark-mode .future-content p {
-  color: #b0b0b0 !important;
-}
-
-body.dark-mode .contact-banner {
-  background: #23272f !important;
+body.dark-mode .lang-switcher select option {
+  background: #1a1d24 !important;
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .contact-banner .btn-primary {
-  background: #00f7ff !important;
-  color: #181a20 !important;
+/* Mobile Menu Dark Mode */
+body.dark-mode .mobile-menu-wrapper {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
 }
 
-body.dark-mode .contact-banner .btn-primary:hover {
-  background: #181a20 !important;
-  color: #00f7ff !important;
+body.dark-mode .hamburger-menu {
+  background: #1a1d24 !important;
 }
 
-body.dark-mode .social-links a {
-  color: #00f7ff !important;
+body.dark-mode .hamburger-menu li a {
+  color: #e0e0e0 !important;
 }
+
+body.dark-mode .hamburger {
+  background: #e0e0e0 !important;
+}
+
 </style>

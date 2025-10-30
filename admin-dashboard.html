@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Education Admin Dashboard</title>
+  <title>Stackly - Restaurant</title>
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="assets/css/style.css">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
   <style>
@@ -1336,8 +1337,8 @@
           <div class="logo-section">
             <div class="logo-icon"></div>
             <div class="logo-text">
-              <h1 data-i18n="stackly_admin">Stackly Education Admin</h1>
-              <p data-i18n="ai_tools_management">Education Management</p>
+              <h1 data-i18n="stackly_admin">Stackly Restaurant Admin</h1>
+              <p data-i18n="restaurant_management">Restaurant Management</p>
             </div>
           </div>
         </div>
@@ -1361,7 +1362,7 @@
       <!-- Dashboard Content -->
       <div class="dashboard-content">
         <!-- Main Dashboard Heading -->
-        <h2 class="dashboard-main-title" data-i18n="dashboard_overview">Dashboard Overview</h2>
+        <h2 class="dashboard-main-title" data-i18n="restaurant_dashboard">Restaurant Dashboard</h2>
         
         <!-- Stats Cards -->
         <div class="stats-grid">
@@ -1371,7 +1372,7 @@
             </div>
             <div class="stat-content">
               <h3 class="stat-number" id="totalUsers">0</h3>
-              <p class="stat-label" data-i18n="total_users">Total Students</p>
+              <p class="stat-label" data-i18n="total_customers">Total Customers</p>
               <span class="stat-trend positive" data-i18n="trend_up">+12% this month</span>
             </div>
           </div>
@@ -1382,7 +1383,7 @@
             </div>
             <div class="stat-content">
               <h3 class="stat-number">24</h3>
-              <p class="stat-label" data-i18n="ai_tools">Active Courses</p>
+              <p class="stat-label" data-i18n="menu_items">Menu Items</p>
               <span class="stat-trend positive" data-i18n="trend_up">+8% this month</span>
             </div>
           </div>
@@ -1393,7 +1394,7 @@
             </div>
             <div class="stat-content">
               <h3 class="stat-number">2,847</h3>
-              <p class="stat-label" data-i18n="total_requests">Course Enrollments</p>
+              <p class="stat-label" data-i18n="orders_today">Orders Today</p>
               <span class="stat-trend positive" data-i18n="trend_up">+15% this month</span>
             </div>
           </div>
@@ -1404,7 +1405,7 @@
             </div>
             <div class="stat-content">
               <h3 class="stat-number">$2.4M</h3>
-              <p class="stat-label" data-i18n="monthly_revenue">Course Revenue</p>
+              <p class="stat-label" data-i18n="monthly_revenue">Monthly Revenue</p>
               <span class="stat-trend positive" data-i18n="trend_up">+15% this month</span>
             </div>
           </div>
@@ -1415,9 +1416,9 @@
           <!-- User Management - Full Width -->
           <div class="dashboard-card users-card full-width">
             <div class="card-header">
-              <h3 data-i18n="user_management">Student Management</h3>
+              <h3 data-i18n="customer_management">Customer Management</h3>
               <div class="search-box">
-                <input type="text" id="userSearch" placeholder="Search students..." data-i18n-placeholder="search_users">
+                <input type="text" id="userSearch" placeholder="Search customers..." data-i18n-placeholder="search_customers">
                 <i class="fas fa-search"></i>
               </div>
             </div>
@@ -1425,10 +1426,10 @@
               <table id="usersTable" class="modern-table">
                 <thead>
                   <tr>
-                    <th data-i18n="user">Student</th>
+                    <th data-i18n="customer">Customer</th>
                     <th data-i18n="email">Email</th>
-                    <th data-i18n="last_active">Last Active</th>
-                    <th data-i18n="tools_used">Courses Enrolled</th>
+                    <th data-i18n="last_visit">Last Visit</th>
+                    <th data-i18n="orders_count">Orders</th>
                     <th data-i18n="status">Status</th>
                     <th data-i18n="actions">Actions</th>
                   </tr>
@@ -1443,51 +1444,51 @@
           <!-- AI Tools Overview - Full Width -->
           <div class="dashboard-card ai-tools-card full-width">
             <div class="card-header">
-              <h3 data-i18n="ai_tools_overview">Education Courses Overview</h3>
-              <button class="btn-primary" data-i18n="add_tool">Add Course</button>
+              <h3 data-i18n="menu_management">Menu Management</h3>
+              <button class="btn-primary" data-i18n="add_item">Add Menu Item</button>
             </div>
             <div class="tools-grid">
               <div class="tool-item">
-                <div class="tool-icon">DM</div>
+                <div class="tool-icon">AP</div>
                 <div class="tool-info">
-                  <h4 data-i18n="content_generator">Digital Marketing</h4>
-                  <p data-i18n="content_generator_desc">Complete digital marketing course</p>
+                  <h4 data-i18n="appetizers">Appetizers</h4>
+                  <p data-i18n="appetizers_desc">Starter dishes and small plates</p>
                   <div class="tool-stats">
-                    <span class="usage">847 students</span>
-                    <span class="status active" data-i18n="active">Active</span>
+                    <span class="usage">847 orders</span>
+                    <span class="status active" data-i18n="available">Available</span>
                   </div>
                 </div>
               </div>
               <div class="tool-item">
-                <div class="tool-icon">WD</div>
+                <div class="tool-icon">MN</div>
                 <div class="tool-info">
-                  <h4 data-i18n="data_analyzer">Web Development</h4>
-                  <p data-i18n="data_analyzer_desc">Full-stack web development</p>
+                  <h4 data-i18n="main_courses">Main Courses</h4>
+                  <p data-i18n="main_courses_desc">Signature entrees and main dishes</p>
                   <div class="tool-stats">
-                    <span class="usage">623 students</span>
-                    <span class="status active" data-i18n="active">Active</span>
+                    <span class="usage">623 orders</span>
+                    <span class="status active" data-i18n="available">Available</span>
                   </div>
                 </div>
               </div>
               <div class="tool-item">
                 <div class="tool-icon">DS</div>
                 <div class="tool-info">
-                  <h4 data-i18n="image_creator">Data Science</h4>
-                  <p data-i18n="image_creator_desc">Data analysis and machine learning</p>
+                  <h4 data-i18n="desserts">Desserts</h4>
+                  <p data-i18n="desserts_desc">Sweet treats and final courses</p>
                   <div class="tool-stats">
-                    <span class="usage">1,234 students</span>
-                    <span class="status active" data-i18n="active">Active</span>
+                    <span class="usage">1,234 orders</span>
+                    <span class="status active" data-i18n="available">Available</span>
                   </div>
                 </div>
               </div>
               <div class="tool-item">
-                <div class="tool-icon">UX</div>
+                <div class="tool-icon">BV</div>
                 <div class="tool-info">
-                  <h4 data-i18n="chat_assistant">UX/UI Design</h4>
-                  <p data-i18n="chat_assistant_desc">User experience and interface design</p>
+                  <h4 data-i18n="beverages">Beverages</h4>
+                  <p data-i18n="beverages_desc">Drinks, cocktails, and refreshments</p>
                   <div class="tool-stats">
-                    <span class="usage">2,156 students</span>
-                    <span class="status active" data-i18n="active">Active</span>
+                    <span class="usage">2,156 orders</span>
+                    <span class="status active" data-i18n="available">Available</span>
                   </div>
                 </div>
               </div>
@@ -1505,8 +1506,8 @@
                   <i class="fas fa-check"></i>
                 </div>
                 <div class="activity-content">
-                  <p><strong data-i18n="new_tool_added">New course launched</strong></p>
-                  <p data-i18n="advanced_ai_processor">Advanced Python Programming - $2.5M</p>
+                  <p><strong data-i18n="new_menu_added">New menu item added</strong></p>
+                  <p data-i18n="signature_dish">Signature Dish - $2.5K revenue</p>
                   <span class="activity-time" data-i18n="time_ago">2 hours ago</span>
                 </div>
               </div>
@@ -1515,7 +1516,7 @@
                   <i class="fas fa-user-plus"></i>
                 </div>
                 <div class="activity-content">
-                  <p><strong data-i18n="new_user_registered">New student enrolled</strong></p>
+                  <p><strong data-i18n="new_customer_registered">New customer registered</strong></p>
                   <p data-i18n="john_doe_example">john.doe@example.com</p>
                   <span class="activity-time" data-i18n="time_ago">4 hours ago</span>
                 </div>
@@ -1525,8 +1526,8 @@
                   <i class="fas fa-exclamation-triangle"></i>
                 </div>
                 <div class="activity-content">
-                  <p><strong data-i18n="high_usage_alert">High enrollment alert</strong></p>
-                  <p data-i18n="content_generator_usage">Digital Marketing Course - 95% capacity</p>
+                  <p><strong data-i18n="high_demand_alert">High demand alert</strong></p>
+                  <p data-i18n="popular_dish_demand">Popular Dish - 95% sold out</p>
                   <span class="activity-time" data-i18n="time_ago">6 hours ago</span>
                 </div>
               </div>
@@ -1535,8 +1536,8 @@
                   <i class="fas fa-chart-line"></i>
                 </div>
                 <div class="activity-content">
-                  <p><strong data-i18n="revenue_milestone">Course completion milestone</strong></p>
-                  <p data-i18n="monthly_target_achieved">Monthly target achieved - 2,400 graduates</p>
+                  <p><strong data-i18n="revenue_milestone">Revenue milestone achieved</strong></p>
+                  <p data-i18n="monthly_target_achieved">Monthly target achieved - 2,400 orders</p>
                   <span class="activity-time" data-i18n="time_ago">1 day ago</span>
                 </div>
               </div>
@@ -1579,7 +1580,7 @@
       </td>
       <td>admin@enkonix.in</td>
       <td>Now</td>
-        <td>All Courses</td>
+        <td>All Orders</td>
       <td><span style="padding: 4px 12px; border-radius: 20px; background: #dcfce7; color: #166534; font-size: 0.8rem;">Active</span></td>
       <td>
         <button style="padding: 6px 12px; background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 0.8rem; cursor: pointer;">View</button>
@@ -1606,7 +1607,7 @@
         </td>
         <td>${email}</td>
         <td>2 hours ago</td>
-        <td>${Math.floor(Math.random() * 5) + 1} courses</td>
+        <td>${Math.floor(Math.random() * 5) + 1} orders</td>
         <td><span style="padding: 4px 12px; border-radius: 20px; background: #dcfce7; color: #166534; font-size: 0.8rem;">Active</span></td>
         <td>
           <button style="padding: 6px 12px; background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 0.8rem; cursor: pointer;">View</button>
@@ -1662,51 +1663,39 @@
         "blog_3": "Blog_3",
         "contact": "Contact",
         "logout": "Logout",
+        
         "admin_dashboard": "Admin Dashboard",
-        "stackly_admin": "Stackly Education Admin",
-        "ai_tools_management": "Education Management",
+        "stackly_admin": "Stackly Restaurant Admin",
+        "restaurant_management": "Restaurant Management",
         "dashboard": "Dashboard",
-        "dashboard_overview": "Dashboard Overview",
-        "ai_tools": "AI Tools",
-        "users": "Users",
-        "analytics": "Analytics",
-        "requests": "Requests",
-        "reports": "Reports",
-        "settings": "Settings",
-        "welcome_message": "Welcome to your AI tools management dashboard",
-        "total_users": "Total Students",
-        "ai_tools": "Active Courses",
-        "total_requests": "Course Enrollments",
-        "monthly_revenue": "Course Revenue",
-        "trend_up": "+12% this month",
-        "ai_tools_overview": "Education Courses Overview",
-        "add_tool": "Add Course",
-        "content_generator": "Digital Marketing",
-        "content_generator_desc": "Complete digital marketing course",
-        "data_analyzer": "Web Development",
-        "data_analyzer_desc": "Full-stack web development",
-        "image_creator": "Data Science",
-        "image_creator_desc": "Data analysis and machine learning",
-        "chat_assistant": "UX/UI Design",
-        "chat_assistant_desc": "User experience and interface design",
-        "active": "Active",
-        "user_management": "Student Management",
-        "search_users": "Search students...",
-        "user": "Student",
-        "last_active": "Last Active",
-        "tools_used": "Courses Enrolled",
-        "status": "Status",
-        "actions": "Actions",
-        "recent_activity": "Recent Activity",
-        "new_tool_added": "New course launched",
-        "advanced_ai_processor": "Advanced Python Programming - $2.5M",
-        "time_ago": "2 hours ago",
-        "new_user_registered": "New student enrolled",
-        "john_doe_example": "john.doe@example.com",
-        "high_usage_alert": "High enrollment alert",
-        "content_generator_usage": "Digital Marketing Course - 95% capacity",
-        "revenue_milestone": "Course completion milestone",
-        "monthly_target_achieved": "Monthly target achieved - 2,400 graduates"
+        "restaurant_dashboard": "Restaurant Dashboard",
+        "total_customers": "Total Customers",
+        "menu_items": "Menu Items",
+        "orders_today": "Orders Today",
+        "customer_management": "Customer Management",
+        "search_customers": "Search customers...",
+        "customer": "Customer",
+        "last_visit": "Last Visit",
+        "orders_count": "Orders",
+        "menu_management": "Menu Management",
+        "add_item": "Add Menu Item",
+        "appetizers": "Appetizers",
+        "appetizers_desc": "Starter dishes and small plates",
+        "main_courses": "Main Courses",
+        "main_courses_desc": "Signature entrees and main dishes",
+        "desserts": "Desserts",
+        "desserts_desc": "Sweet treats and final courses",
+        "beverages": "Beverages",
+        "beverages_desc": "Drinks, cocktails, and refreshments",
+        "available": "Available",
+        "new_menu_added": "New menu item added",
+        "signature_dish": "Signature Dish - $2.5K revenue",
+        "new_customer_registered": "New customer registered",
+        "high_demand_alert": "High demand alert",
+        "popular_dish_demand": "Popular Dish - 95% sold out",
+        "revenue_milestone": "Revenue milestone achieved",
+        "monthly_target_achieved": "Monthly target achieved - 2,400 orders",
+        
       },
       ar: {
         "home": "الرئيسية",
@@ -1728,51 +1717,40 @@
         "blog_3": "مدونة_3",
         "contact": "اتصل بنا",
         "logout": "تسجيل الخروج",
-        "admin_dashboard": "لوحة تحكم الإدارة",
-        "stackly_admin": "ستاكلي إدارة التعليم",
-        "ai_tools_management": "إدارة التعليم",
-        "dashboard": "لوحة التحكم",
-        "dashboard_overview": "نظرة عامة على لوحة التحكم",
-        "ai_tools": "أدوات الذكاء الاصطناعي",
-        "users": "المستخدمون",
-        "analytics": "التحليلات",
-        "requests": "الطلبات",
-        "reports": "التقارير",
-        "settings": "الإعدادات",
-        "welcome_message": "مرحباً بك في لوحة تحكم إدارة أدوات الذكاء الاصطناعي",
-        "total_users": "إجمالي الطلاب",
-        "ai_tools": "الدورات النشطة",
-        "total_requests": "تسجيلات الدورات",
-        "monthly_revenue": "إيرادات الدورات",
-        "trend_up": "+12% هذا الشهر",
-        "ai_tools_overview": "نظرة عامة على دورات التعليم",
-        "add_tool": "إضافة دورة",
-        "content_generator": "التسويق الرقمي",
-        "content_generator_desc": "دورة التسويق الرقمي الشاملة",
-        "data_analyzer": "تطوير الويب",
-        "data_analyzer_desc": "تطوير الويب الكامل",
-        "image_creator": "علم البيانات",
-        "image_creator_desc": "تحليل البيانات والتعلم الآلي",
-        "chat_assistant": "تصميم UX/UI",
-        "chat_assistant_desc": "تصميم تجربة المستخدم والواجهة",
-        "active": "نشط",
-        "user_management": "إدارة الطلاب",
-        "search_users": "البحث عن الطلاب...",
-        "user": "الطالب",
-        "last_active": "آخر نشاط",
-        "tools_used": "الدورات المسجلة",
-        "status": "الحالة",
-        "actions": "الإجراءات",
-        "recent_activity": "النشاط الأخير",
-        "new_tool_added": "تم إطلاق دورة جديدة",
-        "advanced_ai_processor": "برمجة Python المتقدمة - 2.5 مليون دولار",
-        "time_ago": "منذ ساعتين",
-        "new_user_registered": "طالب جديد مسجل",
-        "john_doe_example": "john.doe@example.com",
-        "high_usage_alert": "تنبيه تسجيل عالي",
-        "content_generator_usage": "دورة التسويق الرقمي - 95% من السعة",
-        "revenue_milestone": "تم الوصول إلى معلم إكمال الدورة",
-        "monthly_target_achieved": "تم تحقيق الهدف الشهري - 2,400 خريج"
+        "admin_dashboard": "لوحة تحكم المسؤول",
+
+   "admin_dashboard": "لوحة تحكم المسؤول",
+    "stackly_admin": "إدارة مطعم Stackly",
+    "restaurant_management": "إدارة المطعم",
+    "dashboard": "لوحة التحكم",
+    "restaurant_dashboard": "لوحة تحكم المطعم",
+    "total_customers": "إجمالي العملاء",
+    "menu_items": "عناصر القائمة",
+    "orders_today": "الطلبات اليوم",
+    "customer_management": "إدارة العملاء",
+    "search_customers": "ابحث عن العملاء...",
+    "customer": "العميل",
+    "last_visit": "آخر زيارة",
+    "orders_count": "عدد الطلبات",
+    "menu_management": "إدارة القائمة",
+    "add_item": "إضافة عنصر إلى القائمة",
+    "appetizers": "المقبلات",
+    "appetizers_desc": "أطباق البداية والأطباق الصغيرة",
+    "main_courses": "الأطباق الرئيسية",
+    "main_courses_desc": "الأطباق المميزة والرئيسية",
+    "desserts": "الحلويات",
+    "desserts_desc": "الحلويات والأطباق الختامية",
+    "beverages": "المشروبات",
+    "beverages_desc": "المشروبات والكوكتيلات والمرطبات",
+    "available": "متاح",
+    "new_menu_added": "تمت إضافة عنصر جديد إلى القائمة",
+    "signature_dish": "الطبق المميز - إيرادات 2.5 ألف دولار",
+    "new_customer_registered": "تم تسجيل عميل جديد",
+    "high_demand_alert": "تنبيه: طلب مرتفع",
+    "popular_dish_demand": "طبق شائع - تم بيع 95%",
+    "revenue_milestone": "تم تحقيق هدف الإيرادات",
+    "monthly_target_achieved": "تم تحقيق الهدف الشهري - 2400 طلب"
+
       },
       he: {
         "home": "בית",
@@ -1794,51 +1772,40 @@
         "blog_3": "בלוג_3",
         "contact": "צור קשר",
         "logout": "התנתק",
-        "admin_dashboard": "לוח בקרה של מנהל",
-        "stackly_admin": "סטקלי אדמין חינוך",
-        "ai_tools_management": "ניהול חינוך",
-        "dashboard": "לוח בקרה",
-        "dashboard_overview": "סקירת לוח בקרה",
-        "ai_tools": "כלי בינה מלאכותית",
-        "users": "משתמשים",
-        "analytics": "אנליטיקה",
-        "requests": "בקשות",
-        "reports": "דוחות",
-        "settings": "הגדרות",
-        "welcome_message": "ברוכים הבאים ללוח הבקרה של ניהול כלי בינה מלאכותית",
-        "total_users": "סה\"כ סטודנטים",
-        "ai_tools": "קורסים פעילים",
-        "total_requests": "הרשמות לקורסים",
-        "monthly_revenue": "הכנסות קורסים",
-        "trend_up": "+12% החודש",
-        "ai_tools_overview": "סקירת קורסי חינוך",
-        "add_tool": "הוסף קורס",
-        "content_generator": "שיווק דיגיטלי",
-        "content_generator_desc": "קורס שיווק דיגיטלי מקיף",
-        "data_analyzer": "פיתוח אתרים",
-        "data_analyzer_desc": "פיתוח אתרים מלא",
-        "image_creator": "מדעי נתונים",
-        "image_creator_desc": "ניתוח נתונים ולמידת מכונה",
-        "chat_assistant": "עיצוב UX/UI",
-        "chat_assistant_desc": "עיצוב חוויית משתמש וממשק",
-        "active": "פעיל",
-        "user_management": "ניהול סטודנטים",
-        "search_users": "חפש סטודנטים...",
-        "user": "סטודנט",
-        "last_active": "פעילות אחרונה",
-        "tools_used": "קורסים רשומים",
-        "status": "סטטוס",
-        "actions": "פעולות",
-        "recent_activity": "פעילות אחרונה",
-        "new_tool_added": "קורס חדש הושק",
-        "advanced_ai_processor": "תכנות Python מתקדם - 2.5 מיליון דולר",
-        "time_ago": "לפני שעתיים",
-        "new_user_registered": "סטודנט חדש נרשם",
-        "john_doe_example": "john.doe@example.com",
-        "high_usage_alert": "התראת הרשמה גבוהה",
-        "content_generator_usage": "קורס שיווק דיגיטלי - 95% קיבולת",
-        "revenue_milestone": "הושג אבן דרך בהשלמת קורס",
-        "monthly_target_achieved": "הושג יעד חודשי - 2,400 בוגרים"
+         
+        "admin_dashboard": "לוח ניהול מנהל מערכת",
+    "stackly_admin": "מנהל מערכת של מסעדת Stackly",
+    "restaurant_management": "ניהול מסעדה",
+    "dashboard": "לוח מחוונים",
+    "restaurant_dashboard": "לוח מחוונים של המסעדה",
+    "total_customers": "סהוּכּ הלקוחות",
+    "menu_items": "פריטי התפריט",
+    "orders_today": "ההזמנות של היום",
+    "customer_management": "ניהול הלקוחות",
+    "search_customers": "חפש לקוחות...",
+    "customer": "לקוח",
+    "last_visit": "ביקור אחרון",
+    "orders_count": "מספר ההזמנות",
+    "menu_management": "ניהול התפריט",
+    "add_item": "הוסף פריט חדש לתפריט",
+    "appetizers": "מנות פתיחה",
+    "appetizers_desc": "מנות ראשונות וצלחות קטנות",
+    "main_courses": "מנות עיקריות",
+    "main_courses_desc": "מנות חתימה וארוחות עיקריות",
+    "desserts": "קינוחים",
+    "desserts_desc": "קינוחים ומנות אחרונות מתוקות",
+    "beverages": "משקאות",
+    "beverages_desc": "שתייה, קוקטיילים ורענונים",
+    "available": "זמין",
+    "new_menu_added": "נוסף פריט חדש לתפריט",
+    "signature_dish": "מנה חתומה - הכנסה של 2.5 אלף דולר",
+    "new_customer_registered": "נרשם לקוח חדש",
+    "high_demand_alert": "התראה על ביקוש גבוה",
+    "popular_dish_demand": "מנה פופולרית - נמכרו תשעים וחמישה אחוזים",
+    "revenue_milestone": "הושגה אבן דרך בהכנסות",
+    "monthly_target_achieved": "הושג היעד החודשי - אלפיים וארבע מאות הזמנות"
+
+        
       }
     };
 

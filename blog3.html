@@ -3,23 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stackly - Education</title>
+    <title>Stackly - Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
+
 <div id="loader">
     <div class="spinner"></div>
 </div>
 
-<div id="content" style="display:none;"></div>
-
-
-
-  <!-- Sticky Header -->
-
+<!-- Sticky Header -->
   <header class="header">
-   <div class="container">
+  <div class="container">
     <div class="nav-wrapper">
       <div class="logo">
         <img src="assets/images/stackly_logo_transparent.png" alt="logo">
@@ -30,7 +27,7 @@
           <li class="nav-item dropdown">
             <a href="#" class="nav-link" ><span data-i18n="home">Home</span> <i class="fas fa-chevron-down"></i></a>
             <ul class="dropdown-menu">
-              <li><a href="home.html"><span data-i18n="home1">Home 1</span></a></li>
+              <li><a href="index.html"><span data-i18n="home1">Home 1</span></a></li>
               <li><a href="home2.html"><span data-i18n="home2">Home 2</span></a></li>
             </ul>
           </li>
@@ -111,6 +108,8 @@
         </ul>
       </div>
 
+     
+
       <button id="toggleBtn" class="toggle-btn" title="Toggle Theme">
         <i class="fas fa-moon"></i>
       </button>
@@ -135,161 +134,517 @@
 </header>
 
 
-
-<!-- section: 1 -->
+<!-- Section : 1 -->
 <section class="ai-hero-section">
   <video autoplay muted loop playsinline class="ai-hero-bg-video">
-    <source src="video/site53_b3.mp4" type="video/mp4">
+    <source src="video/site85_b3.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
 
   <div class="ai-hero-overlay">
     <div class="ai-hero-content">
-      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="heroTitle">Digital Marketing Success</h1>
+      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="hero_title">Exceptional Customer Experience Strategies</h1>
     </div>
   </div>
 </section>
+
 
 <!-- Section : 2 -->
-<section class="blog3-hero-section">
-  <div class="blog3-hero-bg">
-    <div class="blog3-hero-particles"></div>
-    <div class="blog3-hero-grid"></div>
-  </div>
-  <div class="blog3-hero-container">
-    <div class="blog3-hero-content">
-      <div class="blog3-hero-badge">
-        <span class="blog3-badge-text">Marketing Excellence</span>
+
+<!-- AI Implementation Blog Section -->
+<section class="ai-implementation-blog bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+      <!-- Blog Header -->
+      <div class="text-center mb-12">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_blog_badge">
+          <i class="fas fa-face-smile mr-2"></i>
+          Customer Experience Guide
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_blog_heading">
+          <span class="text-green-600" data-i18n="ai_text_automation">Exceptional Customer Experience</span>
+          <span class="text-black" data-i18n="ai_text_strategies">Strategies</span>
+        </h2>
+        <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="ai_blog_desc">
+          Elevate every guest interaction with proven strategies that delight diners, build loyalty, and grow revenue across your restaurant.
+        </p>
       </div>
-      <h1 class="blog3-hero-title" data-i18n="heroHeading">
-        <span class="blog3-title-line">Mastering</span>
-        <span class="blog3-title-line blog3-title-highlight">Digital Marketing</span>
-      </h1>
-      
-      <div class="blog3-hero-description" data-i18n="heroPara">
-        <p>Digital Marketing is a fundamental business skill, yet millions of professionals across the world 
-          struggle to access quality digital marketing education. Through comprehensive courses, hands-on training, industry expertise, and practical experience, we are bringing transformative marketing knowledge to those who need it most. Together, we can create successful marketing careers and give every professional a competitive advantage to thrive.</p>
+
+      <!-- Blog Content -->
+      <div class="prose prose-lg max-w-none">
+        <div class="space-y-8 text-gray-600 leading-relaxed">
+          <!-- Introduction -->
+          <div class="text-lg">
+            <p data-i18n="ai_blog_intro">
+              Exceptional customer experience is the heart of a successful restaurant. From the first greeting to post-meal feedback, leading restaurants design every touchpoint—welcome flow, personalization, service recovery, pacing, and accessibility—to create memorable, five-star experiences that keep guests coming back.
+            </p>
+          </div>
+
+          <!-- Main Content Sections -->
+          <div class="space-y-12">
+            <!-- Section 1: Process Discovery & Mapping -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="ai_automation_title">
+                <span class="text-green-600" data-i18n="ai_automation_number">1. Warm Welcome & Seating Flow</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="ai_automation_content1">
+                  First impressions set the tone. Design a friendly host greeting, fast waitlist handling, and smooth seating to minimize wait anxiety. Offer water quickly, share today’s specials, and ensure menus are clean and accessible.
+                </p>
+                <p data-i18n="ai_automation_content2">
+                  Use simple queue tools and clear table status to reduce bottlenecks during peaks. Seat thoughtfully—families, couples, and groups need different table types—to boost comfort and overall satisfaction.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 2: Technology Stack Selection -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="ai_technology_title">
+                <span class="text-green-600" data-i18n="ai_technology_number">2. Personalization & Menu Guidance</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="ai_technology_content1">
+                  Train staff to read the table: suggest dishes based on guest preferences, dietary needs, and occasion. Offer tasting notes, portion guidance, and upsell thoughtfully without pressure.
+                </p>
+                <p data-i18n="ai_technology_content2">
+                  Use smart, readable menus and clear labels (vegan, gluten-free, spicy). A quick check-back after dishes arrive shows care and prevents small issues from becoming big ones.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 3: Change Management Strategy -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="ai_change_title">
+                <span class="text-green-600" data-i18n="ai_change_number">3. Service Recovery & Issue Handling</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="ai_change_content1">
+                  Mistakes happen—how you respond matters most. Empower staff to apologize sincerely, fix issues fast, and offer make-goods (a dessert, remake, or discount) without escalation.
+                </p>
+                <p data-i18n="ai_change_content2">
+                  Teach de-escalation and active listening. Close the loop by checking back after recovery to ensure the guest leaves happy and heard.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 4: Performance Monitoring -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="ai_monitoring_title">
+                <span class="text-green-600" data-i18n="ai_monitoring_number">4. Pacing & Table Flow Management</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="ai_monitoring_content1">
+                  Time courses to the table and coordinate kitchen and floor teams. Keep water and beverages topped, adjust pace based on guest cues, and avoid long gaps between courses.
+                </p>
+                <p data-i18n="ai_monitoring_content2">
+                  Use subtle check-ins and visual table monitoring to balance speed with relaxation—fast lunches, unhurried celebrations.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 5: Scalability Planning -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="ai_scale_title">
+                <span class="text-green-600" data-i18n="ai_scale_number">5. Feedback & Review Loops</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="ai_scale_content1">
+                  Ask for feedback at the right moments and act on it. Invite guests to share reviews, and respond graciously—thank happy guests and resolve concerns offline quickly.
+                </p>
+                <p data-i18n="ai_scale_content2">
+                  Track patterns (slow dish, confusing menu item) and fix root causes. Share wins and learnings at pre-shift huddles.
+                </p>
+              </div>
+            </div>
+
+            <!-- Section 6: Security & Governance -->
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="ai_security_title">
+                <span class="text-green-600" data-i18n="ai_security_number">6. Accessibility & Inclusive Service</span>
+              </h3>
+              <div class="space-y-4 text-lg">
+                <p data-i18n="ai_security_content1">
+                  Make your experience welcoming to everyone—clear pathways, accessible seating, readable menus, and sensitivity to cultural and dietary needs.
+                </p>
+                <p data-i18n="ai_security_content2">
+                  Train staff on inclusive language and support for guests with disabilities or special requests. Hospitality means care for every guest.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Conclusion -->
+          <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-2xl p-8 mt-12">
+            <h3 class="text-2xl md:text-3xl font-bold text-black mb-6" data-i18n="ai_conclusion_title">
+              <span data-i18n="ai_conclusion_key_takeaways">Key Takeaways</span>
+            </h3>
+            <div class="space-y-4 text-lg text-gray-700">
+              <p data-i18n="ai_conclusion_content1">
+                Exceptional guest experience is built on consistent moments of care: welcoming arrivals, thoughtful guidance, quick recovery, perfect pacing, active feedback, and inclusive service. Execute these reliably to earn trust and loyalty.
+              </p>
+              <p data-i18n="ai_conclusion_content2">
+                CX is everyone’s job—from host to kitchen. With training, tools, and daily focus, your restaurant becomes the place guests recommend and return to.
+              </p>
+            </div>
+          </div>
+
+          <!-- Article Meta -->
+          <div class="mt-12 pt-8 border-t border-gray-200">
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 text-sm text-gray-500">
+              <div class="flex items-center">
+                <i class="fas fa-calendar mr-2 text-green-600"></i>
+                <span data-i18n="ai_published_date">Published: December 15, 2024</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-clock mr-2 text-green-600"></i>
+                <span data-i18n="ai_read_time">15 min read</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-eye mr-2 text-green-600"></i>
+                <span data-i18n="ai_views">12.5K views</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-user mr-2 text-green-600"></i>
+                <span data-i18n="ai_author">By Automation Strategy Team</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="blog3-hero-stats">
-        <div class="blog3-stat-item">
-          
-          <span class="blog3-stat-number">300%</span>
-          <span class="blog3-stat-label">ROI Growth</span>
-        </div>
-        <div class="blog3-stat-item">
-          <span class="blog3-stat-number">95%</span>
-          <span class="blog3-stat-label">Success Rate</span>
-        </div>
-        <div class="blog3-stat-item">
-          <span class="blog3-stat-number">5000+</span>
-          <span class="blog3-stat-label">Students</span>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
-<!-- Section : 3-->
-<section class="ai-intro">
-  <div class="container">
-    <h2 data-i18n="introTitle">Introduction</h2>
-    <p data-i18n="introPara1">
-      Access to quality digital marketing education is vital for building successful marketing careers. Unfortunately, 
-      many professionals face barriers such as expensive courses, outdated curriculum, lack of practical training, or shortage of industry experts. 
-      These challenges prevent marketers from receiving timely skills development and maintaining 
-      competitive advantage in the digital landscape. 
-    </p>
-    <p data-i18n="introPara2">
-      Our mission focuses on removing these barriers by providing comprehensive digital marketing 
-      courses, hands-on training, and awareness about modern marketing strategies. By combining industry 
-      expertise with practical experience, we ensure that professionals not only learn marketing skills but also stay 
-      competitive in the evolving digital marketplace. 
-    </p>
+<!-- Section : 3 -->
+
+<!-- AI Implementation Process Section -->
+<section class="ai-implementation-process bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="cx_process_badge">
+        Guest Experience Process
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="cx_process_title">
+        Our Guest Experience Enhancement Process
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="cx_process_desc">
+        We follow a proven methodology to enhance your restaurant's guest experience, creating memorable moments that drive loyalty and revenue growth.
+      </p>
+    </div>
+
+    <!-- Process Steps -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      <!-- Step 1: Discovery -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-search text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="cx_step1_title">Guest Journey Mapping</h3>
+        <p class="text-gray-600 text-sm" data-i18n="cx_step1_desc">
+          Map every guest touchpoint from arrival to departure to identify experience improvement opportunities.
+        </p>
+      </div>
+
+      <!-- Step 2: Design -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-drafting-compass text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="cx_step2_title">Service Design</h3>
+        <p class="text-gray-600 text-sm" data-i18n="cx_step2_desc">
+          Design service standards and training programs tailored to your restaurant's unique brand and values.
+        </p>
+      </div>
+
+      <!-- Step 3: Development -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-cogs text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="cx_step3_title">Staff Empowerment</h3>
+        <p class="text-gray-600 text-sm" data-i18n="cx_step3_desc">
+          Train and empower your team with the tools and knowledge to deliver exceptional guest experiences.
+        </p>
+      </div>
+
+      <!-- Step 4: Deployment -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-rocket text-white text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="cx_step4_title">Continuous Feedback</h3>
+        <p class="text-gray-600 text-sm" data-i18n="cx_step4_desc">
+          Monitor guest feedback and continuously improve your service standards for lasting success.
+        </p>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- Section : 4 -->
-<section class="ai-usecases">
-  <div class="container">
-    <h2 data-i18n="trendsTitle">Key Focus Areas in Digital Marketing</h2>
-    <div class="use-grid">
-      <div class="use-card">
-        <h3 data-i18n="trend1Title">🔍 SEO & Search Marketing</h3>
-        <p data-i18n="trend1Text">Mastering search engine optimization, keyword research, and technical SEO to drive organic traffic and visibility.</p>
+
+<!-- AI Benefits Section -->
+<section class="ai-benefits bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_benefits_badge">
+        CX Impact
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_benefits_title">
+        Key Benefits of Exceptional CX
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="ai_benefits_desc">
+        Discover how consistent hospitality boosts guest loyalty, reviews, and revenue.
+      </p>
+    </div>
+
+    <!-- Benefits Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+      <!-- Benefit 1 -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-chart-line text-green-600 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="ai_benefit1_title">
+          <span data-i18n="ai_benefit1_efficiency">Higher Guest Satisfaction</span>
+        </h3>
+        <p class="text-gray-600 text-sm" data-i18n="ai_benefit1_desc">
+          Consistent five-star moments that increase reviews, repeat visits, and referrals.
+        </p>
       </div>
-      <div class="use-card">
-        <h3 data-i18n="trend2Title">📱 Social Media Marketing</h3>
-        <p data-i18n="trend2Text">Learning platform-specific strategies, content creation, and community management across social media channels.</p>
+
+      <!-- Benefit 2 -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-brain text-green-600 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="ai_benefit2_title">
+          <span data-i18n="ai_benefit2_decisions">Operational Consistency</span>
+        </h3>
+        <p class="text-gray-600 text-sm" data-i18n="ai_benefit2_desc">
+          Clear standards and playbooks reduce mistakes and keep service smooth at peak.
+        </p>
       </div>
-      <div class="use-card">
-        <h3 data-i18n="trend3Title">📝 Content Marketing</h3>
-        <p data-i18n="trend3Text">Creating compelling content strategies, storytelling, and brand messaging that resonates with target audiences.</p>
-      </div>
-      <div class="use-card">
-        <h3 data-i18n="trend4Title">📊 Analytics & Data-Driven Marketing</h3>
-        <p data-i18n="trend4Text">Understanding marketing metrics, conversion tracking, and data analysis to optimize campaign performance.</p>
+
+      <!-- Benefit 3 -->
+      <div class="text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+          <i class="fas fa-dollar-sign text-green-600 text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-black mb-3" data-i18n="ai_benefit3_title">Revenue Growth</h3>
+        <p class="text-gray-600 text-sm" data-i18n="ai_benefit3_desc">
+          Better experiences drive higher check averages, upsells, and guest lifetime value.
+        </p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Section : 5 -->
-<section class="ai-challenges">
-  <div class="container">
-    <div class="challenge-content">
-      <h2 data-i18n="challengesTitle">Challenges in Digital Marketing Education</h2>
-      <p data-i18n="challengePara1">
-        Millions still lack access to quality digital marketing education due to expensive courses, outdated curriculum, 
-        and shortage of industry-experienced instructors. For aspiring marketers, 
-        even basic digital marketing skills can be out of reach. 
+
+<!-- AI Success Stories Section -->
+<section class="ai-success-stories bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_success_badge">
+        CX Success Stories
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_success_title">
+        Real-World Guest Experience Wins
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="ai_success_desc">
+        See how restaurants transformed reviews, retention, and referrals with better CX.
       </p>
-      <p data-i18n="challengePara2">
-        Rising course costs, lack of practical training, and inequality in marketing education add to the 
-        struggle. Addressing these challenges requires collective effort—building affordable 
-        learning platforms, increasing outreach, and ensuring no aspiring marketer is left behind. 
-      </p>
     </div>
-    <div class="challenge-image">
-      <img src="https://i.pinimg.com/736x/eb/75/b1/eb75b12bf1160d6d6c27fdd9d6231e5b.jpg" 
-           alt="Digital Marketing Education Challenges"
-           class="blog3-challenge-img">
-    </div>
-  </div>
-</section>
 
-<!-- Section: 6 -->
-<section class="ai-future">
-  <div class="container">
-    <h2 data-i18n="futureTitle">The Future of Digital Marketing Careers</h2>
-    <p data-i18n="futurePara1">
-      The future of digital marketing lies in accessibility, innovation, and practical learning. 
-      By adopting online learning platforms, industry partnerships, and career-focused programs, 
-      we can reach more aspiring marketers at affordable costs. 
-    </p>
-    <p data-i18n="futurePara2">
-      Data-driven marketing, early skill development, and industry awareness will play a major role in reducing 
-      career barriers. Collaboration between education providers, industry experts, and marketing professionals 
-      will ensure stronger learning systems. 
-    </p>
-    <p data-i18n="futurePara3">
-      Our vision is a world where digital marketing education is not a privilege but an opportunity for everyone— 
-      where every professional is skilled, every career receives proper guidance, and every aspiring marketer 
-      can access quality education without financial hardship. 
-    </p>
-  </div>
-</section>
+    <!-- Success Stats -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Stat 1 -->
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="95">95%</div>
+        <h3 class="text-xl font-bold text-black mb-2" data-i18n="ai_stat1_title">Guest Satisfaction</h3>
+        <p class="text-gray-600 text-sm" data-i18n="ai_stat1_desc">
+          Of guests rate their dining experience as excellent after CX improvements
+        </p>
+      </div>
 
-<!-- Section : 7 -->
-<section class="contact-banner section-padding">
-  <div class="container">
-    <div class="contact-banner-content">
-      <h2 data-i18n="contactTitle">Start Your Digital Marketing Career Today</h2>
-      <p data-i18n="contactText">Your commitment can transform your marketing career. Join us in making digital marketing education accessible for every professional, everywhere.</p>
-      <a href="contact.html" class="btn btn-primary" data-i18n="contactBtn">Enroll Now</a>
+      <!-- Stat 2 -->
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="50">50+</div>
+        <h3 class="text-xl font-bold text-black mb-2" data-i18n="ai_stat2_title">CX Enhancements</h3>
+        <p class="text-gray-600 text-sm" data-i18n="ai_stat2_desc">
+          Successful guest experience enhancements implemented across locations
+        </p>
+      </div>
+
+      <!-- Stat 3 -->
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="3">3x</div>
+        <h3 class="text-xl font-bold text-black mb-2" data-i18n="ai_stat3_title">Repeat Visits</h3>
+        <p class="text-gray-600 text-sm" data-i18n="ai_stat3_desc">
+          Average increase in repeat visits after implementing CX standards
+        </p>
+      </div>
     </div>
   </div>
 </section>
 
+
+
+<!-- Section : 6 -->
+
+<!-- AI Contact Banner Section -->
+<section class="ai-contact-banner bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-3xl p-8 md:p-12 lg:p-16 text-center">
+      <div class="max-w-4xl mx-auto">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="cx_contact_badge">
+          Ready to Wow Your Guests?
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="cx_contact_heading">
+          Start Your Customer Experience Journey
+        </h2>
+        <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-i18n="cx_contact_desc">
+          Let's design a guest journey your diners love—simple practices, trained teams, and measurable improvements that turn first-time visitors into regulars.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors" data-i18n="cx_contact_btn">
+            <i class="fas fa-rocket mr-2"></i>
+            Get Started with CX
+          </a>
+          <a href="services.html" class="inline-flex items-center justify-center px-8 py-4 border-2 border-green-600 text-green-600 font-semibold rounded-xl hover:bg-green-600 hover:text-white transition-colors" data-i18n="cx_explore_solutions">
+            <i class="fas fa-eye mr-2"></i>
+            Explore CX Solutions
+          </a>
+        </div>
+        
+        <!-- Trust Indicators -->
+        <div class="mt-12 pt-8 border-t border-green-200">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-shield-alt text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="cx_trust_approach">Guest-Centric Approach</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-clock text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="cx_trust_support">24/7 Support</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-check-circle text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="cx_trust_results">Proven Results</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Footer Section -->
+
+   
+     <!-- AI Footer -->
+     <footer class="ai-footer bg-gray-900 py-12 md:py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Main Footer Content -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mb-12">
+          
+          <!-- Brand & About -->
+          <div class="lg:col-span-1 pr-0 md:pr-4 lg:pr-6">
+            <div class="mb-6">
+              <img src="assets/images/stackly_logo_transparent.png" alt="Stackly AI Logo" class="h-12 w-auto">
+            </div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-6 text-justify" data-i18n="footer_about">
+              Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.
+            </p>
+            <div class="flex space-x-4">
+              <a href="https://www.facebook.com/" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                <i class="fab fa-facebook text-white text-sm"></i>
+              </a>
+              <a href="https://twitter.com/" class="w-10 h-10 bg-sky-500 rounded-full flex items-center justify-center hover:bg-sky-600 transition-colors">
+                <i class="fab fa-twitter text-white text-sm"></i>
+              </a>
+              <a href="https://www.linkedin.com/" class="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center hover:bg-blue-800 transition-colors">
+                <i class="fab fa-linkedin text-white text-sm"></i>
+              </a>
+              <a href="https://www.instagram.com/" class="w-10 h-10 bg-gradient-to-br from-yellow-400 via-red-500 to-purple-600 rounded-full flex items-center justify-center hover:from-yellow-500 hover:via-red-600 hover:to-purple-700 transition-all">
+                <i class="fab fa-instagram text-white text-sm"></i>
+              </a>
+            </div>
+          </div>
+  
+          <!-- Quick Links -->
+          <div class="pl-0 md:pl-8 lg:pl-32">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_quicklinks">Quick Links</h4>
+            <ul class="space-y-3">
+              <li><a href="home.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home">Home</a></li>
+              <li><a href="home2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home2">Home 2</a></li>
+              <li><a href="about.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_aboutus">About Us</a></li>
+              <li><a href="services.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_services">Services</a></li>
+              <li><a href="blog.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_blog">Blog</a></li>
+              <li><a href="contact.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_contact">Contact</a></li>
+            </ul>
+          </div>
+  
+          <!-- Restaurant Services -->
+          <div class="pr-0 md:pl-6 lg:pl-20">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_services_title">Restaurant Services</h4>
+            <ul class="space-y-3">
+              <li><a href="service1.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service1">Fine Dining</a></li>
+              <li><a href="service2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service2">Catering</a></li>
+              <li><a href="service3.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service3">Private Events</a></li>
+              <li><a href="service4.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service4">Takeout</a></li>
+              <li><a href="service5.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service5">Delivery</a></li>
+              <li><a href="service6.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service6">Special Menus</a></li>
+            </ul>
+          </div>
+  
+          <!-- Contact Info -->
+          <div class="pr-0 md:pl-8 lg:pl-24">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_contactinfo">Contact Info</h4>
+            <ul class="space-y-4">
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-envelope text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_email">contact@stackly.in</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-phone text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_phone">+1 (555) 123-4567</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-map-marker-alt text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_location">123 Hyderabad, India</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+  
+  
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-700 pt-8">
+          <div class="text-center">
+            <p class="text-gray-400 text-sm" data-i18n="footer_rights">&copy; 2025 Stackly Restaurant. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  
 
 
 
@@ -317,7 +672,77 @@ const translations = {
     "contact": "Contact",
     "logout": "Logout",
 
-     "footer_about": "Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.",
+
+    "hero_title": "Exceptional Customer Experience Strategies",
+    "ai_blog_badge": "Customer Experience Guide",
+    "ai_blog_heading": "Exceptional Customer Experience Strategies",
+    "ai_blog_desc": "Elevate every guest interaction with proven strategies that delight diners, build loyalty, and grow revenue across your restaurant.",
+    "ai_blog_intro": "Exceptional customer experience is the heart of a successful restaurant. From the first greeting to post-meal feedback, leading restaurants design every touchpoint—welcome flow, personalization, service recovery, pacing, and accessibility—to create memorable, five-star experiences that keep guests coming back.",
+    "ai_automation_title": "1. Warm Welcome & Seating Flow",
+    "ai_automation_content1": "First impressions set the tone. Design a friendly host greeting, fast waitlist handling, and smooth seating to minimize wait anxiety. Offer water quickly, share today’s specials, and ensure menus are clean and accessible.",
+    "ai_automation_content2": "Use simple queue tools and clear table status to reduce bottlenecks during peaks. Seat thoughtfully—families, couples, and groups need different table types—to boost comfort and overall satisfaction.",
+    "ai_technology_title": "2. Personalization & Menu Guidance",
+    "ai_technology_content1": "Train staff to read the table: suggest dishes based on guest preferences, dietary needs, and occasion. Offer tasting notes, portion guidance, and upsell thoughtfully without pressure.",
+    "ai_technology_content2": "Use smart, readable menus and clear labels (vegan, gluten-free, spicy). A quick check-back after dishes arrive shows care and prevents small issues from becoming big ones.",
+    "ai_change_title": "3. Service Recovery & Issue Handling",
+    "ai_change_content1": "Mistakes happen—how you respond matters most. Empower staff to apologize sincerely, fix issues fast, and offer make-goods (a dessert, remake, or discount) without escalation.",
+    "ai_change_content2": "Teach de-escalation and active listening. Close the loop by checking back after recovery to ensure the guest leaves happy and heard.",
+    "ai_monitoring_title": "4. Pacing & Table Flow Management",
+    "ai_monitoring_content1": "Time courses to the table and coordinate kitchen and floor teams. Keep water and beverages topped, adjust pace based on guest cues, and avoid long gaps between courses.",
+    "ai_monitoring_content2": "Use subtle check-ins and visual table monitoring to balance speed with relaxation—fast lunches, unhurried celebrations.",
+    "ai_scale_title": "5. Feedback & Review Loops",
+    "ai_scale_content1": "Ask for feedback at the right moments and act on it. Invite guests to share reviews, and respond graciously—thank happy guests and resolve concerns offline quickly.",
+    "ai_scale_content2": "Track patterns (slow dish, confusing menu item) and fix root causes. Share wins and learnings at pre-shift huddles.",
+    "ai_security_title": "6. Accessibility & Inclusive Service",
+    "ai_security_content1": "Make your experience welcoming to everyone—clear pathways, accessible seating, readable menus, and sensitivity to cultural and dietary needs.",
+    "ai_security_content2": "Train staff on inclusive language and support for guests with disabilities or special requests. Hospitality means care for every guest.",
+    "ai_conclusion_title": "Conclusion",
+    "ai_conclusion_content1": "Exceptional guest experience is built on consistent moments of care: welcoming arrivals, thoughtful guidance, quick recovery, perfect pacing, active feedback, and inclusive service. Execute these reliably to earn trust and loyalty.",
+    "ai_conclusion_content2": "CX is everyone’s job—from host to kitchen. With training, tools, and daily focus, your restaurant becomes the place guests recommend and return to.",
+    "cx_trust_approach": "Guest-Centric Approach",
+    "cx_trust_support": "24/7 Support",
+    "cx_trust_results": "Proven Results",
+    "ai_published_date": "Published: December 15, 2024",
+    "ai_read_time": "15 min read",
+    "ai_views": "12.5K views",
+    "ai_author": "By Customer Experience Team",
+    "cx_process_badge": "Guest Experience Process",
+    "cx_process_title": "Our Guest Experience Enhancement Process",
+    "cx_process_desc": "We follow a proven methodology to enhance your restaurant's guest experience, creating memorable moments that drive loyalty and revenue growth.",
+    "cx_step1_title": "Guest Journey Mapping",
+    "cx_step1_desc": "Map every guest touchpoint from arrival to departure to identify experience improvement opportunities.",
+    "cx_step2_title": "Service Design",
+    "cx_step2_desc": "Design service standards and training programs tailored to your restaurant's unique brand and values.",
+    "cx_step3_title": "Staff Empowerment",
+    "cx_step3_desc": "Train and empower your team with the tools and knowledge to deliver exceptional guest experiences.",
+    "cx_step4_title": "Continuous Feedback",
+    "cx_step4_desc": "Monitor guest feedback and continuously improve your service standards for lasting success.",
+    "ai_benefits_badge": "CX Impact",
+    "ai_benefits_title": "Key Benefits of Exceptional CX",
+    "ai_benefits_desc": "Discover how consistent hospitality boosts guest loyalty, reviews, and revenue.",
+    "ai_benefit1_title": "Higher Guest Satisfaction",
+    "ai_benefit1_desc": "Consistent five-star moments that increase reviews, repeat visits, and referrals.",
+    "ai_benefit2_title": "Operational Consistency",
+    "ai_benefit2_desc": "Clear standards and playbooks reduce mistakes and keep service smooth at peak.",
+    "ai_benefit3_title": "Revenue Growth",
+    "ai_benefit3_desc": "Better experiences drive higher check averages, upsells, and guest lifetime value.",
+    "ai_success_badge": "CX Success Stories",
+    "ai_success_title": "Real-World Guest Experience Wins",
+    "ai_success_desc": "See how restaurants transformed reviews, retention, and referrals with better CX.",
+    "ai_stat1_title": "Guest Satisfaction",
+    "ai_stat1_desc": "Of guests rate their dining experience as excellent after CX improvements",
+    "ai_stat2_title": "CX Enhancements",
+    "ai_stat2_desc": "Successful guest experience enhancements implemented across locations",
+    "ai_stat3_title": "Repeat Visits",
+    "ai_stat3_desc": "Average increase in repeat visits after implementing CX standards",
+    "cx_contact_badge": "Ready to Wow Your Guests?",
+    "cx_contact_heading": "Start Your Customer Experience Journey",
+    "cx_contact_desc": "Let's design a guest journey your diners love—simple practices, trained teams, and measurable improvements that turn first-time visitors into regulars.",
+    "cx_contact_btn": "Get Started with CX",
+    "cx_explore_solutions": "Explore CX Solutions",
+
+
+     "footer_about": "Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.",
     "footer_quicklinks": "Quick Links",
     "footer_home": "Home",
     "footer_home2": "Home 2",
@@ -325,46 +750,18 @@ const translations = {
     "footer_services": "Services",
     "footer_blog": "Blog",
     "footer_contact": "Contact",
-    "footer_services_title": "Services",
-    "footer_service1": "Programming & Development",
-    "footer_service2": "Data Science & Analytics",
-    "footer_service3": "Digital Marketing",
-    "footer_service4": "Business & Entrepreneurship",
-    "footer_service5": "Cloud Computing & DevOps",
-    "footer_service6": "Career Development & Soft Skills",
+    "footer_services_title": "Restaurant Services",
+    "footer_service1": "Fine Dining",
+    "footer_service2": "Catering",
+    "footer_service3": "Private Events",
+    "footer_service4": "Takeout",
+    "footer_service5": "Delivery",
+    "footer_service6": "Special Menus",
     "footer_contactinfo": "Contact Info",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 Hyderabad, India",
-    "footer_rights": "© 2025 Stackly. All rights reserved.",
-  
-    "heroTitle": "Digital Marketing Success",
-    "heroHeading": "Mastering Digital Marketing",
-    "heroSub": "Ensuring comprehensive digital marketing education for modern professionals with innovation, efficiency, and scalability.",
-    "heroPara": "Digital Marketing is a fundamental business skill, yet millions of professionals across the world struggle \n      to access quality digital marketing education. Through comprehensive courses, hands-on training, \n      industry expertise, and practical experience, we are \n      bringing transformative marketing knowledge to those who need it most. Together, we can create \n      successful marketing careers and give every professional a competitive advantage to thrive.",
-    "introTitle": "Introduction",
-    "introPara1": "Access to quality digital marketing education is vital for building successful marketing careers. Unfortunately, \n      many professionals face barriers such as expensive courses, outdated curriculum, lack of practical training, or shortage of industry experts. \n      These challenges prevent marketers from receiving timely skills development and maintaining \n      competitive advantage in the digital landscape.",
-    "introPara2": "Our mission focuses on removing these barriers by providing comprehensive digital marketing \n      courses, hands-on training, and awareness about modern marketing strategies. By combining industry \n      expertise with practical experience, we ensure that professionals not only learn marketing skills but also stay \n      competitive in the evolving digital marketplace.",
-    "trendsTitle": "Key Focus Areas in Digital Marketing",
-    "trend1Title": "🔍 SEO & Search Marketing",
-    "trend1Text": "Mastering search engine optimization, keyword research, and technical SEO to drive organic traffic and visibility.",
-    "trend2Title": "📱 Social Media Marketing",
-    "trend2Text": "Learning platform-specific strategies, content creation, and community management across social media channels.",
-    "trend3Title": "📝 Content Marketing",
-    "trend3Text": "Creating compelling content strategies, storytelling, and brand messaging that resonates with target audiences.",
-    "trend4Title": "📊 Analytics & Data-Driven Marketing",
-    "trend4Text": "Understanding marketing metrics, conversion tracking, and data analysis to optimize campaign performance.",
-    "challengesTitle": "Challenges in Digital Marketing Education",
-    "challengePara1": "Millions still lack access to quality digital marketing education due to expensive courses, outdated curriculum, \n        and shortage of industry-experienced instructors. For aspiring marketers, \n        even basic digital marketing skills can be out of reach.",
-    "challengePara2": "Rising course costs, lack of practical training, and inequality in marketing education add to the \n        struggle. Addressing these challenges requires collective effort—building affordable \n        learning platforms, increasing outreach, and ensuring no aspiring marketer is left behind.",
-    "futureTitle": "The Future of Digital Marketing Careers",
-    "futurePara1": "The future of digital marketing lies in accessibility, innovation, and practical learning. \n      By adopting online learning platforms, industry partnerships, and career-focused programs, \n      we can reach more aspiring marketers at affordable costs.",
-    "futurePara2": "Data-driven marketing, early skill development, and industry awareness will play a major role in reducing \n      career barriers. Collaboration between education providers, industry experts, and marketing professionals \n      will ensure stronger learning systems.",
-    "futurePara3": "Our vision is a world where digital marketing education is not a privilege but an opportunity for everyone— \n      where every professional is skilled, every career receives proper guidance, and every aspiring marketer \n      can access quality education without financial hardship.",
-    "contactTitle": "Start Your Digital Marketing Career Today",
-    "contactText": "Your commitment can transform your marketing career. Join us in making digital marketing education accessible for every professional, everywhere.",
-    "contactBtn": "Enroll Now",
-  
+    "footer_rights": "© 2025 Stackly Restaurant. All rights reserved.",
   },
   ar: {
      "home": "الرئيسية",
@@ -387,54 +784,95 @@ const translations = {
     "contact": "اتصل بنا",
     "logout": "تسجيل الخروج",
 
-    "footer_about": "منصة أدوات الذكاء الاصطناعي الرائدة، تمكّن الشركات من خلال التعلم الآلي والأتمتة والتحليلات التنبؤية والحلول الذكية لدفع الابتكار والنمو.",
+    "hero_title": "استراتيجيات تجربة العملاء الاستثنائية",
+    "ai_blog_badge": "دليل تجربة العملاء",
+    "ai_blog_heading": "استراتيجيات تجربة العملاء الاستثنائية",
+    "ai_blog_desc": "ارتقِ بكل تفاعل للضيف من خلال استراتيجيات مثبتة تُرضي الزبائن، تبني الولاء، وتزيد الإيرادات في مطعمك.",
+    "ai_blog_intro": "تجربة العميل الاستثنائية هي قلب نجاح المطعم. من أول ترحيب إلى ملاحظات ما بعد الوجبة، تصمم المطاعم الرائدة كل نقطة تواصل — تدفق الترحيب، التخصيص، معالجة الخدمة، التوقيت، وإمكانية الوصول — لخلق تجارب لا تُنسى بخمس نجوم تجعل الضيوف يعودون.",
+    "ai_automation_title": "1. تدفق الترحيب والجلوس الحارّ",
+    "ai_automation_content1": "الانطباعات الأولى تحدد النغمة. صمّم ترحيباً ودوداً من المضيف، وتعامل سريع مع قائمة الانتظار، وجلوس سلس لتقليل قلق الانتظار. قدّم المياه بسرعة، شارك اليوميات، وتأكّد من أن القوائم نظيفة ويسهل الوصول إليها.",
+    "ai_automation_content2": "استخدم أدوات قائمة انتظار بسيطة وحالة طاولات واضحة لتقليل الاختناقات في أوقات الذروة. اجلس بعناية — العائلات، الأزواج، والمجموعات بحاجة إلى أنواع طاولات مختلفة — لتعزيز الراحة ورضا الضيوف.",
+    "ai_technology_title": "2. التخصيص وإرشاد القائمة",
+    "ai_technology_content1": "دَرّب الموظفين على قراءة الطاولة: اقترح أطباقاً بناءً على تفضيلات الضيف، احتياجاته الغذائية، والمناسبة. قدّم ملاحظات تذوق، إرشادات للحصص، وفعّل البيع الاضافي بلطف دون ضغط.",
+    "ai_technology_content2": "استخدم قوائم ذكية، مقروءة، وتصنيفات واضحة (نباتي، خالٍ من الجلوتين، حار). فحص سريع بعد وصول الأطباق يظهر الاهتمام ويمنع قضايا صغيرة من أن تصبح كبيرة.",
+    "ai_change_title": "3. استعادة الخدمة ومعالجة القضايا",
+    "ai_change_content1": "الأخطاء تحدث — لكن كيف تتعامل معها هو الأهم. مَكّن الموظفين من الاعتذار بصدق، إصلاح المشكلة بسرعة، وعرض تعويض (حلوى، إعادة إعداد الطبق، أو خصم) دون تصعيد.",
+    "ai_change_content2": "علّم مهارات تهدئة الأوضاع والاستماع الفعّال. أغلق الحلقة بفحص لاحق بعد الاستعادة لضمان أن الضيف يغادر سعيداً ومُسموعاً.",
+    "ai_monitoring_title": "4. التوقيت وإدارة تدفق الطاولات",
+    "ai_monitoring_content1": "نسّق توقيت الأطباق مع فرق المطبخ والطاولات. حافظ على تعبئة المياه والمشروبات، عدّل الوتيرة بناءً على إشارات الضيف، وتجنّب فترات طويلة بين الأطباق.",
+    "ai_monitoring_content2": "استخدم فحوصات غير ملفتة ومراقبة بصرية للطاولات لتحقيق توازن بين السرعة والاسترخاء — وجبات سريعة للغداء، واحتفالات بلا استعجال.",
+    "ai_scale_title": "5. حلقات المراجعة وردود الفعل",
+    "ai_scale_content1": "اطلب الملاحظات في اللحظات المناسبة وتعامل معها. ادعُ الضيوف لمشاركة المراجعات، وردّ بلُطف — اشكر الضيوف الراضين ودوّن المخاوف خلف الكواليس بسرعة.",
+    "ai_scale_content2": "تابع الأنماط (طبق بطيء، عنصر قائمة مربك) وأصلح الأسباب الجذرية. شارك الإنجازات والدروس في اجتماعات ما قبل النوبة.",
+    "ai_security_title": "6. الوصول الشامل والخدمة المتكاملة",
+    "ai_security_content1": "اجعل تجربتك مرحّبة للجميع — مسارات واضحة، مقاعد ميسّرة، قوائم مقروءة، وحساسية لاحتياجات ضيوف ذوي ظروف غذائية أو احتياجات خاصة.",
+    "ai_security_content2": "درّب الموظفين على لغة شاملة ودعم للضيوف ذوي الإعاقات أو الطلبات الخاصة. الضيافة تعني الرعاية لكل ضيف.",
+    "ai_conclusion_title": "الخلاصة",
+    "ai_conclusion_content1": "تُبنى تجربة الضيف الاستثنائية على لحظات اهتمام متكرّرة: استقبال ترحيبي، إرشاد مدروس، استعادة سريعة، توقيت مثالي، ملاحظات فعّالة، وخدمة شاملة. طبّقها بثبات لتحصيل الثقة والولاء.",
+    "ai_conclusion_content2": "تجربة العميل هي مهمة الجميع — من المضيف إلى المطبخ. بالتدريب، الأدوات، والتركيز اليومي، يصبح مطعمك المكان الذي يُوصي به الضيوف ويعودون إليه.",
+    "cx_trust_approach": "نهج محوره الضيف",
+    "cx_trust_support": "دعم 24/7",
+    "cx_trust_results": "نتائج مثبتة",
+    "ai_published_date": "نُشِر: 15 ديسمبر 2024",
+    "ai_read_time": "مدة القراءة: 15 دقيقة",
+    "ai_views": "12.5 ألف مشاهدة",
+    "ai_author": "بواسطة فريق تجربة العملاء",
+    "cx_process_badge": "عملية تجربة الضيف",
+    "cx_process_title": "عملية تحسين تجربة الضيف لدينا",
+    "cx_process_desc": "نتبع منهجية مثبتة لتعزيز تجربة ضيف مطعمك، وإنشاء لحظات لا تُنسى تُعزّز الولاء والإيرادات.",
+    "cx_step1_title": "رسم رحلة الضيف",
+    "cx_step1_desc": "رسم كل نقطة تواصل للضيف من الوصول حتى المغادرة لتحديد فرص تحسين التجربة.",
+    "cx_step2_title": "تصميم الخدمة",
+    "cx_step2_desc": "صمّم معايير الخدمة وبرامج التدريب التي تتناسب مع علامة مطعمك وقيمه الفريدة.",
+    "cx_step3_title": "تمكين الموظفين",
+    "cx_step3_desc": "درّب ومكّن فريقك بالأدوات والمعرفة لتقديم تجارب ضيوف استثنائية.",
+    "cx_step4_title": "ملاحظات مستمرة",
+    "cx_step4_desc": "راقب ملاحظات الضيوف وواصل تحسين معايير الخدمة لديك لتحقيق نجاح دائم.",
+    "ai_benefits_badge": "تأثير تجربة الضيف",
+    "ai_benefits_title": "الفوائد الرئيسية لتجربة ضيف استثنائية",
+    "ai_benefits_desc": "اكتشف كيف تعزز الضيافة المُتسقة ولاء الضيوف، والمراجعات، والإيرادات.",
+    "ai_benefit1_title": "رضا ضيف أعلى",
+    "ai_benefit1_desc": "لحظات متسقة بخمس نجوم تزيد المراجعات، الزيارات المتكرّرة، والإحالات.",
+    "ai_benefit2_title": "اتساق تشغيلي",
+    "ai_benefit2_desc": "معايير ووُجِدَت دليلة تقلّل الأخطاء وتحافظ على سير الخدمة بسلاسة في أوقات الذروة.",
+    "ai_benefit3_title": "نمو الإيرادات",
+    "ai_benefit3_desc": "التجارب الأفضل تزيد متوسط الفاتورة، البيع الاضافي، وقيمة عمر الضيف.",
+    "ai_success_badge": "قصص نجاح تجربة الضيف",
+    "ai_success_title": "انتصارات حقيقية في تجربة الضيف",
+    "ai_success_desc": "شاهد كيف غيّرت المطاعم المراجعات، الاحتفاظ، والإحالات بفضل تجربة ضيف أفضل.",
+    "ai_stat1_title": "رضا الضيوف",
+    "ai_stat1_desc": "من الضيوف يقومون بتقييم تجربة الأكل لديهم بأنها ممتازة بعد تحسينات تجربة الضيف",
+    "ai_stat2_title": "تحسينات تجربة الضيف",
+    "ai_stat2_desc": "تحسينات تجربة الضيف الناجحة التي نُفّذت عبر المواقع",
+    "ai_stat3_title": "زيارات متكرّرة",
+    "ai_stat3_desc": "الزيادة المتوسطة في الزيارات المتكرّرة بعد تنفيذ معايير تجربة الضيف",
+    "cx_contact_badge": "مستعدّ لإذهال ضيوفك؟",
+    "cx_contact_heading": "ابدأ رحلتك في تجربة العملاء",
+    "cx_contact_desc": "دعنا نصمم رحلة ضيف يحبها زبائنك—ممارسات بسيطة، فرق مدرّبة، وتحسينات قابلة للقياس تُحوّل الزوار لأول مرة إلى زبائن دائمين.",
+    "cx_contact_btn": "ابدأ مع تجربة الضيف",
+    "cx_explore_solutions": "استكشاف حلول تجربة الضيف",
+
+    // Footer
+    "footer_about": "تقديم تجارب طعام استثنائية بمكونات طازجة ومطبخ مبتكر وضيافة دافئة ولحظات لا تُنسى. تمكين الضيوف للاستمتاع بالنكهات الأصيلة وخلق ذكريات دائمة مع العائلة والأصدقاء.",
     "footer_quicklinks": "روابط سريعة",
     "footer_home": "الرئيسية",
-    "footer_home2": "الصفحة الرئيسية 2",
+    "footer_home2": "الرئيسية 2",
     "footer_aboutus": "معلومات عنا",
     "footer_services": "الخدمات",
-    "footer_blog": "مدونة",
+    "footer_blog": "المدونة",
     "footer_contact": "اتصل بنا",
-    "footer_services_title": "الخدمات",
-    "footer_service1": "البرمجة والتطوير",
-    "footer_service2": "علم البيانات والتحليلات",
-    "footer_service3": "التسويق الرقمي",
-    "footer_service4": "الأعمال والريادة",
-    "footer_service5": "الحوسبة السحابية وعمليات التطوير",
-    "footer_service6": "تطوير المسار المهني والمهارات الشخصية",
+    "footer_services_title": "خدمات الذكاء الاصطناعي",
+    "footer_service1": "مساعد الكود",
+    "footer_service2": "تحليل البيانات",
+    "footer_service3": "التسويق بالمحتوى",
+    "footer_service4": "ذكاء الأعمال",
+    "footer_service5": "البنية التحتية السحابية",
+    "footer_service6": "الإنتاجية",
     "footer_contactinfo": "معلومات الاتصال",
-    "footer_email": "contact@stackly.in",
+    "footer_email": "contact@stackly.ai",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 حيدر أباد، الهند",
-    "footer_rights": "© 2025 Stackly. جميع الحقوق محفوظة.",
-  
-    "heroTitle": "نجاح التسويق الرقمي",
-    "heroHeading": "إتقان التسويق الرقمي",
-    "heroSub": "ضمان تعليم شامل للتسويق الرقمي للمهنيين الحديثين بالابتكار والكفاءة والقابلية للتوسع.",
-    "heroPara": "التسويق الرقمي مهارة تجارية أساسية، ومع ذلك تكافح ملايين المهنيين حول العالم \n      للوصول إلى تعليم جيد في التسويق الرقمي. من خلال دورات شاملة، تدريب عملي، \n      خبرة صناعية، وتجربة عملية، نحن نقدم معرفة تسويقية تحويلية لأولئك الذين يحتاجونها أكثر. معًا، يمكننا خلق \n      مهن تسويقية ناجحة ومنح كل مهني ميزة تنافسية للازدهار.",
-    "introTitle": "مقدمة",
-    "introPara1": "الوصول إلى تعليم جيد في التسويق الرقمي أمر حيوي لبناء مهن تسويقية ناجحة. لسوء الحظ، \n      يواجه العديد من المهنيين حواجز مثل الدورات المكلفة، المناهج القديمة، نقص التدريب العملي، أو قلة خبراء الصناعة. \n      هذه التحديات تمنع المسوقين من الحصول على تطوير المهارات في الوقت المناسب والحفاظ على \n      ميزة تنافسية في المشهد الرقمي.",
-    "introPara2": "تركز مهمتنا على إزالة هذه الحواجز من خلال توفير دورات شاملة في التسويق الرقمي، \n      تدريب عملي، والتوعية حول استراتيجيات التسويق الحديثة. من خلال الجمع بين خبرة الصناعة والتجربة العملية، \n      نضمن أن المهنيين لا يتعلمون مهارات التسويق فقط بل يظلون أيضًا \n      تنافسيين في السوق الرقمي المتطور.",
-    "trendsTitle": "المجالات الرئيسية في التسويق الرقمي",
-    "trend1Title": "🔍 تحسين محركات البحث والتسويق البحثي",
-    "trend1Text": "إتقان تحسين محركات البحث، البحث عن الكلمات المفتاحية، وتحسين محركات البحث التقني لدفع حركة المرور العضوية والرؤية.",
-    "trend2Title": "📱 التسويق عبر وسائل التواصل الاجتماعي",
-    "trend2Text": "تعلم استراتيجيات محددة للمنصة، إنشاء المحتوى، وإدارة المجتمع عبر قنوات وسائل التواصل الاجتماعي.",
-    "trend3Title": "📝 التسويق بالمحتوى",
-    "trend3Text": "إنشاء استراتيجيات محتوى مقنعة، سرد القصص، ورسائل العلامة التجارية التي تتردد صداها مع الجماهير المستهدفة.",
-    "trend4Title": "📊 التحليلات والتسويق القائم على البيانات",
-    "trend4Text": "فهم مقاييس التسويق، تتبع التحويل، وتحليل البيانات لتحسين أداء الحملات.",
-    "challengesTitle": "التحديات في تعليم التسويق الرقمي",
-    "challengePara1": "ما زال الملايين يفتقرون إلى الوصول لتعليم جيد في التسويق الرقمي بسبب الدورات المكلفة، المناهج القديمة، \n        ونقص المدربين ذوي الخبرة الصناعية. بالنسبة للمسوقين الطموحين، \n        حتى مهارات التسويق الرقمي الأساسية قد تكون بعيدة المنال.",
-    "challengePara2": "ارتفاع تكاليف الدورات، نقص التدريب العملي، وعدم المساواة في التعليم التسويقي تزيد من \n        المعاناة. معالجة هذه التحديات تتطلب جهدًا جماعيًا—بناء منصات تعلم ميسورة التكلفة، \n        زيادة نطاق الوصول، وضمان عدم ترك أي مسوق طموح خلف الركب.",
-    "futureTitle": "مستقبل مهن التسويق الرقمي",
-    "futurePara1": "يكمن مستقبل التسويق الرقمي في إمكانية الوصول، الابتكار، والتعلم العملي. \n      من خلال تبني منصات التعلم عبر الإنترنت، الشراكات الصناعية، والبرامج الموجهة للمهن، \n      يمكننا الوصول إلى المزيد من المسوقين الطموحين بتكاليف ميسورة.",
-    "futurePara2": "التسويق القائم على البيانات، تطوير المهارات المبكر، والتوعية الصناعية ستلعب دورًا رئيسيًا في الحد من \n      حواجز المهن. التعاون بين مقدمي التعليم، خبراء الصناعة، والمهنيين التسويقيين \n      سيضمن أنظمة تعلم أقوى.",
-    "futurePara3": "رؤيتنا هي عالم حيث لا يكون تعليم التسويق الرقمي امتيازًا بل فرصة للجميع— \n      حيث يكون كل مهني ماهر، تتلقى كل مهنة التوجيه المناسب، ويمكن لكل مسوق طموح \n      الوصول إلى تعليم جيد دون معاناة مالية.",
-    "contactTitle": "ابدأ مهنة التسويق الرقمي اليوم",
-    "contactText": "يمكن لالتزامك أن يحول مهنتك التسويقية. انضم إلينا في جعل تعليم التسويق الرقمي متاحًا لكل مهني، في كل مكان.",
-    "contactBtn": "سجل الآن",
-
+    "footer_rights": "© 2025 Stackly Restaurant. جميع الحقوق محفوظة.",
 
      },
   he: {
@@ -458,7 +896,77 @@ const translations = {
     "contact": "צור קשר",
     "logout": "התנתק",
 
-    "footer_about": "פלטפורמת כלי בינה מלאכותית מובילה, המעצימה עסקים באמצעות למידת מכונה, אוטומציה, אנליטיקה חיזויית ופתרונות חכמים לקדם חדשנות וצמיחה.",
+    "hero_title": "אסטרטגיות חוויית לקוח יוצאות דופן",
+    "ai_blog_badge": "מדריך לחוויית לקוח",
+    "ai_blog_heading": "אסטרטגיות חוויית לקוח יוצאות דופן",
+    "ai_blog_desc": "שפר כל אינטראקציה עם האורח באמצעות אסטרטגיות מוכחות שמענגות סועדים, בונות נאמנות ומגדילות הכנסות במסעדתך.",
+    "ai_blog_intro": "חוויה יוצאת דופן של לקוח היא הלב של מסעדה מצליחה. מהברכה הראשונה ועד למשוב לאחר הארוחה — מסעדות מובילות מעצבות כל נקודת מגע — זרימת קבלת הפנים, התאמה אישית, שיקום שירות, קצב, ונגישות — כדי ליצור חוויות חסרות נשכח בדירוג חמישה כוכבים שמחזירות את האורחים שוב.",
+    "ai_automation_title": "1. קבלת פנים חמה וזרימת ישיבה",
+    "ai_automation_content1": "רושם ראשוני קובע את הטון. עצבו קבלת פנים ידידותית, טיפול מהיר ברשימת המתנה, וישיבה חלקה כדי למזער חרדת המתנה. הציגו מים במהירות, חלקו את המנות היומיות ודאו שהתפריטים נקיים ונגישים.",
+    "ai_automation_content2": "השתמשו בכלים פשוטים לרשימת המתנה ומצב שולחן ברור כדי להפחית צווארי בקבוק בשעות שיא. שבו בתבונה — משפחות, זוגות וקבוצות זקוקות לסוגי שולחנות שונים — כדי לשפר נוחות וرضا.",
+    "ai_technology_title": "2. התאמה אישית והנחיית תפריט",
+    "ai_technology_content1": "אמן את הצוות לקרוא את השולחן: הצע מנות על בסיס העדפות האורח, הצרכים התזונתיים וסוג האירוע. הצע הערות טעימה, הנחיות לגודל מנה ומכירה נוספת בשיקול דעת וללא לחץ.",
+    "ai_technology_content2": "השתמש בתפריטים חכמים, קריאים וסימונים ברורים (טבעוני, ללא גלוטן, חריף). ביקור מהיר לאחר הגעת המנות מראה תשומת לב ומונע בעיות קטנות מלהפוך לגדולות.",
+    "ai_change_title": "3. שיקום שירות וטיפול בבעיות",
+    "ai_change_content1": "טעויות קורות — איך אתם מגיבים זה מה שחשוב. אפשר לצוות לבקש סליחה בכנות, לתקן את הבעיה במהירות ולהציע פיצוי (קינוח, הכנה מחדש של המנה או הנחה) ללא הסלמה.",
+    "ai_change_content2": "למד מיומנויות לפתרון קונפליקטים והאזנה פעילה. סגור את הלולאה בבדיקה לאחר ההתאוששות כדי לוודא שהאורח עוזב שמח ושמקשיבים לו.",
+    "ai_monitoring_title": "4. קצב וניהול זרימת שולחן",
+    "ai_monitoring_content1": "תזמן את המנות עם צוות המטבח והשטח. שמור על מילוי מים ומשקאות, התאמה של הקצב על בסיס רמזי האורח והימנע מפערים ארוכים בין המנות.",
+    "ai_monitoring_content2": "השתמש בביקורות עדינות ובמעקב חזותי של השולחנות כדי לאזן בין מהירות לרוגע — ארוחות מהירות לארוחת צהריים, חגיגות ללא דחיפות.",
+    "ai_scale_title": "5. משוב ולולאות ביקורת",
+    "ai_scale_content1": "בקש משוב ברגעים הנכונים ונהג לפעול על-פי זה. עודד אורחים לשתף ביקורות, והגב בנימוס — תודה לאורחים מרוצים ופתור במהירות חששות מאחורי הקלעים.",
+    "ai_scale_content2": "עקוב אחר דפוסים (מנה איטית, פריט תפריט מבלבל) ותתקן סיבות שורשיות. שתף את ההצלחות והלמידות בהפסקות הצוות לפני המשמרת.",
+    "ai_security_title": "6. נגישות ושירות כוללני",
+    "ai_security_content1": "הפוך את החוויה שלך למקבלת לכולם — מסלולים ברורים, מושבי נגישות, תפריטים קריאים ורגישות לצרכים תזונתיים או תרבותיים מיוחדים.",
+    "ai_security_content2": "אמן את הצוות בשפה כוללת ותמיכה באורחים עם צרכים מיוחדים. אירוח משמעותו דאגה לכל אורח.",
+    "ai_conclusion_title": "סיכום",
+    "ai_conclusion_content1": "חוויה יוצאת דופן של אורח בנויה על רגעי דאגה עקביים: קבלת פנים, הנחיה מדויקת, שיקום מהיר, קצב מושלם, משוב פעיל ושירות כוללני. בצע אותם בעקביות כדי לזכות באמון ובנאמנות.",
+    "ai_conclusion_content2": "חו״ל אורח היא משימה של כולם — מהמארח ועד המטבח. עם הכשרה, כלים ומיקוד יומיומי, המסעדה שלך הופכת למקום שאורחים ממליצים עליו וחוזרים אליו.",
+    "cx_trust_approach": "גישה ממוקדת אורח",
+    "cx_trust_support": "תמיכה 24/7",
+    "cx_trust_results": "תוצאות מוכחות",
+    "ai_published_date": "פורסם: 15 בדצמבר 2024",
+    "ai_read_time": "זמן קריאה: 15 דקות",
+    "ai_views": "12.5 אלף צפיות",
+    "ai_author": "מאת צוות חוויית הלקוח",
+    "cx_process_badge": "תהליך חוויית אורח",
+    "cx_process_title": "תהליך שיפור חוויית האורח שלנו",
+    "cx_process_desc": "אנו פועלים לפי מתודולוגיה מוכחת לשיפור חוויית האורח במסעדתך, ויוצרים רגעים בלתי נשכחים שמניעים נאמנות והכנסות.",
+    "cx_step1_title": "מיפוי מסע האורח",
+    "cx_step1_desc": "מיפו כל נקודת מגע של האורח מההגעה ועד העזיבה כדי לזהות הזדמנויות לשיפור החוויה.",
+    "cx_step2_title": "עיצוב השירות",
+    "cx_step2_desc": "עצב תקני שירות ותוכניות הדרכה המותאמות למותג וערכי המסעדה שלכם.",
+    "cx_step3_title": "העצמת הצוות",
+    "cx_step3_desc": "אמן והעצים את הצוות שלך עם הכלים והידע להעניק חוויות אורחים יוצאות דופן.",
+    "cx_step4_title": "משוב מתמשך",
+    "cx_step4_desc": "מעקב אחר משוב האורחים ושיפור מתמיד של תקני השירות להצלחה מתמשכת.",
+    "ai_benefits_badge": "השפעת חוויית אורח",
+    "ai_benefits_title": "היתרונות המרכזיים של חוויית אורח יוצאת דופן",
+    "ai_benefits_desc": "גלה כיצד אירוח עקבי מחזק נאמנות אורחים, ביקורות והכנסות.",
+    "ai_benefit1_title": "שביעות רצון אורחים גבוהה יותר",
+    "ai_benefit1_desc": "רגעים עקביים בדירוג חמישה כוכבים שמגדילים ביקורות, ביקורים חוזרים והמלצות.",
+    "ai_benefit2_title": "עקביות תפעולית",
+    "ai_benefit2_desc": "תקנים ודפי פעולה ברורים שמפחיתים טעויות ושומרים על שירות חלק בשעות שיא.",
+    "ai_benefit3_title": "צמיחת הכנסות",
+    "ai_benefit3_desc": "חוויות טובות יותר מניעות ממוצע צ’ק גבוה יותר, מכירה נוספת וערך חיי לקוח.",
+    "ai_success_badge": "סיפורי הצלחה בחוויית אורח",
+    "ai_success_title": "הישגים אמיתיים בחוויית אורח",
+    "ai_success_desc": "ראה איך מסעדות שינו ביקורות, שימור והמלצות בזכות חוויית אורח טובה יותר.",
+    "ai_stat1_title": "שביעות רצון אורחים",
+    "ai_stat1_desc": "מתוך האורחים מדרגים את חוויית הארוחה שלהם כמצוינת לאחר שצורפו שיפורי חוויית אורח",
+    "ai_stat2_title": "שיפורי חוויית אורח",
+    "ai_stat2_desc": "שיפורי חוויית אורח מוצלחים שיושמו ברחבי סניפים",
+    "ai_stat3_title": "ביקורים חוזרים",
+    "ai_stat3_desc": "הגידול הממוצע בביקורים חוזרים לאחר יישום תקני חוויית אורח",
+    "cx_contact_badge": "מוכנים להדהים את האורחים שלכם?",
+    "cx_contact_heading": "התחילו מסע חוויית הלקוח שלכם",
+    "cx_contact_desc": "בואו נקים מסע אורח שאורחיך יאהבו — פרקטיקות פשוטות, צוותים מאומנים ושיפורים מדידים שמהפכים מבקרים ראשונים ללקוחות קבועים.",
+    "cx_contact_btn": "התחילו עם חוויית האורח",
+    "cx_explore_solutions": "חקור פתרונות חוויית אורח",
+
+
+    // Footer
+    "footer_about": "מספקים חוויות אוכל יוצאות דופן עם מרכיבים טריים, מטבח חדשני, אירוח חם ורגעים בלתי נשכחים. מעצימים אורחים ליהנות מטעמים אותנטיים וליצור זיכרונות מתמשכים עם משפחה וחברים.",
     "footer_quicklinks": "קישורים מהירים",
     "footer_home": "בית",
     "footer_home2": "בית 2",
@@ -466,45 +974,18 @@ const translations = {
     "footer_services": "שירותים",
     "footer_blog": "בלוג",
     "footer_contact": "צור קשר",
-    "footer_services_title": "שירותים",
-    "footer_service1": "תכנות ופיתוח",
-    "footer_service2": "מדעי הנתונים ואנליטיקה",
-    "footer_service3": "שיווק דיגיטלי",
-    "footer_service4": "עסקים ויזמות",
-    "footer_service5": "מחשוב ענן ו‑DevOps",
-    "footer_service6": "פיתוח קריירה ומיומנויות רכות",
+    "footer_services_title": "שירותי בינה מלאכותית",
+    "footer_service1": "עוזר קוד",
+    "footer_service2": "ניתוח נתונים",
+    "footer_service3": "שיווק תוכן",
+    "footer_service4": "בינה עסקית",
+    "footer_service5": "תשתית ענן",
+    "footer_service6": "פרודוקטיביות",
     "footer_contactinfo": "פרטי קשר",
-    "footer_email": "contact@stackly.in",
+    "footer_email": "contact@stackly.ai",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 היידראבאד, הודו",
-    "footer_rights": "© 2025 Stackly. כל הזכויות שמורות.",
-
-    "heroTitle": "הצלחה בשיווק דיגיטלי",
-    "heroHeading": "שליטה בשיווק דיגיטלי",
-    "heroSub": "הבטחת חינוך מקיף לשיווק דיגיטלי למקצוענים מודרניים עם חדשנות, יעילות וניתנות להרחבה.",
-    "heroPara": "שיווק דיגיטלי הוא מיומנות עסקית בסיסית, אך מיליוני מקצוענים ברחבי העולם נאבקים \n      לגשת לחינוך איכותי בשיווק דיגיטלי. באמצעות קורסים מקיפים, הכשרה מעשית, \n      מומחיות תעשייתית וניסיון מעשי, אנו מביאים ידע שיווקי טרנספורמטיבי לאלה שזקוקים לו ביותר. יחד, נוכל ליצור \n      קריירות שיווק מוצלחות ולתת לכל מקצוען יתרון תחרותי לשגשג.",
-    "introTitle": "הקדמה",
-    "introPara1": "הגישה לחינוך איכותי בשיווק דיגיטלי חיונית לבניית קריירות שיווק מוצלחות. לצערנו, \n      מקצוענים רבים מתמודדים עם מחסומים כגון קורסים יקרים, תוכנית לימודים מיושנת, מחסור בהכשרה מעשית או מחסור במומחי תעשייה. \n      אתגרים אלה מונעים ממשווקים לקבל פיתוח מיומנויות בזמן ולשמור על \n      יתרון תחרותי בנוף הדיגיטלי.",
-    "introPara2": "המשימה שלנו מתמקדת בהסרת מחסומים אלה על ידי מתן קורסים מקיפים בשיווק דיגיטלי, \n      הכשרה מעשית והעלאת מודעות על אסטרטגיות שיווק מודרניות. על ידי שילוב מומחיות תעשייתית עם ניסיון מעשי, \n      אנו מבטיחים שמקצוענים לא רק ילמדו מיומנויות שיווק אלא גם יישארו \n      תחרותיים בשוק הדיגיטלי המתפתח.",
-    "trendsTitle": "תחומי מיקוד מרכזיים בשיווק דיגיטלי",
-    "trend1Title": "🔍 SEO ושיווק חיפוש",
-    "trend1Text": "שליטה באופטימיזציה למנועי חיפוש, מחקר מילות מפתח ו-SEO טכני כדי להניע תנועה אורגנית ונראות.",
-    "trend2Title": "📱 שיווק ברשתות חברתיות",
-    "trend2Text": "למידת אסטרטגיות ספציפיות לפלטפורמה, יצירת תוכן וניהול קהילה על פני ערוצי רשתות חברתיות.",
-    "trend3Title": "📝 שיווק תוכן",
-    "trend3Text": "יצירת אסטרטגיות תוכן משכנעות, סיפור סיפורים ושליחת מסרים של מותגים שמהדהדים עם קהלי יעד.",
-    "trend4Title": "📊 אנליטיקה ושיווק מבוסס נתונים",
-    "trend4Text": "הבנת מדדי שיווק, מעקב המרות וניתוח נתונים כדי לייעל ביצועי קמפיינים.",
-    "challengesTitle": "אתגרים בחינוך שיווק דיגיטלי",
-    "challengePara1": "מיליונים עדיין חסרים גישה לחינוך איכותי בשיווק דיגיטלי בשל קורסים יקרים, תוכנית לימודים מיושנת, \n        ומחסור במדריכים בעלי ניסיון תעשייתי. עבור משווקים שואפים, \n        אפילו מיומנויות שיווק דיגיטלי בסיסיות יכולות להיות בלתי אפשריות.",
-    "challengePara2": "עלויות קורסים עולות, מחסור בהכשרה מעשית ואי שוויון בחינוך שיווקי מוסיפים \n        לקושי. התמודדות עם אתגרים אלה דורשת מאמץ משותף—בניית פלטפורמות למידה נגישות, \n        הגדלת היקף השירותים והבטחת שאף משווק שואף לא יישאר מאחור.",
-    "futureTitle": "עתיד קריירות שיווק דיגיטלי",
-    "futurePara1": "עתיד שיווק דיגיטלי טמון בנגישות, חדשנות ולמידה מעשית. \n      באמצעות אימוץ פלטפורמות למידה מקוונות, שותפויות תעשייתיות ותוכניות מונעות קריירה, \n      נוכל להגיע ליותר משווקים שואפים בעלויות נגישות.",
-    "futurePara2": "שיווק מבוסס נתונים, פיתוח מיומנויות מוקדם והעלאת מודעות תעשייתית יהיו בעלי תפקיד מרכזי בצמצום \n      מחסומי קריירה. שיתוף פעולה בין ספקי חינוך, מומחי תעשייה ומקצועני שיווק \n      יבטיח מערכות למידה חזקות יותר.",
-    "futurePara3": "החזון שלנו הוא עולם שבו חינוך שיווק דיגיטלי אינו פריבילגיה אלא הזדמנות לכולם— \n      שבו כל מקצוען מיומן, כל קריירה מקבלת הדרכה נכונה, וכל משווק שואף \n      יכול לגשת לחינוך איכותי ללא קושי כלכלי.",
-    "contactTitle": "התחילו את קריירת השיווק הדיגיטלי שלכם היום",
-    "contactText": "המחויבות שלכם יכולה להפוך את הקריירה השיווקית שלכם. הצטרפו אלינו בהנגשת חינוך שיווק דיגיטלי לכל מקצוען, בכל מקום.",
-    "contactBtn": "הירשמו עכשיו",
+    "footer_rights": "© 2025 Stackly Restaurant. כל הזכויות שמורות.",
   
   }
 };
@@ -574,9 +1055,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-    
-
-
+<!-- Section : 1 -->
 
 <style>
   /* Hero Section */
@@ -641,7 +1120,23 @@ document.addEventListener("DOMContentLoaded", () => {
     opacity: 0;
   }
 
+  .ai-hero-button {
+    display: inline-block;
+    padding: 14px 36px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(90deg, #00f7ff, #007bff);
+    border-radius: 12px;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+  }
 
+  .ai-hero-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00f7ff, 0 0 25px #007bff;
+  }
 
   /* Animations */
   @keyframes aiSlideIn {
@@ -681,869 +1176,489 @@ document.addEventListener("DOMContentLoaded", () => {
     .ai-hero-paragraph { font-size: 0.9rem; }
   }
 </style>
-<!-- 🔷 HERO SECTION END -->
 
-<!-- section 2 -->
-
-<style>
-/* General */
-section { width: 100%; padding: 50px 20px; box-sizing: border-box; }
-.container { max-width: 1450px; margin: auto; }
-
-/* Blog3 Hero Section - Full Space Design */
-.blog3-hero-section {
-  width: 100vw;
-  min-height: 100vh;
-  margin-left: calc(-50vw + 50%);
-  margin-right: calc(-50vw + 50%);
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #0a0a0a;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-.blog3-hero-bg {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #533483 100%);
-  z-index: 1;
-}
-
-.blog3-hero-particles {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-image: 
-    radial-gradient(circle at 20% 20%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(255, 119, 198, 0.2) 0%, transparent 50%),
-    radial-gradient(circle at 40% 40%, rgba(120, 219, 255, 0.2) 0%, transparent 50%);
-  animation: blog3-float 20s ease-in-out infinite;
-}
-
-.blog3-hero-grid {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-image: 
-    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
-  background-size: 50px 50px;
-  animation: blog3-grid-move 30s linear infinite;
-}
-
-@keyframes blog3-float {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-20px) rotate(180deg); }
-}
-
-@keyframes blog3-grid-move {
-  0% { transform: translate(0, 0); }
-  100% { transform: translate(50px, 50px); }
-}
-
-.blog3-hero-container {
-  position: relative;
-  z-index: 10;
-  width: 100%;
-  max-width: 1400px;
-  padding: 0 40px;
-  margin: 0 auto;
-}
-
-.blog3-hero-content {
-  text-align: center;
-  color: white;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.blog3-hero-badge {
-  display: inline-block;
-  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
-  padding: 8px 20px;
-  border-radius: 25px;
-  margin-bottom: 30px;
-  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
-  animation: blog3-badge-pulse 2s ease-in-out infinite;
-}
-
-.blog3-badge-text {
-  font-size: 0.9rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: white;
-}
-
-@keyframes blog3-badge-pulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.05); }
-}
-
-.blog3-hero-title {
-  font-size: 4.5rem;
-  font-weight: 900;
-  margin-bottom: 30px;
-  line-height: 1.1;
-}
-
-.blog3-title-line {
-  display: block;
-  background: linear-gradient(45deg, #ffffff, #a8edea, #fed6e3);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  animation: blog3-title-glow 3s ease-in-out infinite;
-}
-
-.blog3-title-highlight {
-  background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  position: relative;
-}
-
-.blog3-title-highlight::after {
-  content: '';
-  position: absolute;
-  bottom: -5px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100%;
-  height: 3px;
-  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
-  border-radius: 2px;
-  animation: blog3-underline 2s ease-in-out infinite;
-}
-
-@keyframes blog3-title-glow {
-  0%, 100% { filter: brightness(1); }
-  50% { filter: brightness(1.2); }
-}
-
-@keyframes blog3-underline {
-  0%, 100% { width: 0%; }
-  50% { width: 100%; }
-}
-
-.blog3-hero-subtitle {
-  font-size: 1.5rem;
-  font-weight: 400;
-  margin-bottom: 40px;
-  color: #e2e8f0;
-  line-height: 1.6;
-  max-width: 800px;
-  text-align: justify;
-  hyphens: auto;
-  word-spacing: 0.1em;
-}
-
-.blog3-hero-description {
-  font-size: 1.1rem;
-  line-height: 1.8;
-  color: #cbd5e1;
-  margin: 0 auto 50px;
-  max-width: 900px;
-  text-align: justify;
-  hyphens: auto;
-  word-spacing: 0.1em;
-}
-
-.blog3-hero-description p {
-  text-align: justify;
-  margin: 0;
-  padding: 0;
-  hyphens: auto;
-  word-spacing: 0.1em;
-}
-
-.blog3-hero-stats {
-  display: flex;
-  justify-content: center;
-  gap: 60px;
-  margin-top: 50px;
-}
-
-.blog3-stat-item {
-  text-align: center;
-  padding: 20px;
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 15px;
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  transition: all 0.3s ease;
-  animation: blog3-stat-float 4s ease-in-out infinite;
-}
-
-.blog3-stat-item:nth-child(2) {
-  animation-delay: 1s;
-}
-
-.blog3-stat-item:nth-child(3) {
-  animation-delay: 2s;
-}
-
-@keyframes blog3-stat-float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-10px); }
-}
-
-.blog3-stat-item:hover {
-  transform: translateY(-5px);
-  background: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-}
-
-.blog3-stat-number {
-  display: block;
-  font-size: 2.5rem;
-  font-weight: 800;
-  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  margin-bottom: 8px;
-}
-
-.blog3-stat-label {
-  font-size: 0.9rem;
-  color: #94a3b8;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  font-weight: 500;
-}
-
-/* Intro */
-.ai-intro h2 { font-size: 2rem; margin-bottom: 15px; }
-.ai-intro p { margin-bottom: 15px; font-size: 1.1rem; line-height: 1.6; }
-
-/* Use Cases */
-.ai-usecases { background: #edf0ee; }
-.use-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
-  margin-top: 20px;
-}
-.use-card {
-  background: white;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
-.use-card h3 { color: #0b1945; margin-bottom: 10px; }
-
-/* Challenges */
-.ai-challenges .container {
-  display: flex; align-items: center; gap: 40px; flex-wrap: wrap;
-}
-.challenge-content { flex: 1 1 600px; }
-.challenge-image { flex: 1 1 600px; text-align: center; }
-.challenge-image img { width: 100%; max-width: 550px; border-radius: 20px; }
-
-.blog3-challenge-img {
-  width: 100%;
-  max-width: 600px;
-  height: auto;
-  min-height: 300px;
-  max-height: 450px;
-  object-fit: cover;
-  border-radius: 20px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-  transition: all 0.3s ease;
-}
-
-.blog3-challenge-img:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
-}
-
-/* Future */
-.ai-future { background: white; }
-.ai-future h2 { font-size: 2rem; margin-bottom: 15px; }
-.ai-future p { margin-bottom: 15px; font-size: 1.1rem; line-height: 1.6; }
-
-/* Blog3 Hero Responsive - Large Laptop */
-@media (max-width: 1440px) {
-  .blog3-hero-container {
-    max-width: 1200px;
-    padding: 0 30px;
-  }
-  .blog3-hero-title {
-    font-size: 4rem;
-  }
-  .blog3-hero-stats {
-    gap: 50px;
-  }
-}
-
-/* Blog3 Hero Responsive - Laptop */
-@media (max-width: 1024px) {
-  .blog3-hero-section {
-    min-height: 90vh;
-  }
-  .blog3-hero-container {
-    max-width: 100%;
-    padding: 0 25px;
-  }
-  .blog3-hero-title {
-    font-size: 3.5rem;
-    margin-bottom: 25px;
-  }
-  .blog3-hero-subtitle {
-    font-size: 1.3rem;
-    margin-bottom: 35px;
-  }
-  .blog3-hero-description {
-    font-size: 1.05rem;
-    margin-bottom: 40px;
-  }
-  .blog3-hero-stats {
-    gap: 40px;
-    margin-top: 40px;
-  }
-  .blog3-stat-number {
-    font-size: 2.2rem;
-  }
-}
-
-/* Blog3 Hero Responsive - Tablet */
-@media (max-width: 768px) {
-  .blog3-hero-section {
-    min-height: 80vh;
-  }
-  .blog3-hero-container {
-    padding: 0 20px;
-  }
-  .blog3-hero-badge {
-    margin-bottom: 25px;
-    padding: 6px 16px;
-  }
-  .blog3-badge-text {
-    font-size: 0.8rem;
-  }
-  .blog3-hero-title {
-    font-size: 2.8rem;
-    margin-bottom: 20px;
-  }
-  .blog3-hero-subtitle {
-    font-size: 1.2rem;
-    margin-bottom: 30px;
-  }
-  .blog3-hero-description {
-    font-size: 1rem;
-    margin-bottom: 35px;
-  }
-  .blog3-hero-stats {
-    flex-direction: column;
-    gap: 20px;
-    margin-top: 35px;
-  }
-  .blog3-stat-item {
-    padding: 15px;
-    max-width: 200px;
-    margin: 0 auto;
-  }
-  .blog3-stat-number {
-    font-size: 2rem;
-  }
-  .blog3-challenge-img {
-    min-height: 280px;
-    max-height: 400px;
-  }
-}
-
-/* Blog3 Hero Responsive - Mobile */
-@media (max-width: 480px) {
-  .blog3-hero-section {
-    min-height: 70vh;
-  }
-  .blog3-hero-container {
-    padding: 0 15px;
-  }
-  .blog3-hero-badge {
-    margin-bottom: 20px;
-    padding: 5px 12px;
-  }
-  .blog3-badge-text {
-    font-size: 0.75rem;
-  }
-  .blog3-hero-title {
-    font-size: 2.2rem;
-    margin-bottom: 18px;
-  }
-  .blog3-hero-subtitle {
-    font-size: 1.1rem;
-    margin-bottom: 25px;
-  }
-  .blog3-hero-description {
-    font-size: 0.95rem;
-    margin-bottom: 30px;
-    text-align: justify;
-    hyphens: auto;
-    word-spacing: 0.05em;
-  }
-  .blog3-hero-stats {
-    gap: 15px;
-    margin-top: 30px;
-  }
-  .blog3-stat-item {
-    padding: 12px;
-    max-width: 150px;
-  }
-  .blog3-stat-number {
-    font-size: 1.8rem;
-  }
-  .blog3-stat-label {
-    font-size: 0.8rem;
-  }
-  .blog3-challenge-img {
-    min-height: 250px;
-    max-height: 350px;
-    border-radius: 15px;
-  }
-}
-
-/* Blog3 Hero Responsive - Small Mobile */
-@media (max-width: 360px) {
-  .blog3-hero-section {
-    min-height: 65vh;
-  }
-  .blog3-hero-container {
-    padding: 0 12px;
-  }
-  .blog3-hero-title {
-    font-size: 1.9rem;
-    margin-bottom: 15px;
-  }
-  .blog3-hero-subtitle {
-    font-size: 1rem;
-    margin-bottom: 20px;
-  }
-  .blog3-hero-description {
-    font-size: 0.9rem;
-    margin-bottom: 25px;
-  }
-  .blog3-hero-stats {
-    gap: 12px;
-    margin-top: 25px;
-  }
-  .blog3-stat-item {
-    padding: 10px;
-    max-width: 120px;
-  }
-  .blog3-stat-number {
-    font-size: 1.6rem;
-  }
-  .blog3-stat-label {
-    font-size: 0.75rem;
-  }
-}
-
-/* General Responsive */
-@media (max-width: 768px) {
-  .use-grid { grid-template-columns: 1fr; }
-  .challenge-content h2 { font-size: 1.6rem; }
-}
-</style>
-
-
-
-
-
-
-
-
-
-
-   
-
-
-
-<style>
-    .contact-banner {
-        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
-                    url('https://images.pexels.com/photos/8867275/pexels-photo-8867275.jpeg');
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        text-align: center;
-        color: #ffffff;
-        padding: 80px 20px; /* Added padding */
-    }
-
-    .contact-banner-content h2 {
-        font-size: 2.5rem;
-        font-weight: 700;
-        margin-bottom: 1rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 1.2rem;
-        margin-bottom: 2rem;
-        max-width: 700px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .contact-banner .btn-primary {
-        background: #000000;
-        color: #ffffff;
-        padding: 12px 28px;
-        border-radius: 8px;
-        font-weight: 600;
-        text-decoration: none;
-        transition: all 0.3s ease-in-out;
-    }
-
-    .contact-banner .btn-primary:hover {
-        background: #ffffff;
-        color: #000000;
-        transform: translateY(-3px);
-        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    }
-
-    /* Tablet adjustments */
-@media (max-width: 992px) {
-    .contact-banner {
-        padding: 60px 20px;
-        background-attachment: scroll; /* avoid fixed issues on tabs */
-    }
-
-    .contact-banner-content h2 {
-        font-size: 2rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 1rem;
-        padding: 0 15px;
-    }
-}
-
-/* Mobile adjustments */
-@media (max-width: 600px) {
-    .contact-banner {
-        padding: 40px 15px;
-        background-attachment: scroll; /* fixed disabled for mobile */
-    }
-
-    .contact-banner-content h2 {
-        font-size: 1.6rem;
-        line-height: 1.3;
-        margin-bottom: 0.8rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 0.95rem;
-        line-height: 1.6;
-        text-align: justify;
-        margin-bottom: 1.5rem;
-    }
-
-    .contact-banner .btn-primary {
-        width: 100%;
-        max-width: 280px;
-        display: inline-block;
-        font-size: 0.95rem;
-        padding: 10px 20px;
-    }
-}
-
-</style>
-  
-
-
-
-
-
-
-    <!-- Footer -->
-    <!-- Footer -->
-<footer class="site-footer">
-  <div class="footer-wrapper">
-    <div class="footer-grid">
-
-      <!-- Brand & About -->
-      <div class="footer-block footer-brand footer-block1">
-        <div class="footer-logo">
-          <img src="assets/images/stackly_logo_transparent.png" alt="logo">
-        </div>
-
-        <p style="text-align: justify;" data-i18n="footer_about">
-          Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.
-        </p>
-
-        <div class="social-links">
-          <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
-          <a href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
-          <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
-          <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-
-      <!-- Quick Links -->
-      <div class="footer-block footer-block2">
-        <h4 data-i18n="footer_quicklinks">Quick Links</h4>
-        <ul>
-          <li><a href="home.html"><span data-i18n="footer_home">Home</span></a></li>
-          <li><a href="home2.html"><span data-i18n="footer_home2">Home 2</span></a></li>
-          <li><a href="about.html"><span data-i18n="footer_aboutus">About Us</span></a></li>
-          <li><a href="services.html"><span data-i18n="footer_services">Services</span></a></li>
-          <li><a href="blog.html"><span data-i18n="footer_blog">Blog</span></a></li>
-          <li><a href="contact.html"><span data-i18n="footer_contact">Contact</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Services -->
-      <div class="footer-block footer-block3">
-        <h4 data-i18n="footer_services_title">Services</h4>
-        <ul>
-          <li><a href="service1.html"><span data-i18n="footer_service1">Programming & Development</span></a></li>
-          <li><a href="service2.html"><span data-i18n="footer_service2">Data Science & Analytics</span></a></li>
-          <li><a href="service3.html"><span data-i18n="footer_service3">Digital Marketing</span></a></li>
-          <li><a href="service4.html"><span data-i18n="footer_service4">Business & Entrepreneurship</span></a></li>
-          <li><a href="service5.html"><span data-i18n="footer_service5">Cloud Computing & DevOps</span></a></li>
-          <li><a href="service6.html"><span data-i18n="footer_service6">Career Development & Soft Skills</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="footer-block footer-block4">
-        <h4 data-i18n="footer_contactinfo">Contact Info</h4>
-        <ul>
-          <li><i class="fas fa-envelope"></i> <span data-i18n="footer_email">contact@stackly.in</span></li>
-          <li><i class="fas fa-phone"></i> <span data-i18n="footer_phone">+1 (555) 123-4567</span></li>
-          <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_location">123 Hyderabad, India</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Bottom -->
-    <div class="footer-bottom-bar">
-      <p data-i18n="footer_rights">&copy; 2025 Stackly. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
-
-
-<!-- Styles -->
-<style>
-.site-footer {
-  background: #0a0a0a;
-  color: #fff;
-  padding: 50px 20px 20px;
-  font-family: Arial, sans-serif;
-}
-
-.footer-wrapper {
-  max-width: 1200px; /* keeps equal left-right padding */
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.footer-block2 {
-  padding-inline-start: 100px;  /* works for both ltr & rtl */
-}
-
-.footer-block3 {
-  padding-inline-start: 80px;  /* works for both ltr & rtl */
-}
-
-.footer-block4 {
-  padding-inline-start: 60px;  /* works for both ltr & rtl */
-}
-
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 40px;
-  margin-bottom: 30px;
-}
-
-
-.footer-block h4 {
-  font-size: 1.2rem;
-  margin-bottom: 15px;
-  color: #f4f4f4;
-}
-
-.footer-block ul {
-  list-style: none;
-  padding: 0;
-}
-
-.footer-block ul li {
-  margin-bottom: 10px;
-  color: #ddd;
-}
-
-.footer-block ul li a {
-  color: #ddd;
-  text-decoration: none;
-  transition: color 0.3s;
-}
-
-.footer-block ul li a:hover {
-  color: #a68e4c;
-}
-
-.footer-bottom-bar {
-  text-align: center;
-  border-top: 1px solid rgba(255,255,255,0.1);
-  padding-top: 15px;
-  font-size: 0.9rem;
-  color: #bbb;
-}
-
-/* Responsive */
-@media (max-width: 900px) {
-  .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-  }
-}
-
-@media (max-width: 600px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    text-align: left;
-  }
-  .footer-block2{
-      padding-left: 0px;
-  }
-  .footer-block3{
-      padding-left: 0px;
-  }
-    .footer-block4{
-      padding-left: 0px;
-    }
-}
-</style>
 
 
 
 </div>
 
     <script src="assets/js/script.js"></script>
+
+<script>
+// Theme toggle functionality
+document.addEventListener('DOMContentLoaded', function() {
+  const toggleBtn = document.getElementById('toggleBtn');
+  let darkMode = localStorage.getItem('darkMode') === 'true';
+
+  function applyTheme() {
+    if (darkMode) {
+      document.body.classList.add('dark-mode');
+      toggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+    } else {
+      document.body.classList.remove('dark-mode');
+      toggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+    }
+  }
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      darkMode = !darkMode;
+      localStorage.setItem('darkMode', darkMode);
+      applyTheme();
+    });
+    applyTheme();
+  }
+});
+</script>
 </body>
 </html>
 
 <style>
-/* --- DARK MODE OVERRIDES --- */
-body.dark-mode {
+/* --- DARK MODE STYLES --- */
+
+/* AI Implementation Blog Section Dark Mode */
+body.dark-mode .ai-implementation-blog {
   background: #181a20 !important;
+}
+
+body.dark-mode .ai-implementation-blog .bg-white {
+  background: #181a20 !important;
+}
+
+/* AI Implementation Blog Text Dark Mode */
+body.dark-mode .ai-implementation-blog .text-black {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .header,
-body.dark-mode .nav-menu,
-body.dark-mode .dropdown-menu,
+body.dark-mode .ai-implementation-blog .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-gray-700 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-gray-500 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Badge Dark Mode */
+body.dark-mode .ai-implementation-blog .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-blog .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Content Dark Mode */
+body.dark-mode .ai-implementation-blog .prose {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .prose h3 {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .prose p {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-blog .prose .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Conclusion Section Dark Mode */
+body.dark-mode .ai-implementation-blog .bg-gradient-to-r {
+  background: linear-gradient(to right, rgba(0, 247, 255, 0.1), rgba(0, 247, 255, 0.05)) !important;
+}
+
+body.dark-mode .ai-implementation-blog .from-green-50 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-implementation-blog .to-green-100 {
+  background: rgba(0, 247, 255, 0.05) !important;
+}
+
+/* AI Implementation Blog Meta Icons Dark Mode */
+body.dark-mode .ai-implementation-blog .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Blog Border Dark Mode */
+body.dark-mode .ai-implementation-blog .border-gray-200 {
+  border-color: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* AI Implementation Process Section Dark Mode */
+body.dark-mode .ai-implementation-process {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-gray-100 {
+  background: #181a20 !important;
+}
+
+/* AI Implementation Process Text Dark Mode */
+body.dark-mode .ai-implementation-process .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Badge Dark Mode */
+body.dark-mode .ai-implementation-process .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-process .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Step Icons Dark Mode */
+body.dark-mode .ai-implementation-process .bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Implementation Process Step Text Dark Mode */
+body.dark-mode .ai-implementation-process .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+/* AI Benefits Section Dark Mode */
+body.dark-mode .ai-benefits {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-benefits .bg-white {
+  background: #181a20 !important;
+}
+
+/* AI Benefits Text Dark Mode */
+body.dark-mode .ai-benefits .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-benefits .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-benefits .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Benefits Badge Dark Mode */
+body.dark-mode .ai-benefits .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-benefits .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Benefits Icons Dark Mode */
+body.dark-mode .ai-benefits .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-benefits .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Success Stories Section Dark Mode */
+body.dark-mode .ai-success-stories {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-success-stories .bg-gray-100 {
+  background: #181a20 !important;
+}
+
+/* AI Success Stories Text Dark Mode */
+body.dark-mode .ai-success-stories .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-success-stories .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-success-stories .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Success Stories Badge Dark Mode */
+body.dark-mode .ai-success-stories .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-success-stories .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Section Dark Mode */
+body.dark-mode .ai-contact-banner {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-white {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-gradient-to-r {
+  background: linear-gradient(to right, rgba(0, 247, 255, 0.1), rgba(0, 247, 255, 0.05)) !important;
+}
+
+body.dark-mode .ai-contact-banner .from-green-50 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-contact-banner .to-green-100 {
+  background: rgba(0, 247, 255, 0.05) !important;
+}
+
+/* AI Contact Banner Text Dark Mode */
+body.dark-mode .ai-contact-banner .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Badge Dark Mode */
+body.dark-mode .ai-contact-banner .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Buttons Dark Mode */
+body.dark-mode .ai-contact-banner .bg-green-600 {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-contact-banner .border-green-600 {
+  border-color: #00f7ff !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .border-green-600:hover {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+}
+
+/* AI Contact Banner Trust Indicators Dark Mode */
+body.dark-mode .ai-contact-banner .border-green-200 {
+  border-color: rgba(0, 247, 255, 0.2) !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+/* AI Footer Dark Mode */
+body.dark-mode .ai-footer {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .ai-footer .bg-gray-900 {
+  background: #1a1d24 !important;
+}
+
+/* AI Footer Text Dark Mode */
+body.dark-mode .ai-footer .text-white {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-300 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-400 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-footer .text-green-400 {
+  color: #00f7ff !important;
+}
+
+/* AI Footer Links Dark Mode */
+body.dark-mode .ai-footer a:hover {
+  color: #00f7ff !important;
+}
+
+/* AI Footer Social Icons Dark Mode */
+body.dark-mode .ai-footer .bg-blue-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-600:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-sky-500 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-sky-500:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-700 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-700:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #00f7ff, #00d4e6) !important;
+}
+
+body.dark-mode .ai-footer .bg-gradient-to-br:hover {
+  background: linear-gradient(to bottom right, #00d4e6, #00b8cc) !important;
+}
+
+/* AI Footer Contact Icons Dark Mode */
+body.dark-mode .ai-footer .w-8.h-8.bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .w-8.h-8.bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Footer Border Dark Mode */
+body.dark-mode .ai-footer .border-gray-700 {
+  border-color: rgba(0, 247, 255, 0.2) !important;
+}
+
+/* Header Dark Mode */
+body.dark-mode .header {
+  background: #1a1d24 !important;
+  border-bottom: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .nav-menu {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .dropdown-menu {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
 body.dark-mode .navigation {
-  background: #23272f !important;
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .logo h2 {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .logo h2,
-body.dark-mode .nav-link,
+body.dark-mode .nav-link {
+  color: #e0e0e0 !important;
+}
+
 body.dark-mode .nav-item a {
   color: #e0e0e0 !important;
 }
 
+/* Toggle Button Dark Mode */
 body.dark-mode .toggle-btn {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
+  background: #1a1d24 !important;
+  color: #00f7ff !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
 }
 
+body.dark-mode .toggle-btn:hover {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* Avatar Dark Mode */
 body.dark-mode .avatar-circle {
   background: #00f7ff !important;
   color: #181a20 !important;
 }
 
+/* Language Switcher Dark Mode */
+body.dark-mode .lang-switcher {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
+}
 
-
-body.dark-mode .ai-glow,
-body.dark-mode .ai-hero-title,
-body.dark-mode .ai-hero-paragraph {
+body.dark-mode .lang-switcher select {
+  background: #1a1d24 !important;
   color: #e0e0e0 !important;
-  text-shadow: none !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
 }
 
-body.dark-mode .ai-hero {
-  background: #23272f !important;
-  color: #00f7ff !important;
-}
-
-body.dark-mode .ai-intro,
-body.dark-mode .ai-usecases,
-body.dark-mode .use-card,
-body.dark-mode .ai-challenges,
-body.dark-mode .challenge-content,
-body.dark-mode .ai-future,
-body.dark-mode .footer,
-body.dark-mode .footer-content,
-body.dark-mode .footer-section,
-body.dark-mode .footer-bottom {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
-}
-
-body.dark-mode .use-card h3,
-body.dark-mode .ai-intro h2,
-body.dark-mode .ai-challenges h2,
-body.dark-mode .ai-future h2,
-body.dark-mode .footer-section h3,
-body.dark-mode .footer-section h4,
-body.dark-mode .footer-bottom p {
-  color: #00f7ff !important;
-}
-
-body.dark-mode .challenge-image img {
-  box-shadow: none !important;
-  border: 2px solid #00f7ff !important;
-}
-
-body.dark-mode .btn,
-body.dark-mode .btn-primary {
-  background: #00f7ff !important;
-  color: #181a20 !important;
-}
-
-body.dark-mode .btn:hover,
-body.dark-mode .btn-primary:hover {
-  background: #181a20 !important;
-  color: #00f7ff !important;
-}
-
-body.dark-mode .contact-banner {
-  background: #181a20 !important;
+body.dark-mode .lang-switcher select option {
+  background: #1a1d24 !important;
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .contact-banner .btn-primary {
-  background: #00f7ff !important;
-  color: #181a20 !important;
+/* Mobile Menu Dark Mode */
+body.dark-mode .mobile-menu-wrapper {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
 }
 
-body.dark-mode .contact-banner .btn-primary:hover {
-  background: #181a20 !important;
-  color: #00f7ff !important;
+body.dark-mode .hamburger-menu {
+  background: #1a1d24 !important;
 }
 
-body.dark-mode .social-links a {
-  color: #00f7ff;
+body.dark-mode .hamburger-menu li a {
+  color: #e0e0e0 !important;
 }
+
+body.dark-mode .hamburger {
+  background: #e0e0e0 !important;
+}
+
+</style>

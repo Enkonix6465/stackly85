@@ -7,8 +7,8 @@
 }
 
 :root {
-    --primary-color: #0b1945;
-    --secondary-color: #0b1945;
+    --primary-color: #059669;
+    --secondary-color: #047857;
     --text-color: #1f2937;
     --light-gray: #f8fafc;
     --dark-gray: #374151;
@@ -197,6 +197,131 @@ body {
 
 body.loaded #loader {
   display: none;
+}
+
+/* RTL Language Support for Footer */
+[dir="rtl"] .ai-footer .grid {
+  direction: ltr; /* Keep grid layout direction as LTR */
+}
+
+[dir="rtl"] .ai-footer .grid > div {
+  direction: rtl; /* Only reverse text direction within each column */
+}
+
+[dir="rtl"] .ai-footer .flex {
+  direction: rtl; /* Reverse flex direction for social icons */
+}
+
+[dir="rtl"] .ai-footer .space-x-4 > * + * {
+  margin-left: 0;
+  margin-right: 1rem;
+}
+
+[dir="rtl"] .ai-footer .space-y-3 > * + * {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+}
+
+[dir="rtl"] .ai-footer .space-y-4 > * + * {
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+
+[dir="rtl"] .ai-footer .mr-3 {
+  margin-right: 0;
+  margin-left: 0.75rem;
+}
+
+[dir="rtl"] .ai-footer .pr-0 {
+  padding-right: 0;
+}
+
+[dir="rtl"] .ai-footer .pl-0 {
+  padding-left: 0;
+}
+
+[dir="rtl"] .ai-footer .md\:pr-4 {
+  padding-right: 0;
+  padding-left: 1rem;
+}
+
+[dir="rtl"] .ai-footer .md\:pl-8 {
+  padding-left: 0;
+  padding-right: 2rem;
+}
+
+[dir="rtl"] .ai-footer .lg\:pr-6 {
+  padding-right: 0;
+  padding-left: 1.5rem;
+}
+
+[dir="rtl"] .ai-footer .lg\:pl-32 {
+  padding-left: 0;
+  padding-right: 8rem;
+}
+
+[dir="rtl"] .ai-footer .lg\:pl-20 {
+  padding-left: 0;
+  padding-right: 5rem;
+}
+
+[dir="rtl"] .ai-footer .lg\:pl-24 {
+  padding-left: 0;
+  padding-right: 6rem;
+}
+
+[dir="rtl"] .ai-footer .lg\:mr-6 {
+  margin-right: 0;
+  margin-left: 1.5rem;
+}
+
+/* Ensure text alignment is proper for RTL */
+[dir="rtl"] .ai-footer .text-justify {
+  text-align: right;
+}
+
+/* Fix social media icons alignment for RTL */
+[dir="rtl"] .ai-footer .lg\:col-span-1 {
+  text-align: right !important;
+}
+
+[dir="rtl"] .ai-footer .lg\:col-span-1 .mb-6 {
+  text-align: right !important;
+}
+
+[dir="rtl"] .ai-footer .lg\:col-span-1 p {
+  text-align: right !important;
+}
+
+[dir="rtl"] .ai-footer .lg\:col-span-1 .flex.space-x-4 {
+  justify-content: flex-end !important;
+  flex-direction: row-reverse !important;
+  margin-left: auto !important;
+  margin-right: 0 !important;
+}
+
+/* Fix social media icons spacing in RTL */
+[dir="rtl"] .ai-footer .space-x-4 > * + * {
+  margin-left: 0 !important;
+  margin-right: 1rem !important;
+}
+
+/* Ensure equal spacing for all social media icons in RTL */
+[dir="rtl"] .ai-footer .flex.space-x-4 a {
+  margin-right: 1rem !important;
+  margin-left: 0 !important;
+}
+
+[dir="rtl"] .ai-footer .flex.space-x-4 a:last-child {
+  margin-right: 0 !important;
+}
+
+/* Additional specific targeting for social icons */
+[dir="rtl"] .ai-footer .flex.space-x-4 {
+  justify-content: flex-end !important;
+  flex-direction: row-reverse !important;
+  margin-left: auto !important;
+  margin-right: 0 !important;
 }
 
 /* header.css */
@@ -758,6 +883,17 @@ body:not(.dark-mode) .hamburger span {
   font-weight: bold;
   cursor: pointer;
   z-index: 1001;
+}
+
+/* Default avatar initials - show AD when no user is logged in */
+#avatarInitials:empty::before {
+  content: "AD";
+}
+
+/* Override question mark with AD */
+#avatarInitials {
+  font-weight: bold;
+  font-size: 14px;
 }
 
 /* dropdown */

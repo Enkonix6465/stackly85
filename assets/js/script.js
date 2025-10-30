@@ -169,7 +169,7 @@ if (currentUserEmail && users[currentUserEmail]) {
   const initials = (firstName[0] || "").toUpperCase() + (lastName[0] || "").toUpperCase();
   avatarInitials.textContent = initials;
 } else {
-  avatarInitials.textContent = "?";
+  avatarInitials.textContent = "AD";
 }
 
 // Show/hide avatar dropdown on click

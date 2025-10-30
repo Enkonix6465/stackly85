@@ -3,19 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stackly - Education</title>
+    <title>Stackly - Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
 
-  <div id="loader">
-    <div class="spinner"></div>
+<div id="loader">
+  <div class="spinner"></div>
 </div>
 
 <div id="content" style="display:none;"></div>
-    <!-- Sticky Header -->
-   <header class="header">
+
+<!-- Sticky Header -->
+
+<header class="header">
   <div class="container">
     <div class="nav-wrapper">
       <div class="logo">
@@ -36,12 +39,12 @@
             <a href="#" class="nav-link"><span data-i18n="services">Services</span> <i class="fas fa-chevron-down"></i></a>
             <ul class="dropdown-menu">
               <li><a href="services.html"><span data-i18n="allServices">All Services</span></a></li>
-              <li><a href="service1.html"><span data-i18n="service_1">Service_1</span></a></li>
-              <li><a href="service2.html"><span data-i18n="service_2">Service_2</span></a></li>
-              <li><a href="service3.html"><span data-i18n="service_3">Service_3</span></a></li>
-              <li><a href="service4.html"><span data-i18n="service_4">Service_4</span></a></li>
-              <li><a href="service5.html"><span data-i18n="service_5">Service_5</span></a></li>
-              <li><a href="service6.html"><span data-i18n="service_6">Service_6</span></a></li>
+              <li><a href="service1.html"><span data-i18n="service_1">Code Assistant</span></a></li>
+              <li><a href="service2.html"><span data-i18n="service_2">Data Analytics</span></a></li>
+              <li><a href="service3.html"><span data-i18n="service_3">Content Marketing</span></a></li>
+              <li><a href="service4.html"><span data-i18n="service_4">Business Intelligence</span></a></li>
+              <li><a href="service5.html"><span data-i18n="service_5">Cloud Infrastructure</span></a></li>
+              <li><a href="service6.html"><span data-i18n="service_6">Productivity</span></a></li>
             </ul>
           </li>
           <li class="nav-item dropdown">
@@ -86,12 +89,12 @@
             <span><span data-i18n="services">Services</span> <i class="fas fa-chevron-down"></i></span>
             <ul class="mobile-dropdown">
              <li><a href="services.html"><span data-i18n="allServices">All Services</span></a></li>
-              <li><a href="service1.html"><span data-i18n="service_1">Service_1</span></a></li>
-              <li><a href="service2.html"><span data-i18n="service_2">Service_2</span></a></li>
-              <li><a href="service3.html"><span data-i18n="service_3">Service_3</span></a></li>
-              <li><a href="service4.html"><span data-i18n="service_4">Service_4</span></a></li>
-              <li><a href="service5.html"><span data-i18n="service_5">Service_5</span></a></li>
-              <li><a href="service6.html"><span data-i18n="service_6">Service_6</span></a></li>
+              <li><a href="service1.html"><span data-i18n="service_1">Code Assistant</span></a></li>
+              <li><a href="service2.html"><span data-i18n="service_2">Data Analytics</span></a></li>
+              <li><a href="service3.html"><span data-i18n="service_3">Content Marketing</span></a></li>
+              <li><a href="service4.html"><span data-i18n="service_4">Business Intelligence</span></a></li>
+              <li><a href="service5.html"><span data-i18n="service_5">Cloud Infrastructure</span></a></li>
+              <li><a href="service6.html"><span data-i18n="service_6">Productivity</span></a></li>
             </ul>
           </li>
           <li class="mobile-dropdown-parent">
@@ -135,175 +138,609 @@
 
 
 
-<!-- section: 1 -->
+
+<!-- Section : 1 -->
 <section class="ai-hero-section">
   <video autoplay muted loop playsinline class="ai-hero-bg-video">
-    <source src="video/site53_s5.mp4" type="video/mp4">
+    <source src="video/site85_s5.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
+
   <div class="ai-hero-overlay">
     <div class="ai-hero-content">
-      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="hero_title">Cloud Computing & DevOps Courses</h1>
+      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="hero_title">Delivery Services</h1>
     </div>
   </div>
 </section>
+
+
+
 
 <!-- Section : 2 -->
-<section class="ai-section">
-  <h1 class="ai-heading" data-i18n="sec2_heading">Master Cloud Infrastructure & DevOps Engineering</h1>
-  <div class="ai-content">
-    <div class="ai-text">
-      <p data-i18n="sec2_para">
-        Learn cloud computing fundamentals, DevOps practices, and infrastructure automation. Master AWS, Azure, 
-        Docker, Kubernetes, and CI/CD pipelines to build scalable, reliable, and secure cloud-native applications.
-      </p>
-
-      <ul class="hero-features fade-in-up delay-2">
-        <li><span>✔</span> <span data-i18n="sec2_point1">Cloud Computing Fundamentals</span></li>
-        <li><span>✔</span> <span data-i18n="sec2_point2">DevOps & CI/CD Pipelines</span></li>
-        <li><span>✔</span> <span data-i18n="sec2_point3">Containerization & Orchestration</span></li>
-        <li><span>✔</span> <span data-i18n="sec2_point4">Infrastructure as Code</span></li>
-        <li><span>✔</span> <span data-i18n="sec2_point5">Cloud Security & Monitoring</span></li>
-      </ul>
-
-      <div class="ai-buttons">
-        <a href="services.html" class="btn btn-primary" data-i18n="sec2_btn1">Explore Courses</a>
-        <a href="contact.html" class="btn btn-primary" data-i18n="sec2_btn2">Enroll Now</a>
-      </div>
-    </div>
-    <div class="ai-image">
-      <img src="https://i.pinimg.com/736x/0e/54/d4/0e54d45ab9166471b562ad0ce135df4b.jpg" alt="Cloud Computing & DevOps Learning">
-    </div>
-  </div>
-</section>
-
-<!-- Section : 3 -->
-<section class="advanced-features">
-  <div class="advanced-features-container">
-    <div class="features-header fade-in-up">
-      <h2 data-i18n="sec3_heading">What You Will Learn</h2>
-      <p data-i18n="sec3_para">
-        A comprehensive curriculum covering cloud computing, DevOps practices, and infrastructure automation. 
-        Learn to design, deploy, and manage scalable cloud solutions using industry-standard tools and best practices.
-      </p>
-    </div>
-    <div class="features-cards">
-      <div class="feature-box fade-in-up delay-1">
-        <div class="feature-icon"><i class="fas fa-cloud"></i></div>
-        <h3 data-i18n="sec3_card1_title">Cloud Computing Fundamentals</h3>
-        <p data-i18n="sec3_card1_para">Master AWS, Azure, and GCP services including compute, storage, networking, and database solutions for scalable applications.</p>
-      </div>
-      <div class="feature-box fade-in-up delay-2">
-        <div class="feature-icon"><i class="fas fa-server"></i></div>
-        <h3 data-i18n="sec3_card2_title">DevOps & CI/CD</h3>
-        <p data-i18n="sec3_card2_para">Learn continuous integration, deployment pipelines, and automation tools like Jenkins, GitLab CI, and GitHub Actions.</p>
-      </div>
-      <div class="feature-box fade-in-up delay-3">
-        <div class="feature-icon"><i class="fas fa-lock"></i></div>
-        <h3 data-i18n="sec3_card3_title">Containerization & Orchestration</h3>
-        <p data-i18n="sec3_card3_para">Master Docker containers and Kubernetes orchestration for scalable, portable application deployment and management.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Section : 4 -->
-<section class="development-process">
-  <div class="development-process-container">
-    <div class="process-header fade-in-up">
-      <h2 data-i18n="sec4_heading">Your Learning Journey</h2>
-      <p data-i18n="sec4_para">
-        Progress from cloud fundamentals to advanced DevOps practices. Each module includes hands-on labs, 
-        real-world projects, and industry tools to build practical skills and confidence in cloud technologies.
-      </p>
-    </div>
-    <div class="process-row">
-      <div class="process-image slide-in-right">
-        <img src="https://i.pinimg.com/1200x/ed/1e/0e/ed1e0e7ff7937f003a23690eca3fd058.jpg" alt="Cloud Computing & DevOps Learning Process">
-      </div>
-      <div class="process-content fade-in-up delay-1">
-        <p class="process-intro" data-i18n="sec4_intro">
-          Learn by doing: deploy real applications, configure infrastructure, and build a portfolio 
-          that demonstrates your cloud computing and DevOps expertise to potential employers.
+<!-- AI Code Assistant Section -->
+<section class="ai-code-assistant bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+      <!-- Left Content -->
+      <div class="order-2 lg:order-1">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_code_badge">
+          <i class="fas fa-truck mr-2"></i>
+          Delivery Services
+        </span>
+        
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_code_heading">
+          <span class="text-green-600">Professional Delivery</span>
+          <span class="text-black">Services & Management</span>
+        </h1>
+        
+        <p class="text-lg md:text-xl text-gray-600 mb-8" data-i18n="ai_code_desc">
+          Transform your dining experience with our professional delivery services platform. Fast delivery, real-time tracking, and reliable service that brings restaurant-quality meals directly to your doorstep with intelligent logistics and customer satisfaction.
         </p>
-        <div class="process-steps">
-          <div class="step"><span class="step-number">01</span><p data-i18n="sec4_step1">Cloud Fundamentals</p></div>
-          <div class="step"><span class="step-number">02</span><p data-i18n="sec4_step2">Infrastructure as Code</p></div>
-          <div class="step"><span class="step-number">03</span><p data-i18n="sec4_step3">Containerization & Docker</p></div>
-          <div class="step"><span class="step-number">04</span><p data-i18n="sec4_step4">Kubernetes Orchestration</p></div>
-          <div class="step"><span class="step-number">05</span><p data-i18n="sec4_step5">CI/CD & DevOps Pipelines</p></div>
-          <div class="step"><span class="step-number">06</span><p data-i18n="sec4_step6">Cloud Security & Monitoring</p></div>
+
+        <!-- Features List -->
+        <ul class="space-y-4 mb-8">
+          <li class="flex items-center">
+            <div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+              <i class="fas fa-check text-white text-sm"></i>
+            </div>
+            <span class="text-gray-700" data-i18n="ai_feature1">Fast & Reliable Delivery</span>
+          </li>
+          <li class="flex items-center">
+            <div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+              <i class="fas fa-check text-white text-sm"></i>
+            </div>
+            <span class="text-gray-700" data-i18n="ai_feature2">Real-time Order Tracking</span>
+          </li>
+          <li class="flex items-center">
+            <div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+              <i class="fas fa-check text-white text-sm"></i>
+            </div>
+            <span class="text-gray-700" data-i18n="ai_feature3">Multi-Location Coverage</span>
+          </li>
+          <li class="flex items-center">
+            <div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+              <i class="fas fa-check text-white text-sm"></i>
+            </div>
+            <span class="text-gray-700" data-i18n="ai_feature4">Smart Route Optimization</span>
+          </li>
+          <li class="flex items-center">
+            <div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+              <i class="fas fa-check text-white text-sm"></i>
+            </div>
+            <span class="text-gray-700" data-i18n="ai_feature5">Quality Assurance & Support</span>
+          </li>
+        </ul>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="services.html" class="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors" data-i18n="ai_explore_btn">
+            <i class="fas fa-truck mr-2"></i>
+            Order Delivery
+          </a>
+          <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 border-2 border-green-600 text-green-600 font-semibold rounded-xl hover:bg-green-600 hover:text-white transition-colors" data-i18n="ai_get_started_btn">
+            <i class="fas fa-phone mr-2"></i>
+            Call for Delivery
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Visual -->
+      <div class="order-1 lg:order-2">
+        <div class="relative">
+          <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-3xl p-8 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=600&h=400&fit=crop&crop=center" alt="Delivery Services" class="w-full h-auto rounded-2xl shadow-lg" />
+            
+            <!-- Floating Elements -->
+            <div class="absolute -top-4 -right-4 w-16 h-16 bg-green-600 rounded-full flex items-center justify-center animate-bounce">
+              <i class="fas fa-truck text-white text-2xl"></i>
+            </div>
+            <div class="absolute -bottom-4 -left-4 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center animate-pulse">
+              <i class="fas fa-clock text-white text-lg"></i>
+            </div>
+            <div class="absolute top-1/2 -left-6 w-10 h-10 bg-green-400 rounded-full flex items-center justify-center">
+              <i class="fas fa-map-marker-alt text-white text-sm"></i>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Section : 5 -->
-<section class="service-showcase">
-  <div class="service-container">
-    <div class="service-header animate-fade-up">
-      <h2 data-i18n="sec5_heading">Course Modules</h2>
-      <p data-i18n="sec5_para">
-        Core modules designed to build comprehensive cloud computing and DevOps skills for modern 
-        infrastructure roles and career advancement in cloud technologies.
+
+
+
+
+<!-- section : 3 -->
+<!-- AI Development Features Section -->
+<section class="ai-development-features bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_features_badge">
+        <i class="fas fa-truck mr-2"></i>
+        Delivery Features
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_features_title">
+        <span class="text-green-600">Professional Delivery</span>
+        <span class="text-black">Service Capabilities</span>
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="ai_features_desc">
+        Our delivery services platform provides fast delivery, real-time tracking, multi-location coverage, and smart route optimization. 
+        Transform your dining experience with reliable delivery services that bring restaurant-quality meals directly to your doorstep with intelligent logistics and customer satisfaction.
       </p>
     </div>
-    <div class="service-grid">
-      <div class="service-card animate-slide-up delay-1">
-        <h3 data-i18n="sec5_card1_title">Cloud Computing</h3>
-        <p data-i18n="sec5_card1_para">Master AWS, Azure, and GCP services including compute, storage, networking, and database solutions for scalable applications.</p>
+
+    <!-- Features Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+      <!-- Feature 1: Fast Delivery -->
+      <div class="ai-feature-card group bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-green-200 transition-colors">
+            <i class="fas fa-truck text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_feature1_title">Fast & Reliable Delivery</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_feature1_desc">
+            Experience quick and dependable food delivery with our professional delivery team. We ensure your meals arrive hot, fresh, and on time, every time with guaranteed delivery windows.
+          </p>
+        </div>
       </div>
-      <div class="service-card animate-slide-up delay-2">
-        <h3 data-i18n="sec5_card2_title">DevOps & Automation</h3>
-        <p data-i18n="sec5_card2_para">Learn continuous integration, deployment pipelines, and automation tools like Jenkins, GitLab CI, and GitHub Actions.</p>
+
+      <!-- Feature 2: Real-time Tracking -->
+      <div class="ai-feature-card group bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-green-200 transition-colors">
+            <i class="fas fa-map-marker-alt text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_feature2_title">Real-time Order Tracking</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_feature2_desc">
+            Track your delivery in real-time with our advanced GPS tracking system. Monitor your order from preparation to delivery with live updates and estimated arrival times.
+          </p>
+        </div>
       </div>
-      <div class="service-card animate-slide-up delay-3">
-        <h3 data-i18n="sec5_card3_title">Containerization</h3>
-        <p data-i18n="sec5_card3_para">Master Docker containers and Kubernetes orchestration for scalable, portable application deployment and management.</p>
-      </div>
-      <div class="service-card animate-slide-up delay-4">
-        <h3 data-i18n="sec5_card4_title">Infrastructure as Code</h3>
-        <p data-i18n="sec5_card4_para">Learn Terraform, CloudFormation, and other IaC tools to automate infrastructure provisioning and management.</p>
+
+      <!-- Feature 3: Multi-Location Coverage -->
+      <div class="ai-feature-card group bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-green-200 transition-colors">
+            <i class="fas fa-globe text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_feature3_title">Multi-Location Coverage</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_feature3_desc">
+            Enjoy delivery services across multiple locations with our extensive coverage network. We deliver to homes, offices, and various locations with consistent quality and service.
+          </p>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
+
+
+
+
+<!-- section : 4 -->
+<!-- AI Development Showcase Section -->
+<section class="ai-development-showcase bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_showcase_badge">
+        <i class="fas fa-star mr-2"></i>
+        Delivery Experience Showcase
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_showcase_title">
+        <span class="text-green-600">Transform Your</span>
+        <span class="text-black">Delivery Experience</span>
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="ai_showcase_desc">
+        Experience the future of food delivery with our advanced platform that revolutionizes how you order, track, and receive restaurant-quality meals with intelligent logistics and real-time updates.
+      </p>
+    </div>
+
+    <!-- AI Development Process Flow -->
+    <div>
+      <!-- Process Steps -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <!-- Step 1: Order Placement -->
+        <div class="text-center group">
+          <div class="relative mb-6">
+            <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <i class="fas fa-shopping-cart text-white text-2xl"></i>
+            </div>
+            <div class="absolute -top-2 -right-2 w-6 h-6 bg-green-400 rounded-full flex items-center justify-center">
+              <span class="text-white text-xs font-bold">1</span>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="ai_step1_title">Easy Order Placement</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_step1_desc">
+            Place your order easily through our user-friendly platform with detailed menu options, customization choices, and secure payment processing. Select your favorite dishes and specify delivery preferences for a seamless ordering experience.
+          </p>
+        </div>
+
+        <!-- Step 2: Food Preparation -->
+        <div class="text-center group">
+          <div class="relative mb-6">
+            <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <i class="fas fa-utensils text-white text-2xl"></i>
+            </div>
+            <div class="absolute -top-2 -right-2 w-6 h-6 bg-green-400 rounded-full flex items-center justify-center">
+              <span class="text-white text-xs font-bold">2</span>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="ai_step2_title">Fresh Food Preparation</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_step2_desc">
+            Our professional chefs prepare your order with fresh ingredients and attention to detail. Each dish is carefully crafted to maintain restaurant quality standards, ensuring your meal tastes as good as dining in.
+          </p>
+        </div>
+
+        <!-- Step 3: Smart Delivery -->
+        <div class="text-center group">
+          <div class="relative mb-6">
+            <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <i class="fas fa-truck text-white text-2xl"></i>
+            </div>
+            <div class="absolute -top-2 -right-2 w-6 h-6 bg-green-400 rounded-full flex items-center justify-center">
+              <span class="text-white text-xs font-bold">3</span>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="ai_step3_title">Smart Delivery & Tracking</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_step3_desc">
+            Track your delivery in real-time with our advanced GPS system and smart route optimization. Monitor your order's progress from kitchen to your doorstep with live updates and estimated arrival times.
+          </p>
+        </div>
+
+        <!-- Step 4: Quality Delivery -->
+        <div class="text-center group">
+          <div class="relative mb-6">
+            <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <i class="fas fa-home text-white text-2xl"></i>
+            </div>
+            <div class="absolute -top-2 -right-2 w-6 h-6 bg-green-400 rounded-full flex items-center justify-center">
+              <span class="text-white text-xs font-bold">4</span>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="ai_step4_title">Quality Delivery Experience</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_step4_desc">
+            Receive your order with professional service and quality assurance. Our delivery team ensures your food arrives hot, fresh, and properly packaged, providing a restaurant-quality dining experience in the comfort of your home.
+          </p>
+        </div>
+      </div>
+
+      <!-- Central Showcase -->
+      <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-3xl p-8 md:p-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <!-- Left Content -->
+          <div>
+            <h3 class="text-2xl md:text-3xl font-bold text-black mb-4" data-i18n="ai_showcase_title">
+              <span class="text-green-600">Accelerate Delivery</span>
+              <span class="text-black">with Smart Service</span>
+            </h3>
+            <p class="text-lg text-gray-600 mb-6" data-i18n="ai_showcase_desc">
+              From easy order placement to fresh food preparation and smart delivery tracking, our delivery platform transforms every aspect of your food delivery experience.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors" data-i18n="ai_showcase_btn">
+                <i class="fas fa-play mr-2"></i>
+                Order Delivery Now
+              </a>
+              <a href="services.html" class="inline-flex items-center justify-center px-8 py-4 border-2 border-green-600 text-green-600 font-semibold rounded-xl hover:bg-green-600 hover:text-white transition-colors" data-i18n="ai_explore_btn">
+                <i class="fas fa-eye mr-2"></i>
+                Explore Delivery Options
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Image -->
+          <div class="relative">
+            <div class="relative rounded-2xl overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=600&h=400&fit=crop&crop=center" alt="Delivery Experience Showcase" class="w-full h-64 md:h-80 object-cover" />
+              
+              <!-- Floating Elements -->
+              <div class="absolute -top-4 -right-4 w-12 h-12 bg-green-600 rounded-full flex items-center justify-center animate-bounce">
+                <i class="fas fa-truck text-white text-lg"></i>
+              </div>
+              <div class="absolute -bottom-4 -left-4 w-10 h-10 bg-green-500 rounded-full flex items-center justify-center animate-pulse">
+                <i class="fas fa-clock text-white text-sm"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- section : 5 -->
+<!-- AI Development Benefits Section -->
+<section class="ai-development-benefits bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_benefits_badge">
+        <i class="fas fa-star mr-2"></i>
+        Delivery Benefits
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_benefits_title">
+        <span class="text-green-600">Why Choose</span>
+        <span class="text-black">Our Delivery Services</span>
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="ai_benefits_desc">
+        Discover the transformative benefits that our delivery services bring to your dining experience, convenience, and satisfaction.
+      </p>
+    </div>
+
+    <!-- Benefits Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Benefit 1: Speed -->
+      <div class="benefit-card group bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+            <i class="fas fa-bolt text-white text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_benefit1_title">30-Minute Delivery</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="ai_benefit1_desc">
+            Get your food delivered in just 30 minutes with our fast and efficient delivery system. Our optimized routes and professional drivers ensure quick delivery without compromising food quality.
+          </p>
+        </div>
+      </div>
+
+      <!-- Benefit 2: Quality -->
+      <div class="benefit-card group bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+            <i class="fas fa-shield-alt text-white text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_benefit2_title">Quality Assurance</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="ai_benefit2_desc">
+            Every order is carefully packaged and delivered with quality assurance. We ensure your food arrives hot, fresh, and exactly as ordered with our professional packaging and handling standards.
+          </p>
+        </div>
+      </div>
+
+      <!-- Benefit 3: Tracking -->
+      <div class="benefit-card group bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+            <i class="fas fa-map-marker-alt text-white text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_benefit3_title">Real-time Tracking</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="ai_benefit3_desc">
+            Track your delivery in real-time with our advanced GPS tracking system. Monitor your order from preparation to delivery with live updates and accurate estimated arrival times.
+          </p>
+        </div>
+      </div>
+
+      <!-- Benefit 4: Coverage -->
+      <div class="benefit-card group bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+            <i class="fas fa-globe text-white text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_benefit4_title">Wide Coverage Area</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="ai_benefit4_desc">
+            We deliver to a wide coverage area including homes, offices, and various locations. Our extensive delivery network ensures consistent service quality across all delivery zones.
+          </p>
+        </div>
+      </div>
+
+      <!-- Benefit 5: Convenience -->
+      <div class="benefit-card group bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+            <i class="fas fa-mobile-alt text-white text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_benefit5_title">Easy Ordering</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="ai_benefit5_desc">
+            Order easily through our user-friendly platform with detailed menu options, customization choices, and secure payment processing. Enjoy a seamless ordering experience from anywhere.
+          </p>
+        </div>
+      </div>
+
+      <!-- Benefit 6: Value -->
+      <div class="benefit-card group bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+            <i class="fas fa-dollar-sign text-white text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_benefit6_title">Great Value</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="ai_benefit6_desc">
+            Enjoy great value with competitive delivery fees and no hidden charges. Our transparent pricing ensures you get excellent service at fair prices with regular promotions and discounts.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Stats -->
+    <div class="mt-16 pt-12 border-t border-gray-200">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+        <!-- Stat 1 -->
+        <div>
+          <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="30">30</div>
+          <h4 class="text-lg font-semibold text-black mb-2" data-i18n="ai_stat1_title">Minute Delivery</h4>
+          <p class="text-gray-600 text-sm" data-i18n="ai_stat1_desc">Average delivery time guarantee</p>
+        </div>
+
+        <!-- Stat 2 -->
+        <div>
+          <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="99">99%</div>
+          <h4 class="text-lg font-semibold text-black mb-2" data-i18n="ai_stat2_title">Customer Satisfaction</h4>
+          <p class="text-gray-600 text-sm" data-i18n="ai_stat2_desc">Happy customers with our delivery service</p>
+        </div>
+
+        <!-- Stat 3 -->
+        <div>
+          <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2" data-target="24">24/7</div>
+          <h4 class="text-lg font-semibold text-black mb-2" data-i18n="ai_stat3_title">Service Available</h4>
+          <p class="text-gray-600 text-sm" data-i18n="ai_stat3_desc">Round-the-clock delivery service</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
 
 <!-- Section : 6 -->
-<section class="bookkeeping-services">
-  <div class="services-container">
-    <div class="services-image animate-slide-in">
-      <img src="https://i.pinimg.com/736x/39/60/bc/3960bc36bdcf39d5e86515f1b4f80a63.jpg" alt="Cloud Computing & DevOps Education">
-    </div>
-    <div class="services-content">
-      <h2 class="animate-fade-up" data-i18n="sec6_heading">Why Learners Trust Our Program</h2>
-      <p class="animate-fade-up delay-1" style="text-align: justify;" data-i18n="sec6_para">
-        Expert instructors, hands-on labs, and real-world projects. Build confidence through 
-        practical cloud deployments and industry insights that prepare you for cloud engineering success.
-      </p>
-      <div class="service-card animate-fade-up delay-2">
-        <h3 data-i18n="sec6_card1_title">Hands‑On Cloud Projects</h3>
-        <p data-i18n="sec6_card1_para">Deploy real applications, configure infrastructure, and build a portfolio that showcases your cloud computing and DevOps skills.</p>
-      </div>
-      <div class="service-card animate-fade-up delay-3">
-        <h3 data-i18n="sec6_card2_title">Career Support</h3>
-        <p data-i18n="sec6_card2_para">Portfolio reviews, interview prep, and industry connections to help you land your dream cloud engineering role.</p>
+<!-- AI Contact Banner Section -->
+<section class="ai-contact-banner bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-3xl p-8 md:p-12 lg:p-16 text-center">
+      <div class="max-w-4xl mx-auto">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_contact_badge">
+          <i class="fas fa-truck mr-2"></i>
+          Ready to Order?
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_contact_heading">
+          Start Your Delivery Experience
+        </h2>
+        <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-i18n="ai_contact_desc">
+          Join thousands of customers who are already enjoying fast, reliable, and quality food delivery with our professional delivery services. Order your favorite meals today.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors" data-i18n="ai_contact_btn">
+            <i class="fas fa-play mr-2"></i>
+            Order Delivery Now
+          </a>
+          <a href="services.html" class="inline-flex items-center justify-center px-8 py-4 border-2 border-green-600 text-green-600 font-semibold rounded-xl hover:bg-green-600 hover:text-white transition-colors" data-i18n="ai_explore_solutions">
+            <i class="fas fa-eye mr-2"></i>
+            Explore Delivery Options
+          </a>
+        </div>
+        
+        <!-- Trust Indicators -->
+        <div class="mt-12 pt-8 border-t border-green-200">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-shield-alt text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600">Food Safety Certified</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-clock text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600">Fast Delivery</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-check-circle text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600">Quality Guaranteed</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Section : 7 -->
-<section class="contact-banner section-padding">
-  <div class="container">
-    <div class="contact-banner-content">
-      <h2 data-i18n="sec7_heading">Ready to Start Cloud Computing & DevOps?</h2>
-      <p data-i18n="sec7_para">Enroll today to build job‑ready cloud skills with guided projects and expert mentorship.</p>
-      <a href="contact.html" class="btn btn-primary" data-i18n="sec7_btn">Start Learning</a>
-    </div>
-  </div>
-</section>
+
+<!-- Footer section -->
+
+
+     <!-- AI Footer -->
+     <footer class="ai-footer bg-gray-900 py-12 md:py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Main Footer Content -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mb-12">
+          
+          <!-- Brand & About -->
+          <div class="lg:col-span-1 pr-0 md:pr-4 lg:pr-6">
+            <div class="mb-6">
+              <img src="assets/images/stackly_logo_transparent.png" alt="Stackly AI Logo" class="h-12 w-auto">
+            </div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-6 text-justify" data-i18n="footer_about">
+              Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.
+            </p>
+            <div class="flex space-x-4">
+              <a href="https://www.facebook.com/" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                <i class="fab fa-facebook text-white text-sm"></i>
+              </a>
+              <a href="https://twitter.com/" class="w-10 h-10 bg-sky-500 rounded-full flex items-center justify-center hover:bg-sky-600 transition-colors">
+                <i class="fab fa-twitter text-white text-sm"></i>
+              </a>
+              <a href="https://www.linkedin.com/" class="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center hover:bg-blue-800 transition-colors">
+                <i class="fab fa-linkedin text-white text-sm"></i>
+              </a>
+              <a href="https://www.instagram.com/" class="w-10 h-10 bg-gradient-to-br from-yellow-400 via-red-500 to-purple-600 rounded-full flex items-center justify-center hover:from-yellow-500 hover:via-red-600 hover:to-purple-700 transition-all">
+                <i class="fab fa-instagram text-white text-sm"></i>
+              </a>
+            </div>
+          </div>
+  
+          <!-- Quick Links -->
+          <div class="pl-0 md:pl-8 lg:pl-32">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_quicklinks">Quick Links</h4>
+            <ul class="space-y-3">
+              <li><a href="home.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home">Home</a></li>
+              <li><a href="home2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home2">Home 2</a></li>
+              <li><a href="about.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_aboutus">About Us</a></li>
+              <li><a href="services.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_services">Services</a></li>
+              <li><a href="blog.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_blog">Blog</a></li>
+              <li><a href="contact.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_contact">Contact</a></li>
+            </ul>
+          </div>
+  
+          <!-- Restaurant Services -->
+          <div class="pr-0 md:pl-6 lg:pl-20">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_services_title">Restaurant Services</h4>
+            <ul class="space-y-3">
+              <li><a href="service1.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service1">Fine Dining</a></li>
+              <li><a href="service2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service2">Catering</a></li>
+              <li><a href="service3.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service3">Private Events</a></li>
+              <li><a href="service4.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service4">Takeout</a></li>
+              <li><a href="service5.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service5">Delivery</a></li>
+              <li><a href="service6.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service6">Special Menus</a></li>
+            </ul>
+          </div>
+  
+          <!-- Contact Info -->
+          <div class="pr-0 md:pl-8 lg:pl-24">
+            <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_contactinfo">Contact Info</h4>
+            <ul class="space-y-4">
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-envelope text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_email">contact@stackly.in</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-phone text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_phone">+1 (555) 123-4567</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                  <i class="fas fa-map-marker-alt text-white text-xs"></i>
+                </div>
+                <span class="text-gray-300 text-sm" data-i18n="footer_location">123 Hyderabad, India</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+  
+  
+        <!-- Bottom Bar -->
+        <div class="border-t border-gray-700 pt-8">
+          <div class="text-center">
+            <p class="text-gray-400 text-sm" data-i18n="footer_rights">&copy; 2025 Stackly Restaurant. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  
+
+
+
+
 
 
 <script>
@@ -316,12 +753,12 @@ const translations = {
     "about": "About",
     "services": "Services",
     "allServices": "All Services",
-    "service_1": "Service_1",
-    "service_2": "Service_2",
-    "service_3": "Service_3",
-    "service_4": "Service_4",
-    "service_5": "Service_5",
-    "service_6": "Service_6",
+    "service_1": "Code Assistant",
+    "service_2": "Data Analytics",
+    "service_3": "Content Marketing",
+    "service_4": "Business Intelligence",
+    "service_5": "Cloud Infrastructure",
+    "service_6": "Productivity",
     "blog": "Blog",
     "allPosts": "All Posts",
     "blog_1": "Blog_1",
@@ -329,8 +766,70 @@ const translations = {
     "blog_3": "Blog_3",
     "contact": "Contact",
     "logout": "Logout",
+    
+    // Service5 Page Content
+    "hero_title": "Delivery Services",
+    "ai_code_badge": "Delivery Services",
+    "ai_code_heading": "Professional Delivery Services & Management",
+    "ai_code_desc": "Transform your dining experience with our professional delivery services platform. Fast delivery, real-time tracking, and reliable service that brings restaurant-quality meals directly to your doorstep with intelligent logistics and customer satisfaction.",
+    "ai_feature1": "Fast & Reliable Delivery",
+    "ai_feature2": "Real-time Order Tracking",
+    "ai_feature3": "Multi-Location Coverage",
+    "ai_feature4": "Smart Route Optimization",
+    "ai_feature5": "Quality Assurance & Support",
+    "ai_explore_btn": "Order Delivery",
+    "ai_get_started_btn": "Call for Delivery",
+    "ai_features_badge": "Delivery Features",
+    "ai_features_title": "Professional Delivery Service Capabilities",
+    "ai_features_desc": "Our delivery services platform provides fast delivery, real-time tracking, multi-location coverage, and smart route optimization. Transform your dining experience with reliable delivery services that bring restaurant-quality meals directly to your doorstep with intelligent logistics and customer satisfaction.",
+    "ai_feature1_title": "Fast & Reliable Delivery",
+    "ai_feature1_desc": "Experience quick and dependable food delivery with our professional delivery team. We ensure your meals arrive hot, fresh, and on time, every time with guaranteed delivery windows.",
+    "ai_feature2_title": "Real-time Order Tracking",
+    "ai_feature2_desc": "Track your delivery in real-time with our advanced GPS tracking system. Monitor your order from preparation to delivery with live updates and estimated arrival times.",
+    "ai_feature3_title": "Multi-Location Coverage",
+    "ai_feature3_desc": "Enjoy delivery services across multiple locations with our extensive coverage network. We deliver to homes, offices, and various locations with consistent quality and service.",
+    "ai_showcase_badge": "Delivery Experience Showcase",
+    "ai_showcase_title": "Transform Your Delivery Experience",
+    "ai_showcase_desc": "Experience the future of food delivery with our advanced platform that revolutionizes how you order, track, and receive restaurant-quality meals with intelligent logistics and real-time updates.",
+    "ai_step1_title": "Easy Order Placement",
+    "ai_step1_desc": "Place your order easily through our user-friendly platform with detailed menu options, customization choices, and secure payment processing. Select your favorite dishes and specify delivery preferences for a seamless ordering experience.",
+    "ai_step2_title": "Fresh Food Preparation",
+    "ai_step2_desc": "Our professional chefs prepare your order with fresh ingredients and attention to detail. Each dish is carefully crafted to maintain restaurant quality standards, ensuring your meal tastes as good as dining in.",
+    "ai_step3_title": "Smart Delivery & Tracking",
+    "ai_step3_desc": "Track your delivery in real-time with our advanced GPS system and smart route optimization. Monitor your order's progress from kitchen to your doorstep with live updates and estimated arrival times.",
+    "ai_step4_title": "Quality Delivery Experience",
+    "ai_step4_desc": "Receive your order with professional service and quality assurance. Our delivery team ensures your food arrives hot, fresh, and properly packaged, providing a restaurant-quality dining experience in the comfort of your home.",
+    "ai_showcase_btn": "Order Delivery Now",
+    "ai_benefits_badge": "Delivery Benefits",
+    "ai_benefits_title": "Why Choose Our Delivery Services",
+    "ai_benefits_desc": "Discover the transformative benefits that our delivery services bring to your dining experience, convenience, and satisfaction.",
+    "ai_benefit1_title": "30-Minute Delivery",
+    "ai_benefit1_desc": "Get your food delivered in just 30 minutes with our fast and efficient delivery system. Our optimized routes and professional drivers ensure quick delivery without compromising food quality.",
+    "ai_benefit2_title": "Quality Assurance",
+    "ai_benefit2_desc": "Every order is carefully packaged and delivered with quality assurance. We ensure your food arrives hot, fresh, and exactly as ordered with our professional packaging and handling standards.",
+    "ai_benefit3_title": "Real-time Tracking",
+    "ai_benefit3_desc": "Track your delivery in real-time with our advanced GPS tracking system. Monitor your order from preparation to delivery with live updates and accurate estimated arrival times.",
+    "ai_benefit4_title": "Wide Coverage Area",
+    "ai_benefit4_desc": "We deliver to a wide coverage area including homes, offices, and various locations. Our extensive delivery network ensures consistent service quality across all delivery zones.",
+    "ai_benefit5_title": "Easy Ordering",
+    "ai_benefit5_desc": "Order easily through our user-friendly platform with detailed menu options, customization choices, and secure payment processing. Enjoy a seamless ordering experience from anywhere.",
+    "ai_benefit6_title": "Great Value",
+    "ai_benefit6_desc": "Enjoy great value with competitive delivery fees and no hidden charges. Our transparent pricing ensures you get excellent service at fair prices with regular promotions and discounts.",
+    "ai_stat1_title": "Minute Delivery",
+    "ai_stat1_desc": "Average delivery time guarantee",
+    "ai_stat2_title": "Customer Satisfaction",
+    "ai_stat2_desc": "Happy customers with our delivery service",
+    "ai_stat3_title": "Service Available",
+    "ai_stat3_desc": "Round-the-clock delivery service",
+    "ai_contact_badge": "Ready to Order?",
+    "ai_contact_heading": "Start Your Delivery Experience",
+    "ai_contact_desc": "Join thousands of customers who are already enjoying fast, reliable, and quality food delivery with our professional delivery services. Order your favorite meals today.",
+    "ai_contact_btn": "Order Delivery Now",
+    "ai_explore_solutions": "Explore Delivery Options",
 
-    "footer_about": "Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.",
+    
+     // Footer translations
+     "footer_about": "Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.",
     "footer_quicklinks": "Quick Links",
     "footer_home": "Home",
     "footer_home2": "Home 2",
@@ -338,65 +837,21 @@ const translations = {
     "footer_services": "Services",
     "footer_blog": "Blog",
     "footer_contact": "Contact",
-    "footer_services_title": "Services",
-    "footer_service1": "Programming & Development",
-    "footer_service2": "Data Science & Analytics",
-    "footer_service3": "Digital Marketing",
-    "footer_service4": "Business & Entrepreneurship",
-    "footer_service5": "Cloud Computing & DevOps",
-    "footer_service6": "Career Development & Soft Skills",
+    "footer_services_title": "Restaurant Services",
+    "footer_service1": "Fine Dining",
+    "footer_service2": "Catering",
+    "footer_service3": "Private Events",
+    "footer_service4": "Takeout",
+    "footer_service5": "Delivery",
+    "footer_service6": "Special Menus",
     "footer_contactinfo": "Contact Info",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 Hyderabad, India",
-    "footer_rights": "© 2025 Stackly. All rights reserved.",
+    "footer_rights": "© 2025 Stackly Restaurant. All rights reserved.",
   
-     "hero_title": "Cloud Computing & DevOps Courses",
-    "sec2_heading": "Master Cloud Infrastructure & DevOps Engineering",
-    "sec2_para": "Learn cloud computing fundamentals, DevOps practices, and infrastructure automation. Master AWS, Azure, Docker, Kubernetes, and CI/CD pipelines to build scalable, reliable, and secure cloud-native applications.",
-    "sec2_point1": "Cloud Computing Fundamentals",
-    "sec2_point2": "DevOps & CI/CD Pipelines",
-    "sec2_point3": "Containerization & Orchestration",
-    "sec2_point4": "Infrastructure as Code",
-    "sec2_point5": "Cloud Security & Monitoring",
-    "sec2_btn1": "Explore Courses",
-    "sec2_btn2": "Enroll Now",
-    "sec3_heading": "What You Will Learn",
-    "sec3_para": "A comprehensive curriculum covering cloud computing, DevOps practices, and infrastructure automation. Learn to design, deploy, and manage scalable cloud solutions using industry-standard tools and best practices.",
-    "sec3_card1_title": "Cloud Computing Fundamentals",
-    "sec3_card1_para": "Master AWS, Azure, and GCP services including compute, storage, networking, and database solutions for scalable applications.",
-    "sec3_card2_title": "DevOps & CI/CD",
-    "sec3_card2_para": "Learn continuous integration, deployment pipelines, and automation tools like Jenkins, GitLab CI, and GitHub Actions.",
-    "sec3_card3_title": "Containerization & Orchestration",
-    "sec3_card3_para": "Master Docker containers and Kubernetes orchestration for scalable, portable application deployment and management.",
-    "sec4_heading": "Your Learning Journey",
-    "sec4_para": "Progress from cloud fundamentals to advanced DevOps practices. Each module includes hands-on labs, real-world projects, and industry tools to build practical skills and confidence in cloud technologies.",
-    "sec4_intro": "Learn by doing: deploy real applications, configure infrastructure, and build a portfolio that demonstrates your cloud computing and DevOps expertise to potential employers.",
-    "sec4_step1": "Cloud Fundamentals",
-    "sec4_step2": "Infrastructure as Code",
-    "sec4_step3": "Containerization & Docker",
-    "sec4_step4": "Kubernetes Orchestration",
-    "sec4_step5": "CI/CD & DevOps Pipelines",
-    "sec4_step6": "Cloud Security & Monitoring",
-    "sec5_heading": "Course Modules",
-    "sec5_para": "Core modules designed to build comprehensive cloud computing and DevOps skills for modern infrastructure roles and career advancement in cloud technologies.",
-    "sec5_card1_title": "Cloud Computing",
-    "sec5_card1_para": "Master AWS, Azure, and GCP services including compute, storage, networking, and database solutions for scalable applications.",
-    "sec5_card2_title": "DevOps & Automation",
-    "sec5_card2_para": "Learn continuous integration, deployment pipelines, and automation tools like Jenkins, GitLab CI, and GitHub Actions.",
-    "sec5_card3_title": "Containerization",
-    "sec5_card3_para": "Master Docker containers and Kubernetes orchestration for scalable, portable application deployment and management.",
-    "sec5_card4_title": "Infrastructure as Code",
-    "sec5_card4_para": "Learn Terraform, CloudFormation, and other IaC tools to automate infrastructure provisioning and management.",
-    "sec6_heading": "Why Learners Trust Our Program",
-    "sec6_para": "Expert instructors, hands-on labs, and real-world projects. Build confidence through practical cloud deployments and industry insights that prepare you for cloud engineering success.",
-    "sec6_card1_title": "Hands‑On Cloud Projects",
-    "sec6_card1_para": "Deploy real applications, configure infrastructure, and build a portfolio that showcases your cloud computing and DevOps skills.",
-    "sec6_card2_title": "Career Support",
-    "sec6_card2_para": "Portfolio reviews, interview prep, and industry connections to help you land your dream cloud engineering role.",
-    "sec7_heading": "Ready to Start Cloud Computing & DevOps?",
-    "sec7_para": "Enroll today to build job‑ready cloud skills with guided projects and expert mentorship.",
-    "sec7_btn": "Start Learning",  
+   
+ 
   },
   ar: {
      "home": "الرئيسية",
@@ -405,12 +860,12 @@ const translations = {
     "about": "معلومات عنا",
     "services": "الخدمات",
     "allServices": "جميع الخدمات",
-    "service_1": "الخدمة_1",
-    "service_2": "الخدمة_2",
-    "service_3": "الخدمة_3",
-    "service_4": "الخدمة_4",
-    "service_5": "الخدمة_5",
-    "service_6": "الخدمة_6",
+    "service_1": "مساعد البرمجة",
+    "service_2": "تحليل البيانات",
+    "service_3": "تسويق المحتوى",
+    "service_4": "ذكاء الأعمال",
+    "service_5": "البنية التحتية السحابية",
+    "service_6": "الإنتاجية",
     "blog": "المدونة",
     "allPosts": "جميع المقالات",
     "blog_1": "مدونة_1",
@@ -418,8 +873,68 @@ const translations = {
     "blog_3": "مدونة_3",
     "contact": "اتصل بنا",
     "logout": "تسجيل الخروج",
+    
+    // Service5 Page Content - Arabic
+    "hero_title": "خدمات التوصيل",
+    "ai_code_badge": "خدمات التوصيل",
+    "ai_code_heading": "خدمات التوصيل المهنية والإدارة",
+    "ai_code_desc": "حول تجربة تناول الطعام الخاصة بك مع منصة خدمات التوصيل المهنية. توصيل سريع، تتبع في الوقت الفعلي، وخدمة موثوقة تجلب وجبات عالية الجودة مباشرة إلى باب منزلك مع لوجستيات ذكية ورضا العملاء.",
+    "ai_feature1": "توصيل سريع وموثوق",
+    "ai_feature2": "تتبع الطلبات في الوقت الفعلي",
+    "ai_feature3": "تغطية متعددة المواقع",
+    "ai_feature4": "تحسين المسارات الذكي",
+    "ai_feature5": "ضمان الجودة والدعم",
+    "ai_explore_btn": "اطلب التوصيل",
+    "ai_get_started_btn": "اتصل للتوصيل",
+    "ai_features_badge": "ميزات التوصيل",
+    "ai_features_title": "قدرات خدمة التوصيل المهنية",
+    "ai_features_desc": "توفر منصة خدمات التوصيل لدينا توصيل سريع، تتبع في الوقت الفعلي، تغطية متعددة المواقع، وتحسين المسارات الذكي. حول تجربة تناول الطعام الخاصة بك مع خدمات التوصيل الموثوقة التي تجلب وجبات عالية الجودة مباشرة إلى باب منزلك مع لوجستيات ذكية ورضا العملاء.",
+    "ai_feature1_title": "توصيل سريع وموثوق",
+    "ai_feature1_desc": "اختبر توصيل الطعام السريع والموثوق مع فريق التوصيل المهني لدينا. نضمن وصول وجباتك ساخنة وطازجة وفي الوقت المحدد، في كل مرة مع ضمان أوقات التوصيل.",
+    "ai_feature2_title": "تتبع الطلبات في الوقت الفعلي",
+    "ai_feature2_desc": "تتبع توصيلك في الوقت الفعلي مع نظام التتبع المتقدم بالـ GPS لدينا. راقب طلبك من التحضير إلى التوصيل مع تحديثات مباشرة وأوقات وصول متوقعة.",
+    "ai_feature3_title": "تغطية متعددة المواقع",
+    "ai_feature3_desc": "استمتع بخدمات التوصيل عبر مواقع متعددة مع شبكة التغطية الواسعة لدينا. نقدم التوصيل إلى المنازل والمكاتب ومواقع مختلفة مع جودة وخدمة متسقة.",
+    "ai_showcase_badge": "عرض تجربة التوصيل",
+    "ai_showcase_title": "حول تجربة التوصيل الخاصة بك",
+    "ai_showcase_desc": "اختبر مستقبل توصيل الطعام مع منصتنا المتقدمة التي تحدث ثورة في كيفية طلب وتتبع واستلام وجبات عالية الجودة مع لوجستيات ذكية وتحديثات في الوقت الفعلي.",
+    "ai_step1_title": "وضع الطلب بسهولة",
+    "ai_step1_desc": "ضع طلبك بسهولة من خلال منصتنا سهلة الاستخدام مع خيارات قائمة مفصلة، خيارات التخصيص، ومعالجة دفع آمنة. اختر أطباقك المفضلة وحدد تفضيلات التوصيل لتجربة طلب سلسة.",
+    "ai_step2_title": "تحضير الطعام الطازج",
+    "ai_step2_desc": "يعد طهاةنا المحترفون طلبك بمكونات طازجة واهتمام بالتفاصيل. كل طبق مصنوع بعناية للحفاظ على معايير الجودة العالية، مما يضمن أن وجبتك طعمها جيد مثل تناول الطعام في المطعم.",
+    "ai_step3_title": "التوصيل الذكي والتتبع",
+    "ai_step3_desc": "تتبع توصيلك في الوقت الفعلي مع نظام الـ GPS المتقدم وتحسين المسارات الذكي لدينا. راقب تقدم طلبك من المطبخ إلى باب منزلك مع تحديثات مباشرة وأوقات وصول متوقعة.",
+    "ai_step4_title": "تجربة التوصيل عالية الجودة",
+    "ai_step4_desc": "استلم طلبك مع خدمة مهنية وضمان الجودة. يضمن فريق التوصيل لدينا وصول طعامك ساخن وطازج ومعبأ بشكل صحيح، مما يوفر تجربة تناول طعام عالية الجودة في راحة منزلك.",
+    "ai_showcase_btn": "اطلب التوصيل الآن",
+    "ai_benefits_badge": "فوائد التوصيل",
+    "ai_benefits_title": "لماذا تختار خدمات التوصيل لدينا",
+    "ai_benefits_desc": "اكتشف الفوائد التحويلية التي تجلبها خدمات التوصيل لدينا لتجربة تناول الطعام والراحة والرضا.",
+    "ai_benefit1_title": "توصيل في 30 دقيقة",
+    "ai_benefit1_desc": "احصل على طعامك في 30 دقيقة فقط مع نظام التوصيل السريع والفعال لدينا. مساراتنا المحسنة وسائقونا المحترفون يضمنون توصيل سريع دون المساس بجودة الطعام.",
+    "ai_benefit2_title": "ضمان الجودة",
+    "ai_benefit2_desc": "كل طلب معبأ بعناية ومُسلم مع ضمان الجودة. نضمن وصول طعامك ساخن وطازج وتماماً كما طلبت مع معايير التعبئة والمعالجة المهنية لدينا.",
+    "ai_benefit3_title": "التتبع في الوقت الفعلي",
+    "ai_benefit3_desc": "تتبع توصيلك في الوقت الفعلي مع نظام التتبع المتقدم بالـ GPS لدينا. راقب طلبك من التحضير إلى التوصيل مع تحديثات مباشرة وأوقات وصول دقيقة.",
+    "ai_benefit4_title": "منطقة تغطية واسعة",
+    "ai_benefit4_desc": "نقدم التوصيل إلى منطقة تغطية واسعة تشمل المنازل والمكاتب ومواقع مختلفة. شبكة التوصيل الواسعة لدينا تضمن جودة خدمة متسقة عبر جميع مناطق التوصيل.",
+    "ai_benefit5_title": "الطلب السهل",
+    "ai_benefit5_desc": "اطلب بسهولة من خلال منصتنا سهلة الاستخدام مع خيارات قائمة مفصلة، خيارات التخصيص، ومعالجة دفع آمنة. استمتع بتجربة طلب سلسة من أي مكان.",
+    "ai_benefit6_title": "قيمة عظيمة",
+    "ai_benefit6_desc": "استمتع بقيمة عظيمة مع رسوم توصيل تنافسية وبدون رسوم مخفية. تسعيرنا الشفاف يضمن حصولك على خدمة ممتازة بأسعار عادلة مع عروض وخصومات منتظمة.",
+    "ai_stat1_title": "دقيقة توصيل",
+    "ai_stat1_desc": "ضمان متوسط وقت التوصيل",
+    "ai_stat2_title": "رضا العملاء",
+    "ai_stat2_desc": "عملاء سعداء بخدمة التوصيل لدينا",
+    "ai_stat3_title": "خدمة متاحة",
+    "ai_stat3_desc": "خدمة توصيل على مدار الساعة",
+    "ai_contact_badge": "مستعد للطلب؟",
+    "ai_contact_heading": "ابدأ تجربة التوصيل الخاصة بك",
+    "ai_contact_desc": "انضم إلى آلاف العملاء الذين يستمتعون بالفعل بتوصيل الطعام السريع والموثوق وعالي الجودة مع خدمات التوصيل المهنية لدينا. اطلب وجباتك المفضلة اليوم.",
+    "ai_contact_btn": "اطلب التوصيل الآن",
+    "ai_explore_solutions": "استكشف خيارات التوصيل",
 
-    "footer_about": "منصة أدوات الذكاء الاصطناعي الرائدة، تمكّن الشركات من خلال التعلم الآلي والأتمتة والتحليلات التنبؤية والحلول الذكية لدفع الابتكار والنمو.",
+    "footer_about": "منصة تعليم رائدة تمكّن المتعلمين من خلال دورات شاملة، وتعليم خبراء، وبرامج تركّز على المسار المهني لقيادة النمو والنجاح.",
     "footer_quicklinks": "روابط سريعة",
     "footer_home": "الرئيسية",
     "footer_home2": "الصفحة الرئيسية 2",
@@ -428,64 +943,19 @@ const translations = {
     "footer_blog": "مدونة",
     "footer_contact": "اتصل بنا",
     "footer_services_title": "الخدمات",
-    "footer_service1": "البرمجة والتطوير",
-    "footer_service2": "علم البيانات والتحليلات",
-    "footer_service3": "التسويق الرقمي",
-    "footer_service4": "الأعمال والريادة",
-    "footer_service5": "الحوسبة السحابية وعمليات التطوير",
-    "footer_service6": "تطوير المسار المهني والمهارات الشخصية",
+    "footer_service1": "مساعد البرمجة",
+    "footer_service2": "تحليل البيانات",
+    "footer_service3": "تسويق المحتوى",
+    "footer_service4": "ذكاء الأعمال",
+    "footer_service5": "البنية التحتية السحابية",
+    "footer_service6": "الإنتاجية",
     "footer_contactinfo": "معلومات الاتصال",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 حيدر أباد، الهند",
     "footer_rights": "© 2025 Stackly. جميع الحقوق محفوظة.",
   
-    "hero_title": "دورات الحوسبة السحابية وعمليات التطوير",
-    "sec2_heading": "أتقن البنية التحتية السحابية وهندسة عمليات التطوير",
-    "sec2_para": "تعلّم أساسيات الحوسبة السحابية وممارسات عمليات التطوير وأتمتة البنية التحتية. أتقن AWS وAzure وDocker وKubernetes وخطوط أنابيب CI/CD لبناء تطبيقات سحابية قابلة للتوسع وموثوقة وآمنة.",
-    "sec2_point1": "أساسيات الحوسبة السحابية",
-    "sec2_point2": "عمليات التطوير وخطوط أنابيب CI/CD",
-    "sec2_point3": "الحاويات والتنسيق",
-    "sec2_point4": "البنية التحتية ككود",
-    "sec2_point5": "أمان ومراقبة السحابة",
-    "sec2_btn1": "استكشف الدورات",
-    "sec2_btn2": "سجّل الآن",
-    "sec3_heading": "ماذا ستتعلّم",
-    "sec3_para": "منهج شامل يغطي الحوسبة السحابية وممارسات عمليات التطوير وأتمتة البنية التحتية. تعلّم تصميم ونشر وإدارة الحلول السحابية القابلة للتوسع باستخدام أدوات ومعايير الصناعة.",
-    "sec3_card1_title": "أساسيات الحوسبة السحابية",
-    "sec3_card1_para": "أتقن خدمات AWS وAzure وGCP بما في ذلك الحوسبة والتخزين والشبكات وحلول قواعد البيانات للتطبيقات القابلة للتوسع.",
-    "sec3_card2_title": "عمليات التطوير وCI/CD",
-    "sec3_card2_para": "تعلّم التكامل المستمر وخطوط أنابيب النشر وأدوات الأتمتة مثل Jenkins وGitLab CI وGitHub Actions.",
-    "sec3_card3_title": "الحاويات والتنسيق",
-    "sec3_card3_para": "أتقن حاويات Docker وتنسيق Kubernetes لنشر وإدارة التطبيقات القابلة للتوسع والمحمولة.",
-    "sec4_heading": "رحلة التعلم الخاصة بك",
-    "sec4_para": "تقدم من أساسيات السحابة إلى ممارسات عمليات التطوير المتقدمة. تتضمن كل وحدة مختبرات عملية ومشاريع حقيقية وأدوات الصناعة لبناء المهارات العملية والثقة في التقنيات السحابية.",
-    "sec4_intro": "تعلّم بالممارسة: انشر تطبيقات حقيقية وكون البنية التحتية وابني معرض أعمال يوضح خبرتك في الحوسبة السحابية وعمليات التطوير لأصحاب العمل المحتملين.",
-    "sec4_step1": "أساسيات السحابة",
-    "sec4_step2": "البنية التحتية ككود",
-    "sec4_step3": "الحاويات وDocker",
-    "sec4_step4": "تنسيق Kubernetes",
-    "sec4_step5": "CI/CD وخطوط أنابيب عمليات التطوير",
-    "sec4_step6": "أمان ومراقبة السحابة",
-    "sec5_heading": "وحدات الدورة",
-    "sec5_para": "وحدات أساسية مصممة لبناء مهارات الحوسبة السحابية وعمليات التطوير الشاملة لأدوار البنية التحتية الحديثة والتقدم المهني في التقنيات السحابية.",
-    "sec5_card1_title": "الحوسبة السحابية",
-    "sec5_card1_para": "أتقن خدمات AWS وAzure وGCP بما في ذلك الحوسبة والتخزين والشبكات وحلول قواعد البيانات للتطبيقات القابلة للتوسع.",
-    "sec5_card2_title": "عمليات التطوير والأتمتة",
-    "sec5_card2_para": "تعلّم التكامل المستمر وخطوط أنابيب النشر وأدوات الأتمتة مثل Jenkins وGitLab CI وGitHub Actions.",
-    "sec5_card3_title": "الحاويات",
-    "sec5_card3_para": "أتقن حاويات Docker وتنسيق Kubernetes لنشر وإدارة التطبيقات القابلة للتوسع والمحمولة.",
-    "sec5_card4_title": "البنية التحتية ككود",
-    "sec5_card4_para": "تعلّم Terraform وCloudFormation وأدوات IaC أخرى لأتمتة توفير وإدارة البنية التحتية.",
-    "sec6_heading": "لماذا يثق المتعلّمون ببرنامجنا",
-    "sec6_para": "مدرّسون خبراء ومختبرات عملية ومشاريع حقيقية. ابني الثقة من خلال النشرات السحابية العملية ورؤى الصناعة التي تعدّك للنجاح في هندسة السحابة.",
-    "sec6_card1_title": "مشاريع سحابية عملية",
-    "sec6_card1_para": "انشر تطبيقات حقيقية وكون البنية التحتية وابني معرض أعمال يوضح مهاراتك في الحوسبة السحابية وعمليات التطوير.",
-    "sec6_card2_title": "الدعم المهني",
-    "sec6_card2_para": "مراجعات المعرض وتحضير المقابلات وروابط الصناعة لمساعدتك في الحصول على دور هندسة السحابة المثالي.",
-    "sec7_heading": "جاهز لبدء الحوسبة السحابية وعمليات التطوير؟",
-    "sec7_para": "سجّل اليوم لبناء مهارات سحابية جاهزة للعمل مع مشاريع موجّهة وإرشاد من خبراء.",
-    "sec7_btn": "ابدأ التعلّم",
+    
 
      },
   he: {
@@ -495,12 +965,12 @@ const translations = {
     "about": "אודות",
     "services": "שירותים",
     "allServices": "כל השירותים",
-    "service_1": "שירות_1",
-    "service_2": "שירות_2",
-    "service_3": "שירות_3",
-    "service_4": "שירות_4",
-    "service_5": "שירות_5",
-    "service_6": "שירות_6",
+    "service_1": "עוזר תכנות",
+    "service_2": "ניתוח נתונים",
+    "service_3": "שיווק תוכן",
+    "service_4": "בינה עסקית",
+    "service_5": "תשתית ענן",
+    "service_6": "פרודוקטיביות",
     "blog": "בלוג",
     "allPosts": "כל הפוסטים",
     "blog_1": "בלוג_1",
@@ -508,6 +978,66 @@ const translations = {
     "blog_3": "בלוג_3",
     "contact": "צור קשר",
     "logout": "התנתק",
+    
+    // Service5 Page Content - Hebrew
+    "hero_title": "שירותי משלוחים",
+    "ai_code_badge": "שירותי משלוחים",
+    "ai_code_heading": "שירותי משלוחים מקצועיים וניהול",
+    "ai_code_desc": "שנה את חוויית האכילה שלך עם פלטפורמת שירותי המשלוחים המקצועית שלנו. משלוח מהיר, מעקב בזמן אמת, ושירות אמין שמביא ארוחות איכותיות ישירות לפתח ביתך עם לוגיסטיקה חכמה ושביעות רצון לקוחות.",
+    "ai_feature1": "משלוח מהיר ואמין",
+    "ai_feature2": "מעקב הזמנות בזמן אמת",
+    "ai_feature3": "כיסוי רב-מיקומי",
+    "ai_feature4": "אופטימיזציה חכמה של מסלולים",
+    "ai_feature5": "הבטחת איכות ותמיכה",
+    "ai_explore_btn": "הזמן משלוח",
+    "ai_get_started_btn": "התקשר למשלוח",
+    "ai_features_badge": "תכונות משלוח",
+    "ai_features_title": "יכולות שירות משלוחים מקצועי",
+    "ai_features_desc": "פלטפורמת שירותי המשלוחים שלנו מספקת משלוח מהיר, מעקב בזמן אמת, כיסוי רב-מיקומי, ואופטימיזציה חכמה של מסלולים. שנה את חוויית האכילה שלך עם שירותי משלוחים אמינים שמביאים ארוחות איכותיות ישירות לפתח ביתך עם לוגיסטיקה חכמה ושביעות רצון לקוחות.",
+    "ai_feature1_title": "משלוח מהיר ואמין",
+    "ai_feature1_desc": "חווה משלוח אוכל מהיר ואמין עם צוות המשלוחים המקצועי שלנו. אנו מבטיחים שהארוחות שלך יגיעו חמות, טריות ובזמן, בכל פעם עם חלונות משלוח מובטחים.",
+    "ai_feature2_title": "מעקב הזמנות בזמן אמת",
+    "ai_feature2_desc": "עקוב אחר המשלוח שלך בזמן אמת עם מערכת המעקב המתקדמת שלנו ב-GPS. עקוב אחר ההזמנה שלך מההכנה ועד המשלוח עם עדכונים חיים וזמני הגעה משוערים.",
+    "ai_feature3_title": "כיסוי רב-מיקומי",
+    "ai_feature3_desc": "הנאה משירותי משלוחים במיקומים מרובים עם רשת הכיסוי הנרחבת שלנו. אנו מספקים משלוח לבתים, משרדים ומיקומים שונים עם איכות ושירות עקביים.",
+    "ai_showcase_badge": "תצוגת חוויית משלוחים",
+    "ai_showcase_title": "שנה את חוויית המשלוחים שלך",
+    "ai_showcase_desc": "חווה את עתיד משלוחי האוכל עם הפלטפורמה המתקדמת שלנו שמחוללת מהפכה באופן שבו אתה מזמין, עוקב ומקבל ארוחות איכותיות עם לוגיסטיקה חכמה ועדכונים בזמן אמת.",
+    "ai_step1_title": "הזמנה קלה",
+    "ai_step1_desc": "הזמן בקלות דרך הפלטפורמה הידידותית שלנו עם אפשרויות תפריט מפורטות, אפשרויות התאמה אישית ועיבוד תשלום מאובטח. בחר את המנות המועדפות עליך וציין העדפות משלוח לחוויית הזמנה חלקה.",
+    "ai_step2_title": "הכנת אוכל טרי",
+    "ai_step2_desc": "השפים המקצועיים שלנו מכינים את ההזמנה שלך עם מרכיבים טריים ותשומת לב לפרטים. כל מנה מעוצבת בקפידה לשמירה על סטנדרטי איכות גבוהה, ומבטיחה שהארוחה שלך תטעם טוב כמו אכילה במסעדה.",
+    "ai_step3_title": "משלוח חכם ומעקב",
+    "ai_step3_desc": "עקוב אחר המשלוח שלך בזמן אמת עם מערכת ה-GPS המתקדמת שלנו ואופטימיזציה חכמה של מסלולים. עקוב אחר התקדמות ההזמנה שלך מהמטבח ועד לפתח ביתך עם עדכונים חיים וזמני הגעה משוערים.",
+    "ai_step4_title": "חוויית משלוח איכותית",
+    "ai_step4_desc": "קבל את ההזמנה שלך עם שירות מקצועי והבטחת איכות. צוות המשלוחים שלנו מבטיח שהאוכל שלך יגיע חם, טרי וארוז כראוי, ומספק חוויית אכילה איכותית בנוחות ביתך.",
+    "ai_showcase_btn": "הזמן משלוח עכשיו",
+    "ai_benefits_badge": "יתרונות משלוחים",
+    "ai_benefits_title": "למה לבחור בשירותי המשלוחים שלנו",
+    "ai_benefits_desc": "גלה את היתרונות המהפכניים ששירותי המשלוחים שלנו מביאים לחוויית האכילה, הנוחות והשביעות רצון שלך.",
+    "ai_benefit1_title": "משלוח ב-30 דקות",
+    "ai_benefit1_desc": "קבל את האוכל שלך תוך 30 דקות בלבד עם מערכת המשלוחים המהירה והיעילה שלנו. המסלולים המאופטמים שלנו והנהגים המקצועיים מבטיחים משלוח מהיר ללא פשרה על איכות האוכל.",
+    "ai_benefit2_title": "הבטחת איכות",
+    "ai_benefit2_desc": "כל הזמנה ארוזה בקפידה ונמסרת עם הבטחת איכות. אנו מבטיחים שהאוכל שלך יגיע חם, טרי ובדיוק כפי שהזמנת עם סטנדרטי האריזה והטיפול המקצועיים שלנו.",
+    "ai_benefit3_title": "מעקב בזמן אמת",
+    "ai_benefit3_desc": "עקוב אחר המשלוח שלך בזמן אמת עם מערכת המעקב המתקדמת שלנו ב-GPS. עקוב אחר ההזמנה שלך מההכנה ועד המשלוח עם עדכונים חיים וזמני הגעה מדויקים.",
+    "ai_benefit4_title": "אזור כיסוי רחב",
+    "ai_benefit4_desc": "אנו מספקים משלוח לאזור כיסוי רחב הכולל בתים, משרדים ומיקומים שונים. רשת המשלוחים הנרחבת שלנו מבטיחה איכות שירות עקבית בכל אזורי המשלוח.",
+    "ai_benefit5_title": "הזמנה קלה",
+    "ai_benefit5_desc": "הזמן בקלות דרך הפלטפורמה הידידותית שלנו עם אפשרויות תפריט מפורטות, אפשרויות התאמה אישית ועיבוד תשלום מאובטח. הנאה מחוויית הזמנה חלקה מכל מקום.",
+    "ai_benefit6_title": "ערך מצוין",
+    "ai_benefit6_desc": "הנאה מערך מצוין עם דמי משלוח תחרותיים וללא עמלות נסתרות. התמחור השקוף שלנו מבטיח שתקבל שירות מעולה במחירים הוגנים עם מבצעים והנחות קבועים.",
+    "ai_stat1_title": "דקות משלוח",
+    "ai_stat1_desc": "הבטחת זמן משלוח ממוצע",
+    "ai_stat2_title": "שביעות רצון לקוחות",
+    "ai_stat2_desc": "לקוחות מרוצים עם שירות המשלוחים שלנו",
+    "ai_stat3_title": "שירות זמין",
+    "ai_stat3_desc": "שירות משלוחים מסביב לשעון",
+    "ai_contact_badge": "מוכן להזמין?",
+    "ai_contact_heading": "התחל את חוויית המשלוחים שלך",
+    "ai_contact_desc": "הצטרף לאלפי לקוחות שכבר נהנים ממשלוח אוכל מהיר, אמין ואיכותי עם שירותי המשלוחים המקצועיים שלנו. הזמן את המנות המועדפות עליך היום.",
+    "ai_contact_btn": "הזמן משלוח עכשיו",
+    "ai_explore_solutions": "חקור אפשרויות משלוחים",
 
     "footer_about": "פלטפורמת חינוך מובילה, המעצימה לומדים באמצעות קורסים מקיפים, הוראה מקצועית ותוכניות ממוקדות‑קריירה לצמיחה והצלחה.",
     "footer_quicklinks": "קישורים מהירים",
@@ -518,64 +1048,18 @@ const translations = {
     "footer_blog": "בלוג",
     "footer_contact": "צור קשר",
     "footer_services_title": "שירותים",
-    "footer_service1": "למידת מכונה",
+    "footer_service1": "עוזר תכנות",
     "footer_service2": "ניתוח נתונים",
-    "footer_service3": "אוטומציה של בינה מלאכותית",
-    "footer_service4": "מודלים חיזויים",
-    "footer_service5": "בינה מלאכותית בענן",
-    "footer_service6": "ייעוץ בינה מלאכותית",
+    "footer_service3": "שיווק תוכן",
+    "footer_service4": "בינה עסקית",
+    "footer_service5": "תשתית ענן",
+    "footer_service6": "פרודוקטיביות",
     "footer_contactinfo": "פרטי קשר",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 היידראבאד, הודו",
     "footer_rights": "© 2025 Stackly. כל הזכויות שמורות.",
-     
-    "hero_title": "קורסי חישוב ענן ו-DevOps",
-    "sec2_heading": "שלוט בתשתית ענן והנדסת DevOps",
-    "sec2_para": "למד יסודות חישוב ענן, פרקטיקות DevOps ואוטומציה של תשתית. שלוט ב-AWS, Azure, Docker, Kubernetes וצינורות CI/CD לבניית יישומים ענניים ניתנים להרחבה, אמינים ומאובטחים.",
-    "sec2_point1": "יסודות חישוב ענן",
-    "sec2_point2": "DevOps וצינורות CI/CD",
-    "sec2_point3": "קונטיינריזציה וארגון",
-    "sec2_point4": "תשתית כקוד",
-    "sec2_point5": "אבטחה וניטור ענן",
-    "sec2_btn1": "גלה קורסים",
-    "sec2_btn2": "הירשם עכשיו",
-    "sec3_heading": "מה תלמד",
-    "sec3_para": "תכנית לימודים מקיפה המכסה חישוב ענן, פרקטיקות DevOps ואוטומציה של תשתית. למד לעצב, לפרוס ולנהל פתרונות ענן ניתנים להרחבה באמצעות כלים ותקני תעשייה.",
-    "sec3_card1_title": "יסודות חישוב ענן",
-    "sec3_card1_para": "שלוט בשירותי AWS, Azure ו-GCP כולל חישוב, אחסון, רשתות ופתרונות מסדי נתונים ליישומים ניתנים להרחבה.",
-    "sec3_card2_title": "DevOps ו-CI/CD",
-    "sec3_card2_para": "למד אינטגרציה רציפה, צינורות פריסה וכלי אוטומציה כמו Jenkins, GitLab CI ו-GitHub Actions.",
-    "sec3_card3_title": "קונטיינריזציה וארגון",
-    "sec3_card3_para": "שלוט בקונטיינרים של Docker וארגון Kubernetes לפריסה וניהול יישומים ניתנים להרחבה וניידים.",
-    "sec4_heading": "מסע הלמידה שלך",
-    "sec4_para": "התקדם מיסודות ענן לפרקטיקות DevOps מתקדמות. כל מודול כולל מעבדות מעשיות, פרויקטים אמיתיים וכלי תעשייה לבניית מיומנויות מעשיות וביטחון בטכנולוגיות ענן.",
-    "sec4_intro": "למד על ידי עשייה: פרוס יישומים אמיתיים, הגדר תשתית ובנה תיק עבודות שמדגים את המומחיות שלך בחישוב ענן ו-DevOps למעסיקים פוטנציאליים.",
-    "sec4_step1": "יסודות ענן",
-    "sec4_step2": "תשתית כקוד",
-    "sec4_step3": "קונטיינריזציה ו-Docker",
-    "sec4_step4": "ארגון Kubernetes",
-    "sec4_step5": "CI/CD וצינורות DevOps",
-    "sec4_step6": "אבטחה וניטור ענן",
-    "sec5_heading": "מודולי הקורס",
-    "sec5_para": "מודולים מרכזיים שנועדו לבנות מיומנויות חישוב ענן ו-DevOps מקיפות לתפקידי תשתית מודרניים וקידום קריירה בטכנולוגיות ענן.",
-    "sec5_card1_title": "חישוב ענן",
-    "sec5_card1_para": "שלוט בשירותי AWS, Azure ו-GCP כולל חישוב, אחסון, רשתות ופתרונות מסדי נתונים ליישומים ניתנים להרחבה.",
-    "sec5_card2_title": "DevOps ואוטומציה",
-    "sec5_card2_para": "למד אינטגרציה רציפה, צינורות פריסה וכלי אוטומציה כמו Jenkins, GitLab CI ו-GitHub Actions.",
-    "sec5_card3_title": "קונטיינריזציה",
-    "sec5_card3_para": "שלוט בקונטיינרים של Docker וארגון Kubernetes לפריסה וניהול יישומים ניתנים להרחבה וניידים.",
-    "sec5_card4_title": "תשתית כקוד",
-    "sec5_card4_para": "למד Terraform, CloudFormation וכלי IaC אחרים לאוטומציה של אספקת תשתית וניהול.",
-    "sec6_heading": "למה לומדים סומכים על התכנית שלנו",
-    "sec6_para": "מרצים מומחים, מעבדות מעשיות ופרויקטים אמיתיים. בנה ביטחון דרך פריסות ענן מעשיות ותובנות תעשייה שמכינות אותך להצלחה בהנדסת ענן.",
-    "sec6_card1_title": "פרויקטי ענן מעשיים",
-    "sec6_card1_para": "פרוס יישומים אמיתיים, הגדר תשתית ובנה תיק עבודות שמציג את המיומנויות שלך בחישוב ענן ו-DevOps.",
-    "sec6_card2_title": "תמיכה בקריירה",
-    "sec6_card2_para": "סקירת תיק עבודות, הכנה לראיונות וחיבורי תעשייה לעזור לך להשיג את תפקיד הנדסת הענן החלומי שלך.",
-    "sec7_heading": "מוכן להתחיל חישוב ענן ו-DevOps?",
-    "sec7_para": "הירשם היום לבנות מיומנויות ענן מוכנות לעבודה עם פרויקטים מודרכים והדרכה מומחים.",
-    "sec7_btn": "התחל ללמוד",
+
   }
 };
 
@@ -624,6 +1108,7 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 
 
+
 <!-- 🔷 Protest home page  -->
 
   <script>
@@ -645,7 +1130,36 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-<!-- section: 1 -->
+
+<script>
+// Theme toggle functionality
+document.addEventListener('DOMContentLoaded', function() {
+  const toggleBtn = document.getElementById('toggleBtn');
+  let darkMode = localStorage.getItem('darkMode') === 'true';
+
+  function applyTheme() {
+    if (darkMode) {
+      document.body.classList.add('dark-mode');
+      toggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+    } else {
+      document.body.classList.remove('dark-mode');
+      toggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+    }
+  }
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      darkMode = !darkMode;
+      localStorage.setItem('darkMode', darkMode);
+      applyTheme();
+    });
+    applyTheme();
+  }
+});
+</script>
+
+
+<!-- Section : 1 -->
 
 <style>
 
@@ -655,7 +1169,7 @@ document.addEventListener("DOMContentLoaded", () => {
     width: 100%;
     height: 100vh;
     overflow: hidden;
-    margin-: 0 !important;
+    margin: 0 !important;
   }
 
   .ai-hero-bg-video {
@@ -770,1034 +1284,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-<!-- section: 2 -->
 
-<style>
-:root {
-    --black: #000;
-    --dark-gray: #444;
-    --white: #fff;
-    --blue: #0b1945;
-    --shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-}
-
-/* ===== Base Section ===== */
-.ai-section {
-    width: 100%;
-    padding-top: 30px;
-    padding-bottom: 40px;
-    padding-left: 50px;
-    padding-right: 50px;
-    background-color: var(--white);
-    box-sizing: border-box;
-}
-
-.ai-heading {
-    text-align: center;
-    font-size: 2.8rem;
-    font-weight: 700;
-    margin-bottom: 20px;
-    color: var(--black);
-}
-
-.ai-content {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    align-items: center;
-    justify-content: center;
-}
-
-.ai-text {
-    flex: 1 1 520px;
-    font-size: 1.25rem;
-    line-height: 1.8;
-    color: var(--dark-gray);
-    text-align: justify;
-}
-
-.ai-buttons {
-    display: flex;
-    gap: 1rem;
-    margin-top: 10px;
-}
-
-.ai-buttons .btn {
-    background-color: var(--blue);
-    color: var(--white);
-    padding: 14px 28px;
-    border-radius: 8px;
-    font-size: 1.1rem;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.ai-buttons .btn:hover {
-    background-color: #0b1945;
-}
-
-/* Features List */
-.hero-features {
-    list-style: none;
-    padding: 0;
-    margin: 15px 0;
-}
-
-.hero-features li {
-    font-size: 1.2rem;
-    color: var(--dark-gray);
-    margin-bottom: 14px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.hero-features span {
-    color: var(--blue);
-    font-weight: bold;
-    font-size: 1.3rem;
-}
-
-.ai-image {
-    flex: 1 1 450px;
-    display: flex;
-    justify-content: center;
-}
-
-.ai-image img {
-    width: 100%;
-    height: auto;
-    border-radius: 14px;
-    box-shadow: var(--shadow);
-}
-
-/* ===== Tablet view ===== */
-@media (max-width: 992px) {
-    .ai-section {
-        padding: 40px 35px;
-    }
-
-    .ai-heading {
-        font-size: 2.2rem;
-        margin-bottom: 30px;
-    }
-
-    .ai-text {
-        font-size: 1.1rem;
-        line-height: 1.7;
-    }
-
-    .hero-features li {
-        font-size: 1.05rem;
-    }
-
-    .ai-buttons .btn {
-        font-size: 1rem;
-        padding: 12px 22px;
-    }
-}
-
-/* ===== Mobile view ===== */
-@media (max-width: 600px) {
-    .ai-section {
-        padding: 20px 18px;
-    }
-
-    .ai-heading {
-        font-size: 1.6rem;
-        line-height: 1.4;
-        margin-bottom: 20px;
-    }
-
-    .ai-content {
-        flex-direction: column;
-        gap: 25px;
-    }
-
-    .ai-text {
-        font-size: 1rem;
-        line-height: 1.6;
-    }
-
-    .hero-features {
-        margin: 15px 0;
-    }
-
-    .hero-features li {
-        font-size: 0.95rem;
-        margin-bottom: 10px;
-    }
-
-    .ai-buttons {
-        flex-direction: column;
-        width: 100%;
-        gap: 12px;
-        margin: 0;
-    }
-
-    .ai-buttons .btn {
-        width: 100%;
-        text-align: center;
-    }
-
-    .ai-image img {
-        border-radius: 10px;
-        margin: 0;
-    }
-}
-</style>
-
-    
-   
-
-  <!-- Section :  3-->
-
-<style>
-/* Section Styling */
-.advanced-features {
-  width: 100%;
-  background: #edf0ee;
-  padding: 50px 20px;
-  box-sizing: border-box;
-}
-
-.advanced-features-container {
-  max-width: 1450px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-/* Section Header */
-.features-header {
-  max-width: 900px;
-  margin: 0 auto 40px auto;
-}
-
-.features-header h2 {
-  font-size: 2.5rem;
-  color: #000;
-  margin-bottom: 15px;
-  font-weight: 700;
-}
-
-.features-header p {
-  font-size: 1.1rem;
-  color: #333;
-  line-height: 1.8;
-}
-
-/* Features Grid */
-.features-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 25px;
-}
-
-/* Feature Box */
-.feature-box {
-  background: #fff;
-  padding: 25px 20px;
-  border-radius: 16px;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  text-align: left;
-}
-
-.feature-box:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
-}
-
-.feature-icon {
-  font-size: 2.2rem;
-  color: #0b1945; /* golden theme */
-  margin-bottom: 15px;
-}
-
-.feature-box h3 {
-  font-size: 1.4rem;
-  color: #000;
-  margin-bottom: 10px;
-}
-
-.feature-box p {
-  font-size: 0.95rem;
-  color: #333;
-  line-height: 1.6;
-}
-
-/* Animations */
-.fade-in-up {
-  opacity: 0;
-  transform: translateY(40px);
-  animation: fadeUp 1s forwards;
-}
-
-.fade-in-up.delay-1 { animation-delay: 0.3s; }
-.fade-in-up.delay-2 { animation-delay: 0.6s; }
-.fade-in-up.delay-3 { animation-delay: 0.9s; }
-
-@keyframes fadeUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Responsive Tweaks */
-@media (max-width: 991px) {
-  .features-header h2 {
-    font-size: 2rem;
-  }
-  .features-header p {
-    font-size: 1rem;
-  }
-  .feature-box {
-    text-align: center;
-    padding: 20px 15px;
-  }
-  .feature-box h3 {
-    font-size: 1.2rem;
-  }
-  .feature-box p {
-    font-size: 0.9rem;
-  }
-}
-
-@media (max-width: 576px) {
-  .advanced-features {
-    padding: 40px 15px;
-  }
-  .features-header h2 {
-    font-size: 1.6rem;
-  }
-  .features-header p {
-    font-size: 0.9rem;
-  }
-  .features-cards {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-}
-</style>
-
-
-
-
-   
-
-<!-- Section : 4 -->
-
-
-<style>
-/* Section Base */
-.development-process {
-  width: 100%;
-  background: #ffffff; /* updated background */
-  padding: 30px 20px 50px;
-  box-sizing: border-box;
-}
-
-.development-process-container {
-  max-width: 1450px;
-  margin: 0 auto;
-}
-
-/* Top Heading */
-.process-header {
-  text-align: center;
-  margin-bottom: 40px;
-}
-.process-header h2 {
-  font-size: 2.2rem;
-  color: #000;
-  margin-bottom: 12px;
-  font-weight: 700;
-}
-.process-header p {
-  font-size: 1rem;
-  color: #333;
-  max-width: 750px;
-  margin: 0 auto;
-  line-height: 1.6;
-}
-
-/* Content Row */
-.process-row {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 40px;
-  flex-wrap: wrap;
-}
-
-/* Image */
-.process-image {
-  flex: 1 1 600px;
-  text-align: center;
-}
-.process-image img {
-  max-width: 100%;
-  border-radius: 16px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
-}
-
-/* Right Content */
-.process-content {
-  flex: 1 1 600px;
-}
-.process-intro {
-  font-size: 1.05rem;
-  color: #333;
-  margin-bottom: 25px;
-  line-height: 1.6;
-  text-align: justify;
-}
-
-/* Steps */
-.process-steps .step {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 16px;
-}
-.step-number {
-  background: #0b1945; /* updated golden accent */
-  color: #fff;
-  font-weight: 700;
-  font-size: 1rem;
-  width: 38px;
-  height: 38px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-.step p {
-  margin: 0;
-  font-size: 1rem;
-  color: #000;
-  line-height: 1.5;
-}
-
-/* Animations */
-.fade-in-up {
-  opacity: 0;
-  transform: translateY(40px);
-  animation: fadeUp 1s forwards;
-}
-.fade-in-up.delay-1 { animation-delay: 0.4s; }
-@keyframes fadeUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-.slide-in-right {
-  opacity: 0;
-  transform: translateX(60px);
-  animation: slideRight 1s forwards;
-}
-@keyframes slideRight {
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-/* Responsive */
-@media (max-width: 992px) {
-  .process-row {
-    flex-direction: column;
-    text-align: center;
-    gap: 30px;
-  }
-
-  .process-image,
-  .process-content {
-    flex: 1 1 auto;
-    width: 100%;
-    max-width: 100%;
-  }
-
-  .process-image img {
-    width: 100%;
-    height: auto;
-    border-radius: 15px;
-  }
-
-  .process-content {
-    text-align: left;
-    margin: 0 auto;
-    padding: 0 15px;
-  }
-}
-
-@media (max-width: 600px) {
-  .development-process {
-    padding: 20px 15px 40px;
-  }
-  .process-header h2 {
-    font-size: 1.6rem;
-  }
-  .process-header p {
-    font-size: 0.95rem;
-  }
-  .process-intro {
-    font-size: 0.95rem;
-    line-height: 1.5;
-  }
-  .process-steps .step {
-    gap: 10px;
-  }
-  .step-number {
-    width: 32px;
-    height: 32px;
-    font-size: 0.9rem;
-  }
-  .step p {
-    font-size: 0.95rem;
-  }
-}
-</style>
-
-
-  
-
- <!-- Section : 5 -->
-
-<style>
-/* Section Styling */
-.service-showcase {
-  width: 100%;
-  padding: 50px;
-  background: #edf0ee;
-  display: flex;
-  justify-content: center;
-}
-
-.service-container {
-  max-width: 1450px;
-  width: 100%;
-  text-align: center;
-}
-
-/* Header */
-.service-header h2 {
-  font-size: 2.5rem;
-  color: #000;
-  margin-bottom: 15px;
-}
-
-.service-header p {
-  font-size: 1.1rem;
-  color: #333;
-  max-width: 800px;
-  margin: 0 auto 40px;
-  line-height: 1.6;
-}
-
-/* Grid */
-.service-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 30px;
-}
-
-/* Card */
-.service-card {
-  background: #fff;
-  padding: 30px;
-  border-radius: 15px;
-  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  text-align: left;
-}
-
-.service-card h3 {
-  font-size: 1.5rem;
-  color: #0b1945; /* gold accent */
-  margin-bottom: 10px;
-}
-
-.service-card p {
-  font-size: 1rem;
-  color: #000;
-  line-height: 1.6;
-}
-
-.service-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
-}
-
-/* Animations */
-.animate-fade-up {
-  opacity: 0;
-  transform: translateY(30px);
-  animation: fadeUp 0.8s forwards;
-}
-
-.animate-slide-up {
-  opacity: 0;
-  transform: translateY(40px);
-  animation: slideUp 0.9s forwards;
-}
-
-.animate-slide-up.delay-1 { animation-delay: 0.2s; }
-.animate-slide-up.delay-2 { animation-delay: 0.4s; }
-.animate-slide-up.delay-3 { animation-delay: 0.6s; }
-.animate-slide-up.delay-4 { animation-delay: 0.8s; }
-
-@keyframes fadeUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes slideUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* ✅ Mobile View */
-@media (max-width: 768px) {
-  .service-showcase {
-    padding: 30px 20px;
-  }
-
-  .service-header h2 {
-    font-size: 1.8rem;
-  }
-
-  .service-header p {
-    font-size: 1rem;
-    margin-bottom: 25px;
-    padding: 0 10px;
-  }
-
-  .service-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .service-card {
-    padding: 20px;
-    text-align: center;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  }
-
-  .service-card h3 {
-    font-size: 1.3rem;
-  }
-
-  .service-card p {
-    font-size: 0.95rem;
-    line-height: 1.5;
-  }
-}
-</style>
-
-
-
-
-
-
-<!-- Section : 6 -->
-
-
-<style>
-/* Section Styling */
-.bookkeeping-services {
-  width: 100%;
-  padding: 40px 50px;
-  background: #ffffff;
-  display: flex;
-  justify-content: center;
-}
-
-.services-container {
-  max-width: 1450px;
-  width: 100%;
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  align-items: center;
-  gap: 40px;
-}
-
-/* Image */
-.services-image img {
-  width: 100%;
-  height: auto;
-  border-radius: 20px;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
-  transition: transform 0.4s ease;
-  display: block;
-}
-.services-image img:hover {
-  transform: scale(1.03);
-}
-
-/* Content */
-.services-content h2 {
-  font-size: 2.5rem;
-  color: #000;
-  margin-bottom: 10px;
-}
-
-.services-content p {
-  font-size: 1.1rem;
-  color: #333;
-  margin-bottom: 20px;
-  line-height: 1.7;
-}
-
-/* Service Cards */
-.service-card {
-  background: #fff;
-  padding: 25px;
-  border-radius: 16px;
-  margin-bottom: 15px;
-  position: relative;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  border: 5px solid #0b1945;
-}
-
-
-
-.service-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
-}
-
-.service-card h3 {
-  font-size: 1.2rem;
-  color: #0b1945;
-  margin-bottom: 8px;
-}
-.service-card p {
-  font-size: 1rem;
-  color: #000;
-  line-height: 1.6;
-}
-
-/* Animations */
-.animate-fade-up {
-  opacity: 0;
-  transform: translateY(25px);
-  animation: fadeUp 0.9s forwards;
-}
-.animate-fade-up.delay-1 { animation-delay: 0.3s; }
-.animate-fade-up.delay-2 { animation-delay: 0.6s; }
-.animate-fade-up.delay-3 { animation-delay: 0.9s; }
-
-.animate-slide-in {
-  opacity: 0;
-  transform: translateX(-40px);
-  animation: slideIn 1s forwards;
-}
-
-@keyframes fadeUp {
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes slideIn {
-  to { opacity: 1; transform: translateX(0); }
-}
-
-/* Responsive Fixes */
-@media (max-width: 1024px) {
-  .services-container {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-  .services-content h2 {
-    font-size: 2rem;
-  }
-}
-
-@media (max-width: 768px) {
-  .bookkeeping-services {
-    padding: 20px;
-  }
-  .services-image img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-  }
-  .services-content h2 {
-    font-size: 1.8rem;
-  }
-  .services-content p {
-    font-size: 1rem;
-  }
-  .service-card {
-    padding: 18px;
-  }
-}
-
-@media (max-width: 480px) {
-  .services-content h2 {
-    font-size: 1.5rem;
-  }
-  .services-content p {
-    font-size: 0.95rem;
-  }
-  .service-card h3 {
-    font-size: 1.05rem;
-  }
-}
-</style>
-
-
-
- <!-- Section : 7 -->
-
-<style>
-    .contact-banner {
-        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
-                    url('https://images.pexels.com/photos/8867275/pexels-photo-8867275.jpeg');
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        text-align: center;
-        color: #ffffff;
-        padding: 80px 20px;
-    }
-
-    .contact-banner-content h2 {
-        font-size: 2.5rem;
-        font-weight: 700;
-        margin-bottom: 1rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 1.2rem;
-        margin-bottom: 2rem;
-        max-width: 700px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .contact-banner .btn-primary {
-        background: #000000;
-        color: #ffffff;
-        padding: 12px 28px;
-        border-radius: 8px;
-        font-weight: 600;
-        text-decoration: none;
-        transition: all 0.3s ease-in-out;
-    }
-
-    .contact-banner .btn-primary:hover {
-        background: #ffffff;
-        color: #000000;
-        transform: translateY(-3px);
-        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    }
-
-    /* Mobile Responsive */
-    @media (max-width: 768px) {
-        .contact-banner {
-            padding: 40px 15px; /* reduce top/bottom padding */
-            background-attachment: scroll; /* prevent issue on mobile */
-        }
-
-        .contact-banner-content h2 {
-            font-size: 1.8rem; /* smaller heading */
-            line-height: 1.4;
-        }
-
-        .contact-banner-content p {
-            font-size: 1rem;
-            line-height: 1.6;
-            padding: 0 10px;
-            text-align: justify;
-        }
-
-        .contact-banner .btn-primary {
-            padding: 10px 20px;
-            font-size: 0.95rem;
-        }
-    }
-</style>
-
-
-
-     <!-- Footer -->
-   <footer class="site-footer">
-  <div class="footer-wrapper">
-    <div class="footer-grid">
-
-      <!-- Brand & About -->
-      <div class="footer-block footer-brand footer-block1">
-        <div class="footer-logo">
-          <img src="assets/images/stackly_logo_transparent.png" alt="logo">
-        </div>
-
-        <p style="text-align: justify;" data-i18n="footer_about">
-          Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.
-        </p>
-
-        <div class="social-links">
-          <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
-          <a href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
-          <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
-          <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-
-      <!-- Quick Links -->
-      <div class="footer-block footer-block2">
-        <h4 data-i18n="footer_quicklinks">Quick Links</h4>
-        <ul>
-          <li><a href="home.html"><span data-i18n="footer_home">Home</span></a></li>
-          <li><a href="home2.html"><span data-i18n="footer_home2">Home 2</span></a></li>
-          <li><a href="about.html"><span data-i18n="footer_aboutus">About Us</span></a></li>
-          <li><a href="services.html"><span data-i18n="footer_services">Services</span></a></li>
-          <li><a href="blog.html"><span data-i18n="footer_blog">Blog</span></a></li>
-          <li><a href="contact.html"><span data-i18n="footer_contact">Contact</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Services -->
-      <div class="footer-block footer-block3">
-        <h4 data-i18n="footer_services_title">Services</h4>
-        <ul>
-          <li><a href="service1.html"><span data-i18n="footer_service1">Programming & Development</span></a></li>
-          <li><a href="service2.html"><span data-i18n="footer_service2">Data Science & Analytics</span></a></li>
-          <li><a href="service3.html"><span data-i18n="footer_service3">Digital Marketing</span></a></li>
-          <li><a href="service4.html"><span data-i18n="footer_service4">Business & Entrepreneurship</span></a></li>
-          <li><a href="service5.html"><span data-i18n="footer_service5">Cloud Computing & DevOps</span></a></li>
-          <li><a href="service6.html"><span data-i18n="footer_service6">Career Development & Soft Skills</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="footer-block footer-block4">
-        <h4 data-i18n="footer_contactinfo">Contact Info</h4>
-        <ul>
-          <li><i class="fas fa-envelope"></i> <span data-i18n="footer_email">contact@stackly.in</span></li>
-          <li><i class="fas fa-phone"></i> <span data-i18n="footer_phone">+1 (555) 123-4567</span></li>
-          <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_location">123 Hyderabad, India</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Bottom -->
-    <div class="footer-bottom-bar">
-      <p data-i18n="footer_rights">&copy; 2025 Stackly. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
-
-
-<!-- Styles -->
-<style>
-.site-footer {
-  background: #0a0a0a;
-  color: #fff;
-  padding: 50px 20px 20px;
-  font-family: Arial, sans-serif;
-}
-
-.footer-wrapper {
-  max-width: 1200px; /* keeps equal left-right padding */
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.footer-block2 {
-  padding-inline-start: 100px; /* works for both ltr & rtl */
-}
-
-.footer-block3 {
-  padding-inline-start: 80px; /* works for both ltr & rtl */
-}
-
-.footer-block4 {
-  padding-inline-start: 60px; /* works for both ltr & rtl */
-}
-
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 40px;
-  margin-bottom: 30px;
-}
-
-
-.footer-block h4 {
-  font-size: 1.2rem;
-  margin-bottom: 15px;
-  color: #f4f4f4;
-}
-
-.footer-block ul {
-  list-style: none;
-  padding: 0;
-}
-
-.footer-block ul li {
-  margin-bottom: 10px;
-  color: #ddd;
-}
-
-.footer-block ul li a {
-  color: #ddd;
-  text-decoration: none;
-  transition: color 0.3s;
-}
-
-.footer-block ul li a:hover {
-  color: #a68e4c;
-}
-
-
-
-
-
-.footer-bottom-bar {
-  text-align: center;
-  border-top: 1px solid rgba(255,255,255,0.1);
-  padding-top: 15px;
-  font-size: 0.9rem;
-  color: #bbb;
-}
-
-/* Responsive */
-@media (max-width: 900px) {
-  .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-  }
-}
-
-@media (max-width: 600px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    text-align: left;
-  }
-  .footer-block2{
-      padding-left: 0px;
-  }
-  .footer-block3{
-      padding-left: 0px;
-  }
-    .footer-block4{
-      padding-left: 0px;
-    }
-}
-</style>
 
 
 </div>
-
     <script src="assets/js/script.js"></script>
 </body>
 </html>
@@ -1833,150 +1323,404 @@ body.dark-mode .avatar-circle {
   color: #181a20 !important;
 }
 
-
-
-body.dark-mode .ai-glow,
+/* Hero Section Dark Mode */
 body.dark-mode .ai-hero-title,
-body.dark-mode .ai-hero-paragraph {
+body.dark-mode .ai-hero-paragraph,
+body.dark-mode .ai-hero-content {
   color: #e0e0e0 !important;
-  text-shadow: none !important;
 }
 
-body.dark-mode .ai-section,
-
-body.dark-mode .service-showcase,
-body.dark-mode .bookkeeping-services,
-body.dark-mode .service-card,
-body.dark-mode .ai-heading,
-body.dark-mode .ai-content,
-body.dark-mode .ai-text,
-body.dark-mode .ai-buttons .btn,
-body.dark-mode .hero-features li,
-body.dark-mode .ai-image img {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
-}
-
-body.dark-mode .ai-buttons .btn {
-  background: #00f7ff !important;
-  color: #181a20 !important;
-}
-
-body.dark-mode .ai-buttons .btn:hover {
+/* AI Code Assistant Section Dark Mode */
+body.dark-mode .ai-code-assistant {
   background: #181a20 !important;
+}
+
+body.dark-mode .ai-code-assistant .text-black {
   color: #00f7ff !important;
 }
 
-body.dark-mode .advanced-features,
-body.dark-mode .advanced-features-container,
-body.dark-mode .features-header,
-body.dark-mode .features-cards,
-body.dark-mode .feature-box,
-body.dark-mode .feature-icon {
+body.dark-mode .ai-code-assistant .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-code-assistant .bg-white {
   background: #23272f !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
 }
 
-body.dark-mode .features-header h2,
-body.dark-mode .feature-box h3 {
+body.dark-mode .ai-code-assistant .bg-gray-100 {
+  background: #1a1d24 !important;
+}
+
+/* AI Development Features Section Dark Mode */
+body.dark-mode .ai-development-features {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .ai-development-features .text-black {
   color: #00f7ff !important;
 }
 
-body.dark-mode .feature-icon {
-  color: #00f7ff !important;
+body.dark-mode .ai-development-features .text-gray-600 {
+  color: #e2e8f0 !important;
 }
 
-body.dark-mode .development-process,
-body.dark-mode .development-process-container,
-body.dark-mode .process-header,
-body.dark-mode .process-row,
-body.dark-mode .process-image img,
-body.dark-mode .process-content,
-body.dark-mode .process-intro,
-body.dark-mode .process-steps .step,
-body.dark-mode .step-number,
-body.dark-mode .step p {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
+body.dark-mode .ai-feature-card {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
 }
 
-body.dark-mode .step-number {
-  background: #00f7ff !important;
-  color: #181a20 !important;
+body.dark-mode .ai-feature-card:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(0, 247, 255, 0.3) !important;
+  box-shadow: 0 8px 20px rgba(0, 247, 255, 0.15) !important;
 }
 
-body.dark-mode .tech-showcase,
-body.dark-mode .tech-container,
-body.dark-mode .tech-header,
-body.dark-mode .tech-grid,
-body.dark-mode .tech-card {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
-}
-
-body.dark-mode .tech-header h2,
-body.dark-mode .tech-card h3 {
-  color: #00f7ff !important;
-}
-
-body.dark-mode .projects-success,
-body.dark-mode .projects-container,
-body.dark-mode .projects-image img,
-body.dark-mode .projects-content,
-body.dark-mode .project-card {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
-}
-
-body.dark-mode .project-card blockquote,
-body.dark-mode .project-card cite,
-body.dark-mode .highlight {
-  color: #00f7ff !important;
-}
-
-
-
-body.dark-mode .contact-banner .btn-primary {
-  background: #00f7ff !important;
-  color: #181a20 !important;
-}
-
-body.dark-mode .contact-banner .btn-primary:hover {
+/* AI Development Showcase Section Dark Mode */
+body.dark-mode .ai-development-showcase {
   background: #181a20 !important;
+}
+
+body.dark-mode .ai-development-showcase .text-black {
   color: #00f7ff !important;
 }
 
-body.dark-mode .footer,
-body.dark-mode .footer-content,
-body.dark-mode .footer-section,
-body.dark-mode .footer-bottom {
+body.dark-mode .ai-development-showcase .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-development-showcase .bg-white {
+  background: #23272f !important;
+}
+
+body.dark-mode .ai-development-showcase .bg-gray-100 {
+  background: #1a1d24 !important;
+}
+
+/* AI Development Benefits Section Dark Mode */
+body.dark-mode .ai-development-benefits {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .ai-development-benefits .text-black {
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-development-benefits .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .benefit-card {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+
+body.dark-mode .benefit-card:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(0, 247, 255, 0.3) !important;
+  box-shadow: 0 8px 20px rgba(0, 247, 255, 0.15) !important;
+}
+
+/* AI Contact Banner Section Dark Mode */
+body.dark-mode .ai-contact-banner {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-black {
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-white {
+  background: #23272f !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-gray-100 {
+  background: #1a1d24 !important;
+}
+
+/* Footer Dark Mode */
+body.dark-mode .ai-footer {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .ai-footer .text-white {
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .text-gray-300 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-400 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer .border-gray-700 {
+  border-color: #374151 !important;
+}
+
+/* Additional Dark Mode Styles for Consistency with Home Page */
+body.dark-mode .text-black {
+  color: #00f7ff !important;
+}
+
+body.dark-mode .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+/* Button Styles */
+body.dark-mode .bg-green-600 {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+}
+
+body.dark-mode .bg-green-600:hover {
+  background: rgba(0, 247, 255, 0.8) !important;
+  box-shadow: 0 4px 12px rgba(0, 247, 255, 0.3) !important;
+}
+
+body.dark-mode .border-green-600 {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: rgba(0, 247, 255, 0.3) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .border-green-600:hover {
+  background: rgba(0, 247, 255, 0.1) !important;
+  border-color: rgba(0, 247, 255, 0.5) !important;
+  color: #ffd700 !important;
+}
+
+/* Badge and Icon Styles */
+body.dark-mode .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
+}
+
+body.dark-mode .text-green-800 {
+  color: #00f7ff !important;
+}
+
+body.dark-mode .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* Icon Colors */
+body.dark-mode .fas,
+body.dark-mode .fab {
+  color: #00f7ff !important;
+}
+
+/* Feature List Text Colors */
+body.dark-mode .text-gray-700 {
+  color: #e2e8f0 !important;
+}
+
+/* Check Icon Circles in Dark Mode - More Specific */
+body.dark-mode .w-6.h-6.bg-green-600.rounded-full {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .w-6.h-6.bg-green-600.rounded-full .text-white {
+  color: #181a20 !important;
+}
+
+/* Floating Elements Dark Mode */
+body.dark-mode .bg-green-500 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .bg-green-400 {
+  background: #00f7ff !important;
+}
+
+/* Floating Elements Text */
+body.dark-mode .absolute .text-white {
+  color: #181a20 !important;
+}
+
+/* Icon Container Backgrounds - Consistent Across All Sections */
+body.dark-mode .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
+}
+
+body.dark-mode .group-hover\:bg-green-200:hover {
+  background: rgba(0, 247, 255, 0.15) !important;
+  border: 1px solid rgba(0, 247, 255, 0.4) !important;
+}
+
+/* Icon Colors - Consistent Across All Sections */
+body.dark-mode .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* Hover Effects for Icons */
+body.dark-mode .group-hover\:text-green-600:hover {
+  color: #00f7ff !important;
+}
+
+/* Icon Container Hover Effects */
+body.dark-mode .group:hover .bg-green-100 {
+  background: rgba(0, 247, 255, 0.15) !important;
+  border: 1px solid rgba(0, 247, 255, 0.4) !important;
+}
+
+/* All Icon Backgrounds - Make them consistent */
+body.dark-mode .w-16.h-16.bg-green-100,
+body.dark-mode .w-12.h-12.bg-green-100,
+body.dark-mode .w-10.h-10.bg-green-100,
+body.dark-mode .w-8.h-8.bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  border: 1px solid rgba(0, 247, 255, 0.3) !important;
+}
+
+/* AI Development Showcase Section - Specific Dark Mode Styles */
+body.dark-mode .ai-development-showcase .bg-gradient-to-br {
+  background: linear-gradient(135deg, #00f7ff, #00d4ff) !important;
+}
+
+body.dark-mode .ai-development-showcase .from-green-50 {
+  background: rgba(0, 247, 255, 0.05) !important;
+}
+
+body.dark-mode .ai-development-showcase .to-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-development-showcase .bg-gradient-to-r {
+  background: linear-gradient(90deg, rgba(0, 247, 255, 0.05), rgba(0, 247, 255, 0.1)) !important;
+}
+
+/* Step Number Circles */
+body.dark-mode .ai-development-showcase .w-6.h-6.bg-green-400 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-development-showcase .w-6.h-6.bg-green-400 .text-white {
+  color: #181a20 !important;
+}
+
+/* Step Icons */
+body.dark-mode .ai-development-showcase .w-20.h-20 .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Development Benefits Section - Specific Dark Mode Styles */
+body.dark-mode .ai-development-benefits .bg-gradient-to-br {
+  background: linear-gradient(135deg, #00f7ff, #00d4ff) !important;
+}
+
+body.dark-mode .ai-development-benefits .w-16.h-16 .text-white {
+  color: #181a20 !important;
+}
+
+/* Stats Section Dark Mode */
+body.dark-mode .ai-development-benefits .border-t {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-development-benefits .border-gray-200 {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* AI Contact Banner Section - Specific Dark Mode Styles */
+body.dark-mode .ai-contact-banner .bg-gradient-to-r {
+  background: linear-gradient(90deg, rgba(0, 247, 255, 0.05), rgba(0, 247, 255, 0.1)) !important;
+}
+
+body.dark-mode .ai-contact-banner .from-green-50 {
+  background: rgba(0, 247, 255, 0.05) !important;
+}
+
+body.dark-mode .ai-contact-banner .to-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* Trust Indicators Dark Mode */
+body.dark-mode .ai-contact-banner .w-8.h-8.bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .w-8.h-8.bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .border-green-200 {
+  border-color: rgba(0, 247, 255, 0.3) !important;
+}
+
+/* Footer Contact Icons Dark Mode */
+body.dark-mode .ai-footer .w-8.h-8.bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .w-8.h-8.bg-green-600 .text-white {
+  color: #181a20 !important;
+}
+
+/* Header Elements Dark Mode */
+body.dark-mode .lang-switcher {
+  background: #23272f !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+body.dark-mode .lang-switcher select {
+  background: #23272f !important;
+  color: #e0e0e0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+body.dark-mode .lang-switcher select option {
   background: #23272f !important;
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .footer-section h3,
-body.dark-mode .footer-section h4,
-body.dark-mode .footer-bottom p {
+/* Mobile Menu Dark Mode */
+body.dark-mode .mobile-menu-wrapper {
+  background: #23272f !important;
+}
+
+body.dark-mode .hamburger-menu {
+  background: #23272f !important;
+}
+
+body.dark-mode .hamburger-menu li a {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .hamburger-menu li a:hover {
   color: #00f7ff !important;
 }
 
-body.dark-mode .social-links a {
+body.dark-mode .mobile-dropdown {
+  background: #1a1d24 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+body.dark-mode .mobile-dropdown li a {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .mobile-dropdown li a:hover {
   color: #00f7ff !important;
 }
-body.dark-mode p {
-  color: #ffffff !important;
+
+/* Hamburger Icon Dark Mode */
+body.dark-mode .hamburger span {
+  background: #e0e0e0 !important;
 }
-body.dark-mode h1,
-body.dark-mode h2,
-body.dark-mode h3,
-body.dark-mode h4,
-body.dark-mode h5,
-body.dark-mode .ai-heading {
-  color: #00f7ff !important;
+
+body.dark-mode .hamburger.active span {
+  background: #00f7ff !important;
 }
+
+
+
 </style>

@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stackly - Education</title>
+    <title>Stackly - Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
@@ -142,108 +143,185 @@
 
 <section class="ai-hero-section">
   <video autoplay muted loop playsinline class="ai-hero-bg-video">
-    <source src="video/site53_v4.mp4" type="video/mp4">
+    <source src="video/site85_v4.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
 
   <div class="ai-hero-overlay">
     <div class="ai-hero-content">
-      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="hero_title">Comprehensive Online Courses & Programs</h1>
+      <h1 class="ai-hero-title ai-glow animate-ai-slide-in" data-i18n="hero_title">Comprehensive Restaurant Services & Dining</h1>
       <p class="ai-hero-paragraph animate-ai-fade-up" data-i18n="hero_para">
-        Discover cutting-edge educational programs that transform your career, boost skills, and revolutionize how you learn and grow professionally.
+        Discover exceptional dining experiences and culinary services that transform your special occasions, create unforgettable memories, and revolutionize how you celebrate and enjoy life.
       </p>
-      <a href="contact.html" class="btn custom-btn" data-i18n="hero_btn">Get In Touch</a>
+      <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors" data-i18n="hero_btn">
+        <i class="fas fa-utensils mr-2"></i>
+        Explore Our Services
+      </a>
 
     </div>
   </div>
 </section>
 
 <!-- Section : 2 -->
-<section class="ai-services-main" id="services-grid">
-  <div class="ai-services-container">
-    <div class="ai-services-header">
-      <h2 data-i18n="services_title">Our Educational Programs & Courses</h2>
-      <p data-i18n="services_desc">
-        We provide cutting-edge educational solutions that transform careers, enhance skills, and revolutionize how you learn with comprehensive courses and expert instruction.
+<!-- AI Services Section -->
+<section class="ai-services-section bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="services_badge">
+        Restaurant Services
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="services_title">
+        Our Culinary Services & Dining Experiences
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="services_desc">
+        We provide exceptional culinary services that transform special occasions, enhance dining experiences, and revolutionize how you celebrate with comprehensive catering and hospitality solutions.
       </p>
     </div>
 
-    <div class="ai-services-grid">
-      <!-- Card 1 -->
-      <div class="ai-service-card">
-        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop&crop=center" alt="Programming & Development" class="ai-service-image">
-        <div class="ai-service-content">
-          <h3 data-i18n="service1_title">Programming & Development</h3>
-          <p data-i18n="service1_desc">
-            Master programming languages and development frameworks. Our courses include Python, JavaScript, React, Node.js, and full-stack development with hands-on projects.
+    <!-- Services Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      <!-- Service 1: Fine Dining -->
+      <div class="service-card group bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-green-300 transition-all duration-300">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop&crop=center" alt="Fine Dining" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+            POPULAR
+          </div>
+          <div class="absolute bottom-4 left-4 w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center">
+            <i class="fas fa-utensils text-xl text-white"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="service1_title">Fine Dining</h3>
+          <p class="text-gray-600 mb-6" data-i18n="service1_desc">
+            Experience exquisite fine dining with our master chefs, premium ingredients, and elegant presentation. Perfect for special occasions, romantic dinners, and memorable celebrations.
           </p>
-          <a href="service1.html" class="ai-service-btn" data-i18n="learn_more">Learn More</a>
+          <a href="service1.html" class="inline-flex items-center text-green-600 font-semibold hover:text-green-700 transition-colors" data-i18n="learn_more">
+            Learn More
+            <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
         </div>
       </div>
 
-      <!-- Card 2 -->
-      <div class="ai-service-card">
-        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center" alt="Data Science & Analytics" class="ai-service-image">
-        <div class="ai-service-content">
-          <h3 data-i18n="service2_title">Data Science & Analytics</h3>
-          <p data-i18n="service2_desc">
-            Master data analysis, visualization, and machine learning. Our courses cover Python, SQL, Tableau, and advanced analytics for data-driven career success.
+      <!-- Service 2: Catering -->
+      <div class="service-card group bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-green-300 transition-all duration-300">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1519167758481-83f2946f61d4?w=600&h=400&fit=crop&crop=center" alt="Catering" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+            NEW
+          </div>
+          <div class="absolute bottom-4 left-4 w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center">
+            <i class="fas fa-birthday-cake text-xl text-white"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="service2_title">Catering</h3>
+          <p class="text-gray-600 mb-6" data-i18n="service2_desc">
+            Make your events unforgettable with our professional catering services. From corporate events to weddings, we provide delicious food, elegant presentation, and exceptional service.
           </p>
-          <a href="service2.html" class="ai-service-btn" data-i18n="learn_more">Learn More</a>
+          <a href="service2.html" class="inline-flex items-center text-green-600 font-semibold hover:text-green-700 transition-colors" data-i18n="learn_more">
+            Learn More
+            <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
         </div>
       </div>
 
-      <!-- Card 3 -->
-      <div class="ai-service-card">
-        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop&crop=center" alt="Digital Marketing" class="ai-service-image">
-        <div class="ai-service-content">
-          <h3 data-i18n="service3_title">Digital Marketing</h3>
-          <p data-i18n="service3_desc">
-            Master digital marketing strategies including SEO, social media, content marketing, and PPC advertising to grow your business and career.
-          </p>
-          <a href="service3.html" class="ai-service-btn" data-i18n="learn_more">Learn More</a>
+      <!-- Service 3: Private Events -->
+      <div class="service-card group bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-green-300 transition-all duration-300">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop&crop=center" alt="Private Events" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+            HOT
+          </div>
+          <div class="absolute bottom-4 left-4 w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center">
+            <i class="fas fa-users text-xl text-white"></i>
+          </div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="ai-extra-services">
-  <div class="ai-services-container">
-    <div class="ai-services-grid">
-      <!-- Card 4 -->
-      <div class="ai-service-card">
-        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=400&h=300&fit=crop&crop=center" alt="Business & Entrepreneurship" class="ai-service-image">
-        <div class="ai-service-content">
-          <h3 data-i18n="service4_title">Business & Entrepreneurship</h3>
-          <p data-i18n="service4_desc">
-            Learn essential business skills including strategy, finance, leadership, and entrepreneurship to start and scale successful ventures.
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="service3_title">Private Events</h3>
+          <p class="text-gray-600 mb-6" data-i18n="service3_desc">
+            Host exclusive private events with personalized menus, dedicated service, and intimate atmosphere. Perfect for business meetings, family gatherings, and special celebrations.
           </p>
-          <a href="service4.html" class="ai-service-btn" data-i18n="learn_more">Learn More</a>
+          <a href="service3.html" class="inline-flex items-center text-green-600 font-semibold hover:text-green-700 transition-colors" data-i18n="learn_more">
+            Learn More
+            <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
         </div>
       </div>
 
-      <!-- Card 5 -->
-      <div class="ai-service-card">
-        <img src="https://i.pinimg.com/736x/5c/33/ec/5c33eca2c203e94547f226cf2ea2f842.jpg" alt="Cloud Computing & DevOps" class="ai-service-image">
-        <div class="ai-service-content">
-          <h3 data-i18n="service5_title">Cloud Computing & DevOps</h3>
-          <p data-i18n="service5_desc">
-            Master cloud platforms like AWS, Azure, and Google Cloud, along with DevOps practices for modern software development and deployment.
+      <!-- Service 4: Takeout -->
+      <div class="service-card group bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-green-300 transition-all duration-300">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=600&h=400&fit=crop&crop=center" alt="Takeout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+            PRO
+          </div>
+          <div class="absolute bottom-4 left-4 w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center">
+            <i class="fas fa-shopping-bag text-xl text-white"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="service4_title">Takeout</h3>
+          <p class="text-gray-600 mb-6" data-i18n="service4_desc">
+            Pick up our delicious food for convenient dining at home or office. Fresh ingredients, quick preparation, and easy ordering for your busy lifestyle.
           </p>
-          <a href="service5.html" class="ai-service-btn" data-i18n="learn_more">Learn More</a>
+          <a href="service4.html" class="inline-flex items-center text-green-600 font-semibold hover:text-green-700 transition-colors" data-i18n="learn_more">
+            Learn More
+            <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
         </div>
       </div>
 
-      <!-- Card 6 -->
-      <div class="ai-service-card">
-        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&h=300&fit=crop&crop=center" alt="Career Development & Soft Skills" class="ai-service-image">
-        <div class="ai-service-content">
-          <h3 data-i18n="service6_title">Career Development & Soft Skills</h3>
-          <p data-i18n="service6_desc">
-            Develop essential soft skills including communication, leadership, project management, and career planning for professional success.
+      <!-- Service 5: Delivery -->
+      <div class="service-card group bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-green-300 transition-all duration-300">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=600&h=400&fit=crop&crop=center" alt="Delivery" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+            ENTERPRISE
+          </div>
+          <div class="absolute bottom-4 left-4 w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center">
+            <i class="fas fa-motorcycle text-xl text-white"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="service5_title">Delivery</h3>
+          <p class="text-gray-600 mb-6" data-i18n="service5_desc">
+            Fast and reliable delivery service bringing our delicious food directly to your doorstep. Fresh ingredients, quick preparation, and convenient ordering for your busy lifestyle.
           </p>
-          <a href="service6.html" class="ai-service-btn" data-i18n="learn_more">Learn More</a>
+          <a href="service5.html" class="inline-flex items-center text-green-600 font-semibold hover:text-green-700 transition-colors" data-i18n="learn_more">
+            Learn More
+            <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 6: Special Menus -->
+      <div class="service-card group bg-white border border-gray-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-green-300 transition-all duration-300">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop&crop=center" alt="Special Menus" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+            BETA
+          </div>
+          <div class="absolute bottom-4 left-4 w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center">
+            <i class="fas fa-star text-xl text-white"></i>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="service6_title">Special Menus</h3>
+          <p class="text-gray-600 mb-6" data-i18n="service6_desc">
+            Discover our curated special menus featuring seasonal ingredients, chef's recommendations, and unique culinary creations. Perfect for special occasions and memorable dining experiences.
+          </p>
+          <a href="service6.html" class="inline-flex items-center text-green-600 font-semibold hover:text-green-700 transition-colors" data-i18n="learn_more">
+            Learn More
+            <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform"></i>
+          </a>
         </div>
       </div>
     </div>
@@ -252,43 +330,147 @@
 
 <!-- Section : 3 -->
  
-<section class="process-flow">
-  <div class="process-container">
-    <div class="process-header">
-      <h2 data-i18n="process_title">Our Course Development Process</h2>
-      <p data-i18n="process_desc">
-        We follow a structured approach to design and deliver high‑quality courses that build real skills and drive measurable learning outcomes.
+<!-- AI Implementation Process Section -->
+<section class="ai-implementation-process bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_process_badge">
+        Service Process
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_process_title">
+        Our Restaurant Service Process
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="ai_process_desc">
+        We follow a proven methodology to deliver exceptional dining experiences that create memorable moments and exceed your expectations.
       </p>
     </div>
     
-    <div class="process-steps">
-      <div class="process-card animate-step">
-        <div class="process-circle">1</div>
-        <h3 data-i18n="process_step1_title">Define Learning Goals</h3>
-        <p data-i18n="process_step1_desc">
-          We identify learner needs and career outcomes to set clear objectives and success criteria for each course.
+    <!-- Process Steps -->
+    <div class="relative">
+      <!-- Connection Line (Hidden on Mobile) -->
+      <div class="hidden lg:block absolute top-24 left-0 right-0 h-0.5 bg-gradient-to-r from-green-200 via-green-400 to-green-200"></div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
+        <!-- Step 1: Consultation & Planning -->
+        <div class="process-step group relative">
+          <div class="text-center">
+            <!-- Step Circle -->
+            <div class="relative mb-6">
+              <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300">
+                <i class="fas fa-utensils text-2xl text-white"></i>
+              </div>
+              <div class="absolute -top-2 -right-2 w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                <span class="text-green-600 font-bold text-sm">1</span>
+              </div>
+            </div>
+            
+            <!-- Step Content -->
+            <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_step1_title">Consultation & Planning</h3>
+            <p class="text-gray-600" data-i18n="ai_step1_desc">
+              We discuss your dining preferences, dietary requirements, and event details to create the perfect culinary experience tailored to your needs.
         </p>
       </div>
-      <div class="process-card animate-step delay-1">
-        <div class="process-circle">2</div>
-        <h3 data-i18n="process_step2_title">Design Curriculum</h3>
-        <p data-i18n="process_step2_desc">
-          Our instructors create expert‑led modules, projects, and assessments based on market‑relevant skills and frameworks.
+        </div>
+
+        <!-- Step 2: Menu Creation -->
+        <div class="process-step group relative">
+          <div class="text-center">
+            <!-- Step Circle -->
+            <div class="relative mb-6">
+              <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300">
+                <i class="fas fa-book-open text-2xl text-white"></i>
+              </div>
+              <div class="absolute -top-2 -right-2 w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                <span class="text-green-600 font-bold text-sm">2</span>
+              </div>
+            </div>
+            
+            <!-- Step Content -->
+            <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_step2_title">Menu Creation</h3>
+            <p class="text-gray-600" data-i18n="ai_step2_desc">
+              Our master chefs craft custom menus featuring fresh, seasonal ingredients and signature dishes designed specifically for your event or dining experience.
         </p>
       </div>
-      <div class="process-card animate-step delay-2">
-        <div class="process-circle">3</div>
-        <h3 data-i18n="process_step3_title">Launch & Deliver</h3>
-        <p data-i18n="process_step3_desc">
-          We deliver the course via our platform with hands‑on labs, mentoring, and progress tracking for an engaging learning experience.
+        </div>
+
+        <!-- Step 3: Preparation & Quality Control -->
+        <div class="process-step group relative">
+          <div class="text-center">
+            <!-- Step Circle -->
+            <div class="relative mb-6">
+              <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300">
+                <i class="fas fa-check-circle text-2xl text-white"></i>
+              </div>
+              <div class="absolute -top-2 -right-2 w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                <span class="text-green-600 font-bold text-sm">3</span>
+              </div>
+            </div>
+            
+            <!-- Step Content -->
+            <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_step3_title">Preparation & Quality Control</h3>
+            <p class="text-gray-600" data-i18n="ai_step3_desc">
+              Our culinary team meticulously prepares each dish with fresh ingredients, ensuring perfect taste, presentation, and quality standards before service.
         </p>
       </div>
-      <div class="process-card animate-step delay-3">
-        <div class="process-circle">4</div>
-        <h3 data-i18n="process_step4_title">Measure & Improve</h3>
-        <p data-i18n="process_step4_desc">
-          We analyze completion, satisfaction, and job outcomes, then continuously refine content for better results.
-        </p>
+        </div>
+
+        <!-- Step 4: Service & Experience -->
+        <div class="process-step group relative">
+          <div class="text-center">
+            <!-- Step Circle -->
+            <div class="relative mb-6">
+              <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300">
+                <i class="fas fa-heart text-2xl text-white"></i>
+              </div>
+              <div class="absolute -top-2 -right-2 w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                <span class="text-green-600 font-bold text-sm">4</span>
+              </div>
+            </div>
+            
+            <!-- Step Content -->
+            <h3 class="text-xl font-bold text-black mb-4 group-hover:text-green-600 transition-colors" data-i18n="ai_step4_title">Service & Experience</h3>
+            <p class="text-gray-600" data-i18n="ai_step4_desc">
+              We deliver exceptional service with attention to detail, creating memorable dining experiences that exceed your expectations and leave lasting impressions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Process Benefits -->
+    <div class="mt-16">
+      <div class="bg-white rounded-3xl p-8 md:p-12">
+        <div class="text-center mb-12">
+          <h3 class="text-2xl md:text-3xl font-bold text-black mb-4" data-i18n="ai_process_benefits_title">Why Our Process Works</h3>
+          <p class="text-gray-600 max-w-2xl mx-auto" data-i18n="ai_process_benefits_desc">Our structured approach ensures exceptional dining experiences with memorable results</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="text-center">
+            <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-clock text-green-600 text-2xl"></i>
+            </div>
+            <h4 class="text-lg font-bold text-black mb-3" data-i18n="ai_process_benefit1_title">Efficient Service</h4>
+            <p class="text-gray-600 text-sm" data-i18n="ai_process_benefit1_desc">Streamlined process ensures timely delivery and service, reducing wait times by 40% compared to traditional methods</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-shield-alt text-green-600 text-2xl"></i>
+            </div>
+            <h4 class="text-lg font-bold text-black mb-3" data-i18n="ai_process_benefit2_title">Quality Assurance</h4>
+            <p class="text-gray-600 text-sm" data-i18n="ai_process_benefit2_desc">Comprehensive quality control and food safety standards ensure every dish meets our high standards and your satisfaction</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-star text-green-600 text-2xl"></i>
+            </div>
+            <h4 class="text-lg font-bold text-black mb-3" data-i18n="ai_process_benefit3_title">Customer Satisfaction</h4>
+            <p class="text-gray-600 text-sm" data-i18n="ai_process_benefit3_desc">Consistent high ratings and positive feedback ensure you receive exceptional dining experiences and memorable moments</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -296,374 +478,353 @@
 
 
 <!-- Section : 4-->
-<section class="nextgen-hero">
-  <div class="nextgen-hero-overlay"></div>
-  <div class="nextgen-hero-wrapper">
-    <div class="nextgen-hero-left">
-      <span class="nextgen-tagline" data-i18n="nextgen_tagline">Innovation for the Future</span>
-      <h1 class="nextgen-hero-heading" data-i18n="nextgen_heading">Transform Your Career with Education</h1>
-      <p class="nextgen-hero-text" data-i18n="nextgen_text">
-        Discover comprehensive online courses that build job‑ready skills and accelerate your growth. From programming and data to business and design, we deliver modern learning for real outcomes.
-      </p>
-      <div class="nextgen-hero-actions">
-        <a href="contact.html" class="nextgen-btn-main" data-i18n="nextgen_btn">Get Started</a>
+<!-- AI Solutions Hero Section -->
+<section class="ai-solutions-hero bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+      <!-- Left Content -->
+      <div class="order-2 lg:order-1">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_hero_badge">
+          Culinary Excellence for Every Occasion
+        </span>
+        <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_hero_heading">
+          Transform Your Dining Experience with Our Services
+        </h1>
+        <p class="text-lg md:text-xl text-gray-600 mb-8" data-i18n="ai_hero_text">
+          Discover comprehensive dining services that create memorable moments, enhance special occasions, and deliver exceptional culinary experiences. From fine dining to catering, we provide premium restaurant services for unforgettable celebrations.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 mb-12">
+          <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors" data-i18n="ai_hero_btn">
+            <i class="fas fa-utensils mr-2"></i>
+            Book Your Table
+          </a>
+          <a href="services.html" class="inline-flex items-center justify-center px-8 py-4 border-2 border-green-600 text-green-600 font-semibold rounded-xl hover:bg-green-600 hover:text-white transition-colors" data-i18n="explore_solutions">
+            <i class="fas fa-eye mr-2"></i>
+            Explore Services
+          </a>
       </div>
 
-      <div class="nextgen-hero-stats">
-        <div>
-          <h2 data-target="5000">0</h2>
-          <p data-i18n="stat_homes">Courses Available</p>
+        <!-- Stats Section -->
+        <div class="grid grid-cols-3 gap-6">
+          <div class="text-center">
+            <div class="text-2xl md:text-3xl font-bold text-green-600 mb-1" data-target="50">0+</div>
+            <div class="text-sm text-gray-600" data-i18n="ai_stat_solutions">Signature Dishes</div>
         </div>
-        <div>
-          <h2 data-target="95">0%</h2>
-          <p data-i18n="stat_clients">Completion Rate</p>
+          <div class="text-center">
+            <div class="text-2xl md:text-3xl font-bold text-green-600 mb-1" data-target="99">0%</div>
+            <div class="text-sm text-gray-600" data-i18n="ai_stat_uptime">Customer Satisfaction</div>
         </div>
-        <div>
-          <h2 data-target="200">0+</h2>
-          <p data-i18n="stat_agents">Happy Learners</p>
+          <div class="text-center">
+            <div class="text-2xl md:text-3xl font-bold text-green-600 mb-1" data-target="10">0K+</div>
+            <div class="text-sm text-gray-600" data-i18n="ai_stat_businesses">Happy Customers</div>
         </div>
       </div>
     </div>
-    <div class="nextgen-hero-right">
-      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop&crop=center" alt="Learning Platform" class="hero-img" />
+
+      <!-- Right Visual -->
+      <div class="order-1 lg:order-2">
+        <div class="relative">
+          <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-3xl p-8 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop&crop=center" alt="Restaurant Dining Experience" class="w-full h-auto rounded-2xl shadow-lg" />
+            
+            <!-- Floating Elements -->
+            <div class="absolute -top-4 -right-4 w-16 h-16 bg-green-600 rounded-full flex items-center justify-center animate-bounce">
+              <i class="fas fa-utensils text-white text-2xl"></i>
+            </div>
+            <div class="absolute -bottom-4 -left-4 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center animate-pulse">
+              <i class="fas fa-heart text-white text-lg"></i>
+            </div>
+            <div class="absolute top-1/2 -left-6 w-10 h-10 bg-green-400 rounded-full flex items-center justify-center">
+              <i class="fas fa-star text-white text-sm"></i>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 
 <!-- Section : 5 -->
-<section class="industries-section">
-  <h2 data-i18n="industries_title">Who We Teach</h2>
-  <div class="infographic-container">
-    <div class="center-circle" data-i18n="industries_center">Education Programs</div>
-    
-    <div class="segment seg1">
-      <h3 data-i18n="industries1_title">Healthcare</h3>
-      <p data-i18n="industries1_desc">
-        Upskill healthcare professionals with clinical data, health informatics, and patient‑care training.
+
+
+<!-- AI Industries Section -->
+<section class="ai-industries-section bg-gray-100 py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_industries_badge">
+        Events We Cater
+      </span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_industries_title">
+        Restaurant Services for Every Occasion
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto" data-i18n="ai_industries_desc">
+        Our culinary expertise and exceptional service cater to diverse events and occasions, delivering memorable dining experiences that exceed expectations in every setting.
       </p>
     </div>
-    
-    <div class="segment seg2">
-      <h3 data-i18n="industries2_title">Finance</h3>
-      <p data-i18n="industries2_desc">
-        Train finance teams in analytics, risk, and fintech skills for modern finance roles.
-      </p>
+
+    <!-- Industries Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      <!-- Wedding Events -->
+      <div class="industry-card group bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-green-200 transition-colors">
+            <i class="fas fa-heart text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="ai_industry1_title">Weddings</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_industry1_desc">
+            Elegant wedding receptions, romantic dinners, custom menus, and exceptional service to make your special day truly unforgettable.
+          </p>
+        </div>
     </div>
     
-    <div class="segment seg3">
-      <h3 data-i18n="industries3_title">E-commerce</h3>
-      <p data-i18n="industries3_desc">
-        Develop e‑commerce skills in digital marketing, data, and product operations.
-      </p>
+      <!-- Corporate Events -->
+      <div class="industry-card group bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-green-200 transition-colors">
+            <i class="fas fa-briefcase text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="ai_industry2_title">Corporate Events</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_industry2_desc">
+            Professional business lunches, conference catering, team building dinners, and executive dining experiences for corporate success.
+          </p>
+        </div>
     </div>
     
-    <div class="segment seg4">
-      <h3 data-i18n="industries4_title">Education</h3>
-      <p data-i18n="industries4_desc">
-        Empower educators and students with modern curricula, pedagogy, and edtech tools.
-      </p>
+      <!-- Private Parties -->
+      <div class="industry-card group bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-green-200 transition-colors">
+            <i class="fas fa-users text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="ai_industry3_title">Private Parties</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_industry3_desc">
+            Intimate family gatherings, birthday celebrations, anniversary dinners, and personalized party experiences for special moments.
+          </p>
+        </div>
+    </div>
+    
+      <!-- Special Occasions -->
+      <div class="industry-card group bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-green-200 transition-colors">
+            <i class="fas fa-star text-green-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-black mb-3 group-hover:text-green-600 transition-colors" data-i18n="ai_industry4_title">Special Occasions</h3>
+          <p class="text-gray-600 text-sm" data-i18n="ai_industry4_desc">
+            Milestone celebrations, holiday dinners, graduation parties, and custom dining experiences for life's most important moments.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Additional Industries -->
+    <div class="mt-12">
+      <div class="bg-white rounded-3xl p-8 md:p-12">
+        <div class="text-center mb-12">
+          <h3 class="text-2xl md:text-3xl font-bold text-black mb-4" data-i18n="ai_more_industries_title">More Events We Cater</h3>
+          <p class="text-gray-600 max-w-2xl mx-auto" data-i18n="ai_more_industries_desc">Our restaurant services extend to various other special events and occasions</p>
+        </div>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+          <div class="text-center">
+            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-3">
+              <i class="fas fa-birthday-cake text-green-600 text-lg"></i>
+            </div>
+            <h4 class="text-sm font-semibold text-black" data-i18n="ai_industry5_title">Birthday Parties</h4>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-3">
+              <i class="fas fa-gift text-green-600 text-lg"></i>
+            </div>
+            <h4 class="text-sm font-semibold text-black" data-i18n="ai_industry6_title">Anniversaries</h4>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-3">
+              <i class="fas fa-home text-green-600 text-lg"></i>
+            </div>
+            <h4 class="text-sm font-semibold text-black" data-i18n="ai_industry7_title">Home Events</h4>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-3">
+              <i class="fas fa-utensils text-green-600 text-lg"></i>
+            </div>
+            <h4 class="text-sm font-semibold text-black" data-i18n="ai_industry8_title">Fine Dining</h4>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-3">
+              <i class="fas fa-calendar text-green-600 text-lg"></i>
+            </div>
+            <h4 class="text-sm font-semibold text-black" data-i18n="ai_industry9_title">Holiday Events</h4>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-3">
+              <i class="fas fa-glass-cheers text-green-600 text-lg"></i>
+            </div>
+            <h4 class="text-sm font-semibold text-black" data-i18n="ai_industry10_title">Celebrations</h4>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 
-<!-- Section : 6 -->
-<section class="contact-banner section-padding">
-  <div class="container">
-    <div class="contact-banner-content">
-      <h2 data-i18n="contact_title">Ready to Transform Your Career with Education?</h2>
-      <p data-i18n="contact_desc">
-        Get in touch with our education specialists to choose the right courses, build a learning plan, and achieve real outcomes.
-      </p>
-      <a href="contact.html" class="btn btn-primary" data-i18n="contact_btn">Get Started Today</a>
+<!-- AI Contact Banner Section -->
+<section class="ai-contact-banner bg-white py-8 md:py-12 lg:py-16">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-3xl p-8 md:p-12 lg:p-16 text-center">
+      <div class="max-w-4xl mx-auto">
+        <span class="inline-block px-4 py-2 bg-green-100 text-green-800 text-sm font-semibold rounded-full mb-6" data-i18n="ai_contact_badge">
+          Ready to Book Your Table?
+        </span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-6" data-i18n="ai_contact_title">
+          Ready to Experience Exceptional Dining?
+        </h2>
+        <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-i18n="ai_contact_desc">
+          Contact our culinary team to plan your perfect dining experience, create custom menus for your special occasion, and enjoy memorable moments with our exceptional restaurant services.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-green-600 text-white font-semibold rounded-xl hover:bg-green-700 transition-colors" data-i18n="ai_contact_btn">
+            <i class="fas fa-utensils mr-2"></i>
+            Book Your Table
+          </a>
+          <a href="services.html" class="inline-flex items-center justify-center px-8 py-4 border-2 border-green-600 text-green-600 font-semibold rounded-xl hover:bg-green-600 hover:text-white transition-colors" data-i18n="explore_ai_solutions">
+            <i class="fas fa-eye mr-2"></i>
+            Explore Our Services
+          </a>
+        </div>
+        
+        <!-- Trust Indicators -->
+        <div class="mt-12 pt-8 border-t border-green-200">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-shield-alt text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="ai_trust_security">Food Safety Standards</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-clock text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="ai_trust_support">Fresh Daily</span>
+            </div>
+            <div class="flex items-center justify-center">
+              <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                <i class="fas fa-star text-white text-sm"></i>
+              </div>
+              <span class="text-sm text-gray-600" data-i18n="ai_trust_results">5-Star Quality</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- Services Section Color Styling -->
-<style>
-/* Light Mode Colors */
-.ai-services-main {
-  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 50%, #cbd5e1 100%);
-  padding: 80px 20px;
-}
 
-.ai-services-header h2 {
-  color: #1e293b;
-  font-weight: 700;
-  margin-bottom: 20px;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-}
 
-.ai-services-header p {
-  color: #475569;
-  font-size: 1.1rem;
-  line-height: 1.6;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
-}
+<!-- Footer section -->
+ <!-- AI Footer -->
+ <footer class="ai-footer bg-gray-900 py-12 md:py-16 lg:py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Main Footer Content -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mb-12">
+      
+      <!-- Brand & About -->
+      <div class="lg:col-span-1 pr-0 md:pr-4 lg:pr-6">
+        <div class="mb-6">
+          <img src="assets/images/stackly_logo_transparent.png" alt="Stackly AI Logo" class="h-12 w-auto">
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-6 text-justify" data-i18n="footer_about">
+          Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.
+        </p>
+        <div class="flex space-x-4">
+          <a href="https://www.facebook.com/" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+            <i class="fab fa-facebook text-white text-sm"></i>
+          </a>
+          <a href="https://twitter.com/" class="w-10 h-10 bg-sky-500 rounded-full flex items-center justify-center hover:bg-sky-600 transition-colors">
+            <i class="fab fa-twitter text-white text-sm"></i>
+          </a>
+          <a href="https://www.linkedin.com/" class="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center hover:bg-blue-800 transition-colors">
+            <i class="fab fa-linkedin text-white text-sm"></i>
+          </a>
+          <a href="https://www.instagram.com/" class="w-10 h-10 bg-gradient-to-br from-yellow-400 via-red-500 to-purple-600 rounded-full flex items-center justify-center hover:from-yellow-500 hover:via-red-600 hover:to-purple-700 transition-all">
+            <i class="fab fa-instagram text-white text-sm"></i>
+          </a>
+        </div>
+      </div>
 
-.ai-service-card {
-  background: rgba(255, 255, 255, 0.9);
-  border: 1px solid rgba(139, 92, 246, 0.2);
-  border-radius: 15px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  transition: all 0.3s ease;
-}
+      <!-- Quick Links -->
+      <div class="pl-0 md:pl-8 lg:pl-32">
+        <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_quicklinks">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="home.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home">Home</a></li>
+          <li><a href="home2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_home2">Home 2</a></li>
+          <li><a href="about.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_aboutus">About Us</a></li>
+          <li><a href="services.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_services">Services</a></li>
+          <li><a href="blog.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_blog">Blog</a></li>
+          <li><a href="contact.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_contact">Contact</a></li>
+        </ul>
+      </div>
 
-.ai-service-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2);
-  border-color: rgba(139, 92, 246, 0.4);
-}
+      <!-- Restaurant Services -->
+      <div class="pr-0 md:pl-6 lg:pl-20">
+        <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_services_title">Restaurant Services</h4>
+        <ul class="space-y-3">
+          <li><a href="service1.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service1">Fine Dining</a></li>
+          <li><a href="service2.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service2">Catering</a></li>
+          <li><a href="service3.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service3">Private Events</a></li>
+          <li><a href="service4.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service4">Takeout</a></li>
+          <li><a href="service5.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service5">Delivery</a></li>
+          <li><a href="service6.html" class="text-gray-300 hover:text-green-400 transition-colors text-sm" data-i18n="footer_service6">Special Menus</a></li>
+        </ul>
+      </div>
 
-.ai-service-content h3 {
-  color: #1e293b;
-  font-weight: 600;
-  margin-bottom: 15px;
-}
+      <!-- Contact Info -->
+      <div class="pr-0 md:pl-8 lg:pl-24">
+        <h4 class="text-white text-lg font-semibold mb-6" data-i18n="footer_contactinfo">Contact Info</h4>
+        <ul class="space-y-4">
+          <li class="flex items-center">
+            <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+              <i class="fas fa-envelope text-white text-xs"></i>
+            </div>
+            <span class="text-gray-300 text-sm" data-i18n="footer_email">contact@stackly.in</span>
+          </li>
+          <li class="flex items-center">
+            <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+              <i class="fas fa-phone text-white text-xs"></i>
+            </div>
+            <span class="text-gray-300 text-sm" data-i18n="footer_phone">+1 (555) 123-4567</span>
+          </li>
+          <li class="flex items-center">
+            <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+              <i class="fas fa-map-marker-alt text-white text-xs"></i>
+            </div>
+            <span class="text-gray-300 text-sm" data-i18n="footer_location">123 Hyderabad, India</span>
+          </li>
+        </ul>
+      </div>
+    </div>
 
-.ai-service-content p {
-  color: #475569;
-  line-height: 1.6;
-}
 
-.ai-service-btn {
-  background: linear-gradient(45deg, #8b5cf6, #059669);
-  color: white;
-  border: none;
-  padding: 12px 24px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: 500;
-  transition: all 0.3s ease;
-  display: inline-block;
-  margin-top: 15px;
-}
+    <!-- Bottom Bar -->
+    <div class="border-t border-gray-700 pt-8">
+      <div class="text-center">
+        <p class="text-gray-400 text-sm" data-i18n="footer_rights">&copy; 2025 Stackly Restaurant. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</footer>
 
-.ai-service-btn:hover {
-  background: linear-gradient(45deg, #059669, #7c3aed);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
-}
 
-/* Dark Mode Colors */
-body.dark-mode .ai-services-main {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%) !important;
-}
-
-body.dark-mode .ai-services-header h2 {
-  color: #f1f5f9 !important;
-}
-
-body.dark-mode .ai-services-header p {
-  color: #cbd5e1 !important;
-}
-
-body.dark-mode .ai-service-card {
-  background: rgba(30, 41, 59, 0.8) !important;
-  border-color: rgba(139, 92, 246, 0.3) !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3) !important;
-}
-
-body.dark-mode .ai-service-card:hover {
-  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3) !important;
-  border-color: rgba(139, 92, 246, 0.5) !important;
-}
-
-body.dark-mode .ai-service-content h3 {
-  color: #f1f5f9 !important;
-}
-
-body.dark-mode .ai-service-content p {
-  color: #cbd5e1 !important;
-}
-
-body.dark-mode .ai-service-btn {
-  background: linear-gradient(45deg, #8b5cf6, #059669) !important;
-  color: white !important;
-}
-
-body.dark-mode .ai-service-btn:hover {
-  background: linear-gradient(45deg, #059669, #7c3aed) !important;
-  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.4) !important;
-}
-
-/* NextGen Hero Section Colors */
-.nextgen-hero {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  position: relative;
-  overflow: hidden;
-}
-
-.nextgen-tagline {
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 1.1rem;
-  font-weight: 500;
-  margin-bottom: 10px;
-}
-
-.nextgen-hero-heading {
-  color: #ffffff;
-  font-size: 2.5rem;
-  font-weight: 700;
-  margin-bottom: 20px;
-  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-}
-
-.nextgen-hero-text {
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 1.1rem;
-  line-height: 1.6;
-  margin-bottom: 30px;
-}
-
-.nextgen-btn-main {
-  background: linear-gradient(45deg, #f59e0b, #ee5a24);
-  color: white;
-  padding: 15px 30px;
-  border-radius: 10px;
-  text-decoration: none;
-  font-weight: 600;
-  transition: all 0.3s ease;
-  display: inline-block;
-  box-shadow: 0 8px 20px rgba(255, 107, 107, 0.3);
-}
-
-.nextgen-btn-main:hover {
-  background: linear-gradient(45deg, #ee5a24, #d63031);
-  transform: translateY(-3px);
-  box-shadow: 0 12px 25px rgba(255, 107, 107, 0.4);
-}
-
-.nextgen-hero-stats h2 {
-  color: #ffffff;
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 5px;
-}
-
-.nextgen-hero-stats p {
-  color: rgba(255, 255, 255, 0.8);
-  font-size: 0.9rem;
-}
-
-/* Dark Mode for NextGen Hero */
-body.dark-mode .nextgen-hero {
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%) !important;
-}
-
-/* Industries Section Colors */
-.industries-section {
-  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 50%, #cbd5e1 100%);
-  padding: 80px 20px;
-}
-
-.industries-section h2 {
-  color: #1e293b;
-  font-weight: 700;
-  margin-bottom: 50px;
-  text-align: center;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-}
-
-.center-circle {
-  background: linear-gradient(45deg, #8b5cf6, #059669);
-  color: white;
-  border-radius: 50%;
-  width: 200px;
-  height: 200px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 600;
-  font-size: 1.1rem;
-  text-align: center;
-  margin: 0 auto 50px;
-  box-shadow: 0 15px 35px rgba(139, 92, 246, 0.3);
-}
-
-.segment h3 {
-  color: #ffffff;
-  font-weight: 600;
-  margin-bottom: 10px;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-}
-
-.segment p {
-  color: #f1f5f9;
-  line-height: 1.5;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
-}
-
-/* Dark Mode for Industries */
-body.dark-mode .industries-section {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%) !important;
-}
-
-body.dark-mode .industries-section h2 {
-  color: #f1f5f9 !important;
-}
-
-body.dark-mode .center-circle {
-  background: linear-gradient(45deg, #8b5cf6, #059669) !important;
-  box-shadow: 0 15px 35px rgba(139, 92, 246, 0.4) !important;
-}
-
-body.dark-mode .segment h3 {
-  color: #ffffff !important;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5) !important;
-}
-
-body.dark-mode .segment p {
-  color: #f1f5f9 !important;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3) !important;
-}
-
-/* Contact Banner Colors */
-.contact-banner {
-  background: linear-gradient(135deg, #8b5cf6 0%, #059669 100%);
-  color: white;
-  text-align: center;
-  padding: 60px 20px;
-}
-
-.contact-banner h2 {
-  color: #ffffff;
-  font-weight: 700;
-  margin-bottom: 20px;
-}
-
-.contact-banner p {
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 1.1rem;
-  margin-bottom: 30px;
-}
-
-.contact-banner .btn-primary {
-  background: linear-gradient(45deg, #f59e0b, #ee5a24);
-  border: none;
-  padding: 15px 30px;
-  border-radius: 10px;
-  color: white;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.3s ease;
-  display: inline-block;
-  box-shadow: 0 8px 20px rgba(255, 107, 107, 0.3);
-}
-
-.contact-banner .btn-primary:hover {
-  background: linear-gradient(45deg, #ee5a24, #d63031);
-  transform: translateY(-3px);
-  box-shadow: 0 12px 25px rgba(255, 107, 107, 0.4);
-}
-
-/* Dark Mode for Contact Banner */
-body.dark-mode .contact-banner {
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%) !important;
-}
-</style>
 
 <script>
 // Translation dictionary
@@ -688,8 +849,45 @@ const translations = {
     "blog_3": "Blog_3",
     "contact": "Contact",
     "logout": "Logout",
-
-    "footer_about": "Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.",
+    
+    // Hero Section
+    "hero_title": "Comprehensive Restaurant Services & Dining",
+    "hero_para": "Discover exceptional dining experiences and culinary services that transform your special occasions, create unforgettable memories, and revolutionize how you celebrate and enjoy life.",
+    "hero_btn": "Explore Our Services",
+    
+    // Services Section
+    "services_badge": "Restaurant Services",
+    "services_title": "Our Culinary Services & Dining Experiences",
+    "services_desc": "We provide exceptional culinary services that transform special occasions, enhance dining experiences, and revolutionize how you celebrate with comprehensive catering and hospitality solutions.",
+    
+    // Service Cards
+    "service1_title": "Fine Dining",
+    "service1_desc": "Experience exquisite fine dining with our master chefs, premium ingredients, and elegant presentation. Perfect for special occasions, romantic dinners, and memorable celebrations.",
+    "service2_title": "Catering",
+    "service2_desc": "Make your events unforgettable with our professional catering services. From corporate events to weddings, we provide delicious food, elegant presentation, and exceptional service.",
+    "service3_title": "Private Events",
+    "service3_desc": "Host exclusive private events with personalized menus, dedicated service, and intimate atmosphere. Perfect for business meetings, family gatherings, and special celebrations.",
+    "service4_title": "Takeout",
+    "service4_desc": "Pick up our delicious food for convenient dining at home or office. Fresh ingredients, quick preparation, and easy ordering for your busy lifestyle.",
+    "service5_title": "Delivery",
+    "service5_desc": "Fast and reliable delivery service bringing our delicious food directly to your doorstep. Fresh ingredients, quick preparation, and convenient ordering for your busy lifestyle.",
+    "service6_title": "Special Menus",
+    "service6_desc": "Discover our curated special menus featuring seasonal ingredients, chef's recommendations, and unique culinary creations. Perfect for special occasions and memorable dining experiences.",
+    
+    // Common Elements
+    "learn_more": "Learn More",
+    "get_started": "Get Started",
+    "contact_us": "Contact Us",
+    "explore_tools": "Explore Tools",
+    "schedule_demo": "Schedule Demo",
+    "try_now": "Try Now",
+    "view_all": "View All",
+    "read_more": "Read More",
+    "get_quote": "Get Quote",
+    "book_consultation": "Book Consultation",
+    
+    // Footer translations
+    "footer_about": "Delivering exceptional dining experiences with fresh ingredients, innovative cuisine, warm hospitality, and memorable moments. Empowering guests to enjoy authentic flavors and create lasting memories with family and friends.",
     "footer_quicklinks": "Quick Links",
     "footer_home": "Home",
     "footer_home2": "Home 2",
@@ -697,90 +895,87 @@ const translations = {
     "footer_services": "Services",
     "footer_blog": "Blog",
     "footer_contact": "Contact",
-    "footer_services_title": "Services",
-    "footer_service1": "Programming & Development",
-    "footer_service2": "Data Science & Analytics",
-    "footer_service3": "Digital Marketing",
-    "footer_service4": "Business & Entrepreneurship",
-    "footer_service5": "Cloud Computing & DevOps",
-    "footer_service6": "Career Development & Soft Skills",
+    "footer_services_title": "Restaurant Services",
+    "footer_service1": "Fine Dining",
+    "footer_service2": "Catering",
+    "footer_service3": "Private Events",
+    "footer_service4": "Takeout",
+    "footer_service5": "Delivery",
+    "footer_service6": "Special Menus",
     "footer_contactinfo": "Contact Info",
     "footer_email": "contact@stackly.in",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 Hyderabad, India",
-    "footer_rights": "© 2025 Stackly. All rights reserved.",
-  
-    "hero_btn": "Get In Touch",
-
-    "hero_title": "Comprehensive Online Courses & Programs",
-    "hero_para": "Discover cutting-edge educational programs that transform your career, boost skills, and revolutionize how you learn and grow professionally.",
-
-    "services_title": "Our Educational Programs & Courses",
-    "services_desc": "We provide cutting-edge educational solutions that transform careers, enhance skills, and revolutionize how you learn with comprehensive courses and expert instruction.",
-
-    "service1_title": "Programming & Development",
-    "service1_desc": "Master programming languages and development frameworks. Our courses include Python, JavaScript, React, Node.js, and full-stack development with hands-on projects.",
-
-    "service2_title": "Data Science & Analytics",
-    "service2_desc": "Master data analysis, visualization, and machine learning. Our courses cover Python, SQL, Tableau, and advanced analytics for data-driven career success.",
-
-    "service3_title": "Digital Marketing",
-    "service3_desc": "Master digital marketing strategies including SEO, social media, content marketing, and PPC advertising to grow your business and career.",
-
-    "service4_title": "Business & Entrepreneurship",
-    "service4_desc": "Learn essential business skills including strategy, finance, leadership, and entrepreneurship to start and scale successful ventures.",
-
-    "service5_title": "Cloud Computing & DevOps",
-    "service5_desc": "Master cloud platforms like AWS, Azure, and Google Cloud, along with DevOps practices for modern software development and deployment.",
-
-    "service6_title": "Career Development & Soft Skills",
-    "service6_desc": "Develop essential soft skills including communication, leadership, project management, and career planning for professional success.",
-
-    "learn_more": "Learn More",
-
-    "process_title": "Our Course Development Process",
-    "process_desc": "We follow a structured approach to design and deliver high‑quality courses that build real skills and drive measurable learning outcomes.",
-
-    "process_step1_title": "Define Learning Goals",
-    "process_step1_desc": "We identify learner needs and career outcomes to set clear objectives and success criteria for each course.",
-
-    "process_step2_title": "Design Curriculum",
-    "process_step2_desc": "Our instructors create expert‑led modules, projects, and assessments based on market‑relevant skills and frameworks.",
-
-    "process_step3_title": "Launch & Deliver",
-    "process_step3_desc": "We deliver the course via our platform with hands‑on labs, mentoring, and progress tracking for an engaging learning experience.",
-
-    "process_step4_title": "Measure & Improve",
-    "process_step4_desc": "We analyze completion, satisfaction, and job outcomes, then continuously refine content for better results.",
-
-    "nextgen_tagline": "Together for a Better Future",
-    "nextgen_heading": "Transform Your Career with Education",
-    "nextgen_text": "Discover comprehensive online courses that build job‑ready skills and accelerate your growth. From programming and data to business and design, we deliver modern learning for real outcomes.",
-    "nextgen_btn": "Get Started Now",
-
-    "stat_homes": "Courses Available",
-    "stat_clients": "Completion Rate",
-    "stat_agents": "Happy Learners",
-
-    "industries_title": "Industries We Serve",
-    "industries_center": "Education Programs",
-
-    "industries1_title": "Healthcare",
-    "industries1_desc": "AI-powered diagnostic tools, medical imaging analysis, and predictive healthcare solutions for improved patient care.",
-
-    "industries2_title": "Finance",
-    "industries2_desc": "Intelligent fraud detection, algorithmic trading, risk assessment, and automated financial analysis for better decision making.",
-
-    "industries3_title": "E-commerce",
-    "industries3_desc": "Personalized recommendations, demand forecasting, inventory optimization, and customer service automation for enhanced shopping experiences.",
-
-    "industries4_title": "Education",
-    "industries4_desc": "Adaptive learning platforms, automated assessment, personalized tutoring, and educational content generation for modern learning.",
-
-    "contact_title": "Ready to Transform Your Career with Education?",
-    "contact_desc": "Get in touch with our education specialists to choose the right courses, build a learning plan, and achieve real outcomes.",
-    "contact_btn": "Get Started Now",
-      },
+    "footer_rights": "© 2025 Stackly Restaurant. All rights reserved.",
+    
+    // AI Implementation Process Section
+    "ai_process_badge": "Service Process",
+    "ai_process_title": "Our Restaurant Service Process",
+    "ai_process_desc": "We follow a proven methodology to deliver exceptional dining experiences that create memorable moments and exceed your expectations.",
+    "ai_step1_title": "Consultation & Planning",
+    "ai_step1_desc": "We discuss your dining preferences, dietary requirements, and event details to create the perfect culinary experience tailored to your needs.",
+    "ai_step2_title": "Menu Creation",
+    "ai_step2_desc": "Our master chefs craft custom menus featuring fresh, seasonal ingredients and signature dishes designed specifically for your event or dining experience.",
+    "ai_step3_title": "Preparation & Quality Control",
+    "ai_step3_desc": "Our culinary team meticulously prepares each dish with fresh ingredients, ensuring perfect taste, presentation, and quality standards before service.",
+    "ai_step4_title": "Service & Experience",
+    "ai_step4_desc": "We deliver exceptional service with attention to detail, creating memorable dining experiences that exceed your expectations and leave lasting impressions.",
+    
+    // Process Benefits
+    "ai_process_benefits_title": "Why Our Process Works",
+    "ai_process_benefits_desc": "Our structured approach ensures exceptional dining experiences with memorable results",
+    "ai_process_benefit1_title": "Efficient Service",
+    "ai_process_benefit1_desc": "Streamlined process ensures timely delivery and service, reducing wait times by 40% compared to traditional methods",
+    "ai_process_benefit2_title": "Quality Assurance",
+    "ai_process_benefit2_desc": "Comprehensive quality control and food safety standards ensure every dish meets our high standards and your satisfaction",
+    "ai_process_benefit3_title": "Customer Satisfaction",
+    "ai_process_benefit3_desc": "Consistent high ratings and positive feedback ensure you receive exceptional dining experiences and memorable moments",
+    
+    // AI Solutions Hero Section
+    "ai_hero_badge": "Culinary Excellence for Every Occasion",
+    "ai_hero_heading": "Transform Your Dining Experience with Our Services",
+    "ai_hero_text": "Discover comprehensive dining services that create memorable moments, enhance special occasions, and deliver exceptional culinary experiences. From fine dining to catering, we provide premium restaurant services for unforgettable celebrations.",
+    "ai_hero_btn": "Book Your Table",
+    "explore_solutions": "Explore Services",
+    "ai_stat_solutions": "Signature Dishes",
+    "ai_stat_uptime": "Customer Satisfaction",
+    "ai_stat_businesses": "Happy Customers",
+    
+    // AI Industries Section
+    "ai_industries_badge": "Events We Cater",
+    "ai_industries_title": "Restaurant Services for Every Occasion",
+    "ai_industries_desc": "Our culinary expertise and exceptional service cater to diverse events and occasions, delivering memorable dining experiences that exceed expectations in every setting.",
+    "ai_industry1_title": "Weddings",
+    "ai_industry1_desc": "Elegant wedding receptions, romantic dinners, custom menus, and exceptional service to make your special day truly unforgettable.",
+    "ai_industry2_title": "Corporate Events",
+    "ai_industry2_desc": "Professional business lunches, conference catering, team building dinners, and executive dining experiences for corporate success.",
+    "ai_industry3_title": "Private Parties",
+    "ai_industry3_desc": "Intimate family gatherings, birthday celebrations, anniversary dinners, and personalized party experiences for special moments.",
+    "ai_industry4_title": "Special Occasions",
+    "ai_industry4_desc": "Milestone celebrations, holiday dinners, graduation parties, and custom dining experiences for life's most important moments.",
+    
+    // AI Contact Banner Section
+    "ai_contact_badge": "Ready to Book Your Table?",
+    "ai_contact_title": "Ready to Experience Exceptional Dining?",
+    "ai_contact_desc": "Contact our culinary team to plan your perfect dining experience, create custom menus for your special occasion, and enjoy memorable moments with our exceptional restaurant services.",
+    "ai_contact_btn": "Book Your Table",
+    "explore_ai_solutions": "Explore Our Services",
+    
+    // Additional Industries Section
+    "ai_more_industries_title": "More Events We Cater",
+    "ai_more_industries_desc": "Our restaurant services extend to various other special events and occasions",
+    "ai_industry5_title": "Birthday Parties",
+    "ai_industry6_title": "Anniversaries",
+    "ai_industry7_title": "Home Events",
+    "ai_industry8_title": "Fine Dining",
+    "ai_industry9_title": "Holiday Events",
+    "ai_industry10_title": "Celebrations",
+    
+    // Trust Indicators
+    "ai_trust_security": "Food Safety Standards",
+    "ai_trust_support": "Fresh Daily",
+    "ai_trust_results": "5-Star Quality"
+         },
   ar: {
      "home": "الرئيسية",
     "home1": "الصفحة 1",
@@ -801,97 +996,135 @@ const translations = {
     "blog_3": "مدونة_3",
     "contact": "اتصل بنا",
     "logout": "تسجيل الخروج",
-
-    "footer_about": "منصة تعليم رائدة، تمكّن المتعلمين عبر دورات شاملة، وتعليم خبراء، وبرامج تركّز على المسار المهني لقيادة النمو والنجاح.",
+    
+    // Hero Section
+    "hero_title": "خدمات المطعم الشاملة وتجارب الطعام",
+    "hero_para": "اكتشف تجارب الطعام الاستثنائية والخدمات الطهوية التي تحول مناسباتك الخاصة وتخلق ذكريات لا تُنسى وتحدث ثورة في طريقة احتفالك والاستمتاع بالحياة.",
+    "hero_btn": "استكشف خدماتنا",
+    
+    // Services Section
+    "services_badge": "خدمات المطعم",
+    "services_title": "خدماتنا الطهوية وتجارب الطعام",
+    "services_desc": "نقدم خدمات طهوية استثنائية تحول المناسبات الخاصة وتعزز تجارب الطعام وتحدث ثورة في طريقة احتفالك مع حلول الضيافة والاستضافة الشاملة.",
+    
+    // Service Cards
+    "service1_title": "الطعام الفاخر",
+    "service1_desc": "استمتع بالطعام الفاخر مع طهاةنا المهرة والمكونات المتميزة والعرض الأنيق. مثالي للمناسبات الخاصة والعشاء الرومانسي والاحتفالات المميزة.",
+    "service2_title": "الاستضافة",
+    "service2_desc": "اجعل مناسباتك لا تُنسى مع خدمات الاستضافة المهنية لدينا. من الفعاليات المؤسسية إلى حفلات الزفاف، نقدم طعاماً لذيذاً وعرضاً أنيقاً وخدمة استثنائية.",
+    "service3_title": "الفعاليات الخاصة",
+    "service3_desc": "استضف فعاليات خاصة حصرية مع قوائم طعام مخصصة وخدمة مخصصة وأجواء حميمة. مثالي لاجتماعات العمل والتجمعات العائلية والاحتفالات الخاصة.",
+    "service4_title": "الطلب للخارج",
+    "service4_desc": "احصل على طعامنا اللذيذ لتناول الطعام المريح في المنزل أو المكتب. مكونات طازجة وإعداد سريع وطلب سهل لنمط حياتك المزدحم.",
+    "service5_title": "التوصيل",
+    "service5_desc": "خدمة توصيل سريعة وموثوقة تجلب طعامنا اللذيذ مباشرة إلى باب منزلك. مكونات طازجة وإعداد سريع وطلب مريح لنمط حياتك المزدحم.",
+    "service6_title": "القوائم الخاصة",
+    "service6_desc": "اكتشف قوائمنا الخاصة المنسقة التي تتميز بمكونات موسمية وتوصيات الطهاة وإبداعات طهوية فريدة. مثالي للمناسبات الخاصة وتجارب الطعام المميزة.",
+    
+    // Common Elements
+    "learn_more": "تعلم المزيد",
+    "get_started": "ابدأ الآن",
+    "contact_us": "اتصل بنا",
+    "explore_tools": "استكشف الأدوات",
+    "schedule_demo": "جدولة عرض توضيحي",
+    "try_now": "جرب الآن",
+    "view_all": "عرض الكل",
+    "read_more": "اقرأ المزيد",
+    "get_quote": "احصل على عرض سعر",
+    "book_consultation": "احجز استشارة",
+    
+    // Footer
+    "footer_about": "تقديم تجارب طعام استثنائية بمكونات طازجة ومطبخ مبتكر وضيافة دافئة ولحظات لا تُنسى. تمكين الضيوف للاستمتاع بالنكهات الأصيلة وخلق ذكريات دائمة مع العائلة والأصدقاء.",
     "footer_quicklinks": "روابط سريعة",
     "footer_home": "الرئيسية",
-    "footer_home2": "الصفحة الرئيسية 2",
+    "footer_home2": "الصفحة 2",
     "footer_aboutus": "معلومات عنا",
     "footer_services": "الخدمات",
-    "footer_blog": "مدونة",
+    "footer_blog": "المدونة",
     "footer_contact": "اتصل بنا",
-    "footer_services_title": "الخدمات",
-    "footer_service1": "البرمجة والتطوير",
-    "footer_service2": "علم البيانات والتحليلات",
-    "footer_service3": "التسويق الرقمي",
-    "footer_service4": "الأعمال والريادة",
-    "footer_service5": "الحوسبة السحابية وعمليات التطوير",
-    "footer_service6": "تطوير المسار المهني والمهارات الشخصية",
+    "footer_services_title": "خدمات المطعم",
+    "footer_service1": "الطعام الفاخر",
+    "footer_service2": "الاستضافة",
+    "footer_service3": "الفعاليات الخاصة",
+    "footer_service4": "الطلب للخارج",
+    "footer_service5": "التوصيل",
+    "footer_service6": "القوائم الخاصة",
     "footer_contactinfo": "معلومات الاتصال",
-    "footer_email": "contact@stackly.in",
+    "footer_email": "contact@stackly.ai",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 حيدر أباد، الهند",
-    "footer_rights": "© 2025 Stackly. جميع الحقوق محفوظة.",
+    "footer_rights": "© 2025 Stackly Restaurant. جميع الحقوق محفوظة.",
+    
+    // AI Implementation Process Section
+    "ai_process_badge": "عملية الخدمة",
+    "ai_process_title": "عملية خدمة المطعم لدينا",
+    "ai_process_desc": "نتبع منهجية مثبتة لتقديم تجارب طعام استثنائية تخلق لحظات لا تُنسى وتتجاوز توقعاتك.",
+    "ai_step1_title": "الاستشارة والتخطيط",
+    "ai_step1_desc": "نناقش تفضيلاتك في الطعام والمتطلبات الغذائية وتفاصيل المناسبة لإنشاء تجربة طهوية مثالية مصممة خصيصاً لاحتياجاتك.",
+    "ai_step2_title": "إنشاء القائمة",
+    "ai_step2_desc": "يصنع طهاةنا المهرة قوائم طعام مخصصة تتميز بمكونات طازجة موسمية وأطباق مميزة مصممة خصيصاً لمناسبتك أو تجربة الطعام.",
+    "ai_step3_title": "الإعداد وضبط الجودة",
+    "ai_step3_desc": "يعد فريقنا الطهوي كل طبق بدقة مع مكونات طازجة، مما يضمن الطعم المثالي والعرض ومعايير الجودة قبل الخدمة.",
+    "ai_step4_title": "الخدمة والتجربة",
+    "ai_step4_desc": "نقدم خدمة استثنائية مع الاهتمام بالتفاصيل، ونخلق تجارب طعام لا تُنسى تتجاوز توقعاتك وتترك انطباعات دائمة.",
+    
+    // Process Benefits
+    "ai_process_benefits_title": "لماذا تعمل عملية العمل لدينا",
+    "ai_process_benefits_desc": "نهجنا المنظم يضمن تجارب طعام استثنائية مع نتائج لا تُنسى",
+    "ai_process_benefit1_title": "خدمة فعالة",
+    "ai_process_benefit1_desc": "العملية المبسطة تضمن التسليم والخدمة في الوقت المحدد، مما يقلل أوقات الانتظار بنسبة 40% مقارنة بالطرق التقليدية",
+    "ai_process_benefit2_title": "ضمان الجودة",
+    "ai_process_benefit2_desc": "ضبط الجودة الشامل ومعايير سلامة الطعام تضمن أن كل طبق يلبي معاييرنا العالية ورضاك",
+    "ai_process_benefit3_title": "رضا العملاء",
+    "ai_process_benefit3_desc": "التقييمات العالية الثابتة والملاحظات الإيجابية تضمن حصولك على تجارب طعام استثنائية ولحظات لا تُنسى",
+    
+    // AI Solutions Hero Section
+    "ai_hero_badge": "التميز الطهوي لكل مناسبة",
+    "ai_hero_heading": "حول تجربة الطعام الخاصة بك مع خدماتنا",
+    "ai_hero_text": "اكتشف خدمات الطعام الشاملة التي تخلق لحظات لا تُنسى وتعزز المناسبات الخاصة وتقدم تجارب طهوية استثنائية. من الطعام الفاخر إلى الاستضافة، نقدم خدمات مطعم متميزة للاحتفالات التي لا تُنسى.",
+    "ai_hero_btn": "احجز طاولتك",
+    "explore_solutions": "استكشف خدماتنا",
+    "ai_stat_solutions": "الأطباق المميزة",
+    "ai_stat_uptime": "رضا العملاء",
+    "ai_stat_businesses": "العملاء السعداء",
+    
+    // AI Industries Section
+    "ai_industries_badge": "المناسبات التي نستضيفها",
+    "ai_industries_title": "خدمات المطعم لكل مناسبة",
+    "ai_industries_desc": "خبرتنا الطهوية وخدمتنا الاستثنائية تخدم مناسبات وأحداث متنوعة، وتقدم تجارب طعام لا تُنسى تتجاوز التوقعات في كل مكان.",
+    "ai_industry1_title": "حفلات الزفاف",
+    "ai_industry1_desc": "استقبالات زفاف أنيقة وعشاء رومانسي وقوائم طعام مخصصة وخدمة استثنائية لجعل يومك الخاص لا يُنسى حقاً.",
+    "ai_industry2_title": "الفعاليات المؤسسية",
+    "ai_industry2_desc": "غداء عمل مهني واستضافة المؤتمرات وعشاء بناء الفريق وتجارب طعام تنفيذية للنجاح المؤسسي.",
+    "ai_industry3_title": "الحفلات الخاصة",
+    "ai_industry3_desc": "تجمعات عائلية حميمة واحتفالات أعياد الميلاد وعشاء الذكرى السنوية وتجارب حفلات مخصصة للحظات الخاصة.",
+    "ai_industry4_title": "المناسبات الخاصة",
+    "ai_industry4_desc": "احتفالات المعالم وعشاء العطلات وحفلات التخرج وتجارب طعام مخصصة لأهم لحظات الحياة.",
+    
+    // AI Contact Banner Section
+    "ai_contact_badge": "مستعد لاحجز طاولتك؟",
+    "ai_contact_title": "مستعد لتجربة الطعام الاستثنائي؟",
+    "ai_contact_desc": "تواصل مع فريقنا الطهوي لتخطيط تجربة الطعام المثالية الخاصة بك، وإنشاء قوائم طعام مخصصة لمناسبتك الخاصة، والاستمتاع بلحظات لا تُنسى مع خدمات مطعمنا الاستثنائية.",
+    "ai_contact_btn": "احجز طاولتك",
+    "explore_ai_solutions": "استكشف خدماتنا",
+    
+    // Additional Industries Section
+    "ai_more_industries_title": "المزيد من المناسبات التي نستضيفها",
+    "ai_more_industries_desc": "خدمات مطعمنا تمتد إلى مناسبات وأحداث خاصة أخرى متنوعة",
+    "ai_industry5_title": "حفلات أعياد الميلاد",
+    "ai_industry6_title": "الذكرى السنوية",
+    "ai_industry7_title": "فعاليات المنزل",
+    "ai_industry8_title": "الطعام الفاخر",
+    "ai_industry9_title": "فعاليات العطلات",
+    "ai_industry10_title": "الاحتفالات",
+    
+    // Trust Indicators
+    "ai_trust_security": "معايير سلامة الطعام",
+    "ai_trust_support": "طازج يومياً",
+    "ai_trust_results": "جودة 5 نجوم",
+
+   
   
-    "hero_title": "أدوات الذكاء الاصطناعي المتقدمة والحلول",
-    "hero_para": "اكتشف أدوات الذكاء الاصطناعي المتطورة التي تحول سير عملك وتعزز الإنتاجية وتحدث ثورة في طريقة عملك وإبداعك.",
-    "hero_btn": "تواصل معنا",
-
-    "services_title": "أدواتنا وخدمات الذكاء الاصطناعي",
-    "services_desc": "نحن نقدم حلول الذكاء الاصطناعي المتطورة التي تحول سير العمل وتعزز الإنتاجية وتحدث ثورة في طريقة عملك مع الأتمتة الذكية والأدوات الذكية.",
-
-    "service1_title": "التعلم الآلي",
-    "service1_desc": "بناء أنظمة ذكية تتعلم وتتحسن من البيانات. تشمل حلول التعلم الآلي لدينا النمذجة التنبؤية والتعرف على الأنماط واتخاذ القرارات الآلية.",
-
-    "service2_title": "تحليل البيانات",
-    "service2_desc": "تحويل البيانات الخام إلى رؤى قابلة للتنفيذ مع التحليلات المتقدمة والنمذجة الإحصائية والتقارير الآلية لاتخاذ القرارات القائمة على البيانات.",
-
-    "service3_title": "أتمتة الذكاء الاصطناعي",
-    "service3_desc": "تبسيط سير عملك مع أدوات الأتمتة الذكية التي تتعامل مع المهام المتكررة ومعالجة المستندات وتحسين العمليات التجارية.",
-
-    "service4_title": "النماذج التنبؤية",
-    "service4_desc": "بناء نماذج تنبؤية متطورة تتوقع الاتجاهات المستقبلية وسلوك العملاء والنتائج التجارية بدقة وموثوقية عالية.",
-
-    "service5_title": "الذكاء الاصطناعي السحابي",
-    "service5_desc": "الاستفادة من البنية التحتية السحابية القابلة للتوسع للذكاء الاصطناعي للتعلم الآلي ومعالجة البيانات والتطبيقات الذكية مع الأمان على مستوى المؤسسات.",
-
-    "service6_title": "استشارات الذكاء الاصطناعي",
-    "service6_desc": "احصل على إرشادات الخبراء حول استراتيجية الذكاء الاصطناعي والتنفيذ والتحسين. يساعدك مستشارونا على التنقل في عالم الذكاء الاصطناعي وتحقيق أقصى عائد على الاستثمار.",
-
-    "learn_more": "اعرف المزيد",
-
-    "process_title": "عملية تطبيق الذكاء الاصطناعي لدينا",
-    "process_desc": "نتبع عملية بسيطة وشفافة لضمان أن كل حل ذكاء اصطناعي يحدث تأثيرًا حقيقيًا في عمليات عملك.",
-
-    "process_step1_title": "تحليل المتطلبات",
-    "process_step1_desc": "نحلل احتياجات عملك وتحديات سير العمل لتحديد أكثر حلول الذكاء الاصطناعي فعالية لحالتك الاستخدام المحددة.",
-
-    "process_step2_title": "تطوير الحل",
-    "process_step2_desc": "يطور خبراء الذكاء الاصطناعي لدينا حلولاً مخصصة باستخدام نماذج التعلم الآلي المتطورة والخوارزميات المتقدمة المصممة لاحتياجاتك.",
-
-    "process_step3_title": "النشر والتكامل",
-    "process_step3_desc": "نقوم بدمج أدوات الذكاء الاصطناعي بسلاسة في سير العمل الحالي وتوفير تدريب شامل لضمان اعتماد سلس.",
-
-    "process_step4_title": "التحسين والدعم",
-    "process_step4_desc": "نراقب الأداء باستمرار ونقدم الدعم المستمر ونحسن حلول الذكاء الاصطناعي لضمان أقصى كفاءة ونتائج.",
-
-    "nextgen_tagline": "معًا من أجل مستقبل أفضل",
-    "nextgen_heading": "اصنع فرقًا في عملك",
-    "nextgen_text": "انضم إلينا في نشر الابتكار من خلال أتمتة الذكاء الاصطناعي وتحليل البيانات والتعلم الآلي والحلول الذكية. كل خطوة صغيرة نحو اعتماد الذكاء الاصطناعي تقربنا من مستقبل أذكى.",
-    "nextgen_btn": "ابدأ الآن",
-
-    "stat_homes": "المشاريع المكتملة",
-    "stat_clients": "المهام المؤتمتة",
-    "stat_agents": "المستخدمون النشطون",
-
-    "industries_title": "القطاعات التي نخدمها",
-    "industries_center": "حلول الذكاء الاصطناعي",
-
-    "industries1_title": "الرعاية الصحية",
-    "industries1_desc": "أدوات التشخيص المدعومة بالذكاء الاصطناعي وتحليل التصوير الطبي وحلول الرعاية الصحية التنبؤية لتحسين رعاية المرضى.",
-
-    "industries2_title": "التمويل",
-    "industries2_desc": "كشف الاحتيال الذكي والتداول الخوارزمي وتقييم المخاطر والتحليل المالي الآلي لاتخاذ قرارات أفضل.",
-
-    "industries3_title": "التجارة الإلكترونية",
-    "industries3_desc": "التوصيات الشخصية والتنبؤ بالطلب وتحسين المخزون وأتمتة خدمة العملاء لتجارب تسوق محسنة.",
-
-    "industries4_title": "التعليم",
-    "industries4_desc": "منصات التعلم التكيفي والتقييم الآلي والتدريس الشخصي وتوليد المحتوى التعليمي للتعلم الحديث.",
-
-    "contact_title": "انضم إلينا في صنع الفرق",
-    "contact_desc": "تواصل معنا اليوم لدعم مهمتنا في جلب الابتكار من خلال أتمتة الذكاء الاصطناعي وتحليل البيانات والحلول الذكية للشركات.",
-    "contact_btn": "ابدأ الآن",
 
 
      },
@@ -915,99 +1148,134 @@ const translations = {
     "blog_3": "בלוג_3",
     "contact": "צור קשר",
     "logout": "התנתק",
-
-    "footer_about": "פלטפורמת חינוך מובילה המעצימה לומדים באמצעות קורסים מקיפים, הוראה מקצועית ותוכניות ממוקדות‑קריירה לצמיחה והצלחה.",
+    
+    // Hero Section
+    "hero_title": "שירותי מסעדה מקיפים וחוויות אוכל",
+    "hero_para": "גלה חוויות אוכל יוצאות דופן ושירותים קולינריים שמשנים את האירועים המיוחדים שלך, יוצרים זיכרונות בלתי נשכחים ומחוללים מהפכה באופן שבו אתה חוגג ונהנה מהחיים.",
+    "hero_btn": "חקור את השירותים שלנו",
+    
+    // Services Section
+    "services_badge": "שירותי מסעדה",
+    "services_title": "השירותים הקולינריים שלנו וחוויות אוכל",
+    "services_desc": "אנו מספקים שירותים קולינריים יוצאי דופן שמשנים אירועים מיוחדים, משפרים חוויות אוכל ומחוללים מהפכה באופן שבו אתה חוגג עם פתרונות אירוח ומלונאות מקיפים.",
+    
+    // Service Cards
+    "service1_title": "אוכל משובח",
+    "service1_desc": "חווה אוכל משובח עם השפים המומחים שלנו, מרכיבים איכותיים והצגה אלגנטית. מושלם לאירועים מיוחדים, ארוחות רומנטיות וחגיגות בלתי נשכחות.",
+    "service2_title": "קייטרינג",
+    "service2_desc": "הפוך את האירועים שלך לבלתי נשכחים עם שירותי הקייטרינג המקצועיים שלנו. מאירועים עסקיים לחתונות, אנו מספקים אוכל טעים, הצגה אלגנטית ושירות יוצא דופן.",
+    "service3_title": "אירועים פרטיים",
+    "service3_desc": "ארח אירועים פרטיים בלעדיים עם תפריטים מותאמים אישית, שירות ייעודי ואווירה אינטימית. מושלם לפגישות עסקיות, מפגשים משפחתיים וחגיגות מיוחדות.",
+    "service4_title": "איסוף",
+    "service4_desc": "קח את האוכל הטעים שלנו לאוכל נוח בבית או במשרד. מרכיבים טריים, הכנה מהירה והזמנה קלה לאורח החיים העמוס שלך.",
+    "service5_title": "משלוחים",
+    "service5_desc": "שירות משלוחים מהיר ואמין שמביא את האוכל הטעים שלנו ישירות לדלתך. מרכיבים טריים, הכנה מהירה והזמנה נוחה לאורח החיים העמוס שלך.",
+    "service6_title": "תפריטים מיוחדים",
+    "service6_desc": "גלה את התפריטים המיוחדים המאורגנים שלנו הכוללים מרכיבים עונתיים, המלצות שפים ויצירות קולינריות ייחודיות. מושלם לאירועים מיוחדים וחוויות אוכל בלתי נשכחות.",
+    
+    // Common Elements
+    "learn_more": "למד עוד",
+    "get_started": "התחל עכשיו",
+    "contact_us": "צור קשר",
+    "explore_tools": "חקור כלים",
+    "schedule_demo": "תזמן הדגמה",
+    "try_now": "נסה עכשיו",
+    "view_all": "הצג הכל",
+    "read_more": "קרא עוד",
+    "get_quote": "קבל הצעת מחיר",
+    "book_consultation": "הזמן ייעוץ",
+    
+    // Footer
+    "footer_about": "מספקים חוויות אוכל יוצאות דופן עם מרכיבים טריים, מטבח חדשני, אירוח חם ורגעים בלתי נשכחים. מעצימים אורחים ליהנות מטעמים אותנטיים וליצור זיכרונות מתמשכים עם משפחה וחברים.",
     "footer_quicklinks": "קישורים מהירים",
     "footer_home": "בית",
-    "footer_home2": "בית 2",
+    "footer_home2": "דף 2",
     "footer_aboutus": "אודותינו",
     "footer_services": "שירותים",
     "footer_blog": "בלוג",
     "footer_contact": "צור קשר",
-    "footer_services_title": "שירותים",
-    "footer_service1": "תכנות ופיתוח",
-    "footer_service2": "מדעי הנתונים ואנליטיקה",
-    "footer_service3": "שיווק דיגיטלי",
-    "footer_service4": "עסקים ויזמות",
-    "footer_service5": "מחשוב ענן ו‑DevOps",
-    "footer_service6": "פיתוח קריירה ומיומנויות רכות",
-    "footer_contactinfo": "פרטי קשר",
-    "footer_email": "contact@stackly.in",
+    "footer_services_title": "שירותי מסעדה",
+    "footer_service1": "אוכל משובח",
+    "footer_service2": "קייטרינג",
+    "footer_service3": "אירועים פרטיים",
+    "footer_service4": "איסוף",
+    "footer_service5": "משלוחים",
+    "footer_service6": "תפריטים מיוחדים",
+    "footer_contactinfo": "פרטי יצירת קשר",
+    "footer_email": "contact@stackly.ai",
     "footer_phone": "+1 (555) 123-4567",
     "footer_location": "123 היידראבאד, הודו",
-    "footer_rights": "© 2025 Stackly. כל הזכויות שמורות.",
+    "footer_rights": "© 2025 Stackly Restaurant. כל הזכויות שמורות.",
+    
+    // AI Implementation Process Section
+    "ai_process_badge": "תהליך השירות",
+    "ai_process_title": "תהליך השירות במסעדה שלנו",
+    "ai_process_desc": "אנו עוקבים אחר מתודולוגיה מוכחת לספק חוויות אוכל יוצאות דופן שיוצרות רגעים בלתי נשכחים ועוברות את הציפיות שלך.",
+    "ai_step1_title": "ייעוץ ותכנון",
+    "ai_step1_desc": "אנו דנים בהעדפות האוכל שלך, דרישות תזונתיות ופרטי האירוע כדי ליצור חוויה קולינרית מושלמת המותאמת לצרכים שלך.",
+    "ai_step2_title": "יצירת תפריט",
+    "ai_step2_desc": "השפים המומחים שלנו יוצרים תפריטים מותאמים אישית הכוללים מרכיבים טריים עונתיים ומנות חתימה המעוצבות במיוחד עבור האירוע או חווית האוכל שלך.",
+    "ai_step3_title": "הכנה ובקרת איכות",
+    "ai_step3_desc": "הצוות הקולינרי שלנו מכין בקפדנות כל מנה עם מרכיבים טריים, ומבטיח טעם מושלם, הצגה וסטנדרטי איכות לפני השירות.",
+    "ai_step4_title": "שירות וחוויה",
+    "ai_step4_desc": "אנו מספקים שירות יוצא דופן עם תשומת לב לפרטים, יוצרים חוויות אוכל בלתי נשכחות שעוברות את הציפיות שלך ומשאירות רושם מתמשך.",
+    
+    // Process Benefits
+    "ai_process_benefits_title": "למה התהליך שלנו עובד",
+    "ai_process_benefits_desc": "הגישה המבנית שלנו מבטיחה חוויות אוכל יוצאות דופן עם תוצאות בלתי נשכחות",
+    "ai_process_benefit1_title": "שירות יעיל",
+    "ai_process_benefit1_desc": "תהליך מפושט מבטיח משלוח ושירות בזמן, מפחית זמני המתנה ב-40% בהשוואה לשיטות מסורתיות",
+    "ai_process_benefit2_title": "ערבות איכות",
+    "ai_process_benefit2_desc": "בקרת איכות מקיפה וסטנדרטי בטיחות מזון מבטיחים שכל מנה עומדת בסטנדרטים הגבוהים שלנו ומשביעת את רצונך",
+    "ai_process_benefit3_title": "שביעות רצון לקוחות",
+    "ai_process_benefit3_desc": "דירוגים גבוהים עקביים ומשוב חיובי מבטיחים שתקבל חוויות אוכל יוצאות דופן ורגעים בלתי נשכחים",
+    
+    // AI Solutions Hero Section
+    "ai_hero_badge": "מצוינות קולינרית לכל אירוע",
+    "ai_hero_heading": "שנה את חווית האוכל שלך עם השירותים שלנו",
+    "ai_hero_text": "גלה שירותי אוכל מקיפים שיוצרים רגעים בלתי נשכחים, משפרים אירועים מיוחדים ומספקים חוויות קולינריות יוצאות דופן. מאוכל משובח לקייטרינג, אנו מספקים שירותי מסעדה פרימיום לחגיגות בלתי נשכחות.",
+    "ai_hero_btn": "הזמן את השולחן שלך",
+    "explore_solutions": "חקור שירותים",
+    "ai_stat_solutions": "מנות חתימה",
+    "ai_stat_uptime": "שביעות רצון לקוחות",
+    "ai_stat_businesses": "לקוחות מרוצים",
+    
+    // AI Industries Section
+    "ai_industries_badge": "אירועים שאנו משרתים",
+    "ai_industries_title": "שירותי מסעדה לכל אירוע",
+    "ai_industries_desc": "המומחיות הקולינרית והשירות היוצא דופן שלנו משרתים אירועים ואירועים מגוונים, מספקים חוויות אוכל בלתי נשכחות שעוברות ציפיות בכל מקום.",
+    "ai_industry1_title": "חתונות",
+    "ai_industry1_desc": "קבלות פנים אלגנטיות לחתונה, ארוחות רומנטיות, תפריטים מותאמים אישית ושירות יוצא דופן להפוך את היום המיוחד שלך לבלתי נשכח באמת.",
+    "ai_industry2_title": "אירועים עסקיים",
+    "ai_industry2_desc": "ארוחות עסקיות מקצועיות, קייטרינג כנסים, ארוחות בניית צוות וחוויות אוכל מנהליות להצלחה עסקית.",
+    "ai_industry3_title": "מסיבות פרטיות",
+    "ai_industry3_desc": "מפגשים משפחתיים אינטימיים, חגיגות ימי הולדת, ארוחות יום השנה וחוויות מסיבה מותאמות אישית לרגעים מיוחדים.",
+    "ai_industry4_title": "אירועים מיוחדים",
+    "ai_industry4_desc": "חגיגות אבני דרך, ארוחות חגים, מסיבות סיום וחוויות אוכל מותאמות אישית לרגעים החשובים ביותר בחיים.",
+    
+    // AI Contact Banner Section
+    "ai_contact_badge": "מוכן להזמין את השולחן שלך?",
+    "ai_contact_title": "מוכן לחוות אוכל יוצא דופן?",
+    "ai_contact_desc": "צור קשר עם הצוות הקולינרי שלנו כדי לתכנן את חווית האוכל המושלמת שלך, ליצור תפריטים מותאמים אישית לאירוע המיוחד שלך וליהנות מרגעים בלתי נשכחים עם שירותי המסעדה היוצאים דופן שלנו.",
+    "ai_contact_btn": "הזמן את השולחן שלך",
+    "explore_ai_solutions": "חקור את השירותים שלנו",
+    
+    // Additional Industries Section
+    "ai_more_industries_title": "עוד אירועים שאנו משרתים",
+    "ai_more_industries_desc": "שירותי המסעדה שלנו משתרעים על אירועים ואירועים מיוחדים אחרים מגוונים",
+    "ai_industry5_title": "מסיבות יום הולדת",
+    "ai_industry6_title": "ימי השנה",
+    "ai_industry7_title": "אירועי בית",
+    "ai_industry8_title": "אוכל משובח",
+    "ai_industry9_title": "אירועי חגים",
+    "ai_industry10_title": "חגיגות",
+    
+    // Trust Indicators
+    "ai_trust_security": "סטנדרטי בטיחות מזון",
+    "ai_trust_support": "טרי יומי",
+    "ai_trust_results": "איכות 5 כוכבים",
 
-     "hero_title": "כלי בינה מלאכותית מתקדמים ופתרונות",
-    "hero_para": "גלו כלי בינה מלאכותית מתקדמים שמשנים את זרימת העבודה שלכם, מגבירים פרודוקטיביות ומחוללים מהפכה באופן שבו אתם עובדים ויוצרים.",
-    "hero_btn": "צרו קשר",
-
-    "services_title": "כלי הבינה המלאכותית והשירותים שלנו",
-    "services_desc": "אנו מספקים פתרונות בינה מלאכותית מתקדמים שמשנים זרימת עבודה, משפרים פרודוקטיביות ומחוללים מהפכה באופן שבו אתם עובדים עם אוטומציה חכמה וכלים חכמים.",
-
-    "service1_title": "למידת מכונה",
-    "service1_desc": "בניית מערכות חכמות שלומדות ומשתפרות מנתונים. פתרונות הלמידה שלנו כוללים מודלים חיזויים, זיהוי דפוסים וקבלת החלטות אוטומטית.",
-
-    "service2_title": "ניתוח נתונים",
-    "service2_desc": "הפיכת נתונים גולמיים לתובנות פעילות עם ניתוח מתקדם, מודלים סטטיסטיים ודיווח אוטומטי לקבלת החלטות מבוססות נתונים.",
-
-    "service3_title": "אוטומציה של בינה מלאכותית",
-    "service3_desc": "פישוט זרימת העבודה שלכם עם כלי אוטומציה חכמים שמטפלים במשימות חוזרות, מעבדים מסמכים ומשפרים פעולות עסקיות.",
-
-    "service4_title": "מודלים חיזויים",
-    "service4_desc": "בניית מודלים חיזויים מתוחכמים שמנבאים מגמות עתידיות, התנהגות לקוחות ותוצאות עסקיות עם דיוק ואמינות גבוהים.",
-
-    "service5_title": "בינה מלאכותית בענן",
-    "service5_desc": "מינוף תשתית בינה מלאכותית מבוססת ענן וניתנת להרחבה ללמידת מכונה, עיבוד נתונים ויישומים חכמים עם אבטחה ברמת ארגון.",
-
-    "service6_title": "ייעוץ בינה מלאכותית",
-    "service6_desc": "קבלו הדרכה מקצועית על אסטרטגיית בינה מלאכותית, יישום ואופטימיזציה. היועצים שלנו עוזרים לכם לנווט בנוף הבינה המלאכותית ולמקסם את התשואה על ההשקעה.",
-
-    "learn_more": "למידע נוסף",
-
-    "process_title": "תהליך יישום הבינה המלאכותית שלנו",
-    "process_desc": "אנו פועלים בתהליך פשוט ושקוף כדי להבטיח שכל פתרון בינה מלאכותית יוצר השפעה אמיתית בפעולות העסק שלכם.",
-
-    "process_step1_title": "ניתוח דרישות",
-    "process_step1_desc": "אנו מנתחים את צרכי העסק שלכם ואתגרי זרימת העבודה כדי לזהות את פתרונות הבינה המלאכותית היעילים ביותר למקרה השימוש הספציפי שלכם.",
-
-    "process_step2_title": "פיתוח פתרון",
-    "process_step2_desc": "מומחי הבינה המלאכותית שלנו מפתחים פתרונות מותאמים אישית באמצעות מודלי למידת מכונה מתקדמים ואלגוריתמים מתקדמים המותאמים לצרכים שלכם.",
-
-    "process_step3_title": "פריסה ואינטגרציה",
-    "process_step3_desc": "אנו משלבים בצורה חלקה כלי בינה מלאכותית בזרימת העבודה הקיימת שלכם ומספקים הכשרה מקיפה כדי להבטיח אימוץ חלק.",
-
-    "process_step4_title": "אופטימיזציה ותמיכה",
-    "process_step4_desc": "אנו עוקבים ברציפות אחר ביצועים, מספקים תמיכה מתמשכת ומשפרים פתרונות בינה מלאכותית כדי להבטיח יעילות ותוצאות מקסימליות.",
-
-    "nextgen_tagline": "ביחד למען עתיד טוב יותר",
-    "nextgen_heading": "עשו שינוי בעסק שלכם",
-    "nextgen_text": "הצטרפו אלינו בהפצת חדשנות באמצעות אוטומציה של בינה מלאכותית, ניתוח נתונים, למידת מכונה ופתרונות חכמים. כל צעד קטן לקראת אימוץ בינה מלאכותית מקרב אותנו לעתיד חכם יותר.",
-    "nextgen_btn": "התחילו עכשיו",
-
-    "stat_homes": "פרויקטים הושלמו",
-    "stat_clients": "משימות אוטומטיות",
-    "stat_agents": "משתמשים פעילים",
-
-    "industries_title": "התעשיות שאנו משרתים",
-    "industries_center": "פתרונות בינה מלאכותית",
-
-    "industries1_title": "בריאות",
-    "industries1_desc": "כלי אבחון מונעי בינה מלאכותית, ניתוח הדמיה רפואית ופתרונות בריאות חיזויים לשיפור טיפול בחולים.",
-
-    "industries2_title": "פיננסים",
-    "industries2_desc": "זיהוי הונאה חכם, מסחר אלגוריתמי, הערכת סיכונים וניתוח פיננסי אוטומטי לקבלת החלטות טובה יותר.",
-
-    "industries3_title": "מסחר אלקטרוני",
-    "industries3_desc": "המלצות אישיות, חיזוי ביקוש, אופטימיזציה של מלאי ואוטומציה של שירות לקוחות לחוויות קנייה משופרות.",
-
-    "industries4_title": "חינוך",
-    "industries4_desc": "פלטפורמות למידה אדפטיביות, ציון אוטומטי, הוראה אישית ויצירת תוכן חינוכי ללמידה מודרנית.",
-
-    "contact_title": "הצטרפו אלינו ליצירת שינוי",
-    "contact_desc": "צרו קשר עוד היום כדי לתמוך במשימתנו להביא חדשנות באמצעות אוטומציה של בינה מלאכותית, ניתוח נתונים ופתרונות חכמים לעסקים.",
-    "contact_btn": "התחילו עכשיו",
-
-  
+      
   }
 };
 
@@ -1208,684 +1476,70 @@ document.addEventListener("DOMContentLoaded", () => {
 
     
 
-   
-   
-
-<!-- Section : 2 -->
-
-<!-- Styles -->
-<style>
-/* Common */
-.ai-services-container {
-  max-width: 1450px;
-  margin: auto;
-  padding: 50px 20px;
-}
-
-.ai-services-header {
-  text-align: center;
-  margin-bottom: 40px;
-}
-
-.ai-services-header h2 {
-  font-size: 2.2rem;
-  color: #1a1a1a;
-  margin-bottom: 10px;
-}
-
-.ai-services-header p {
-  font-size: 1rem;
-  color: #555;
-  max-width: 700px;
-  margin: auto;
-}
-
-/* Grid */
-.ai-services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 30px;
-}
-
-/* Card */
-.ai-service-card {
-  background: #fff;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.ai-service-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-}
-
-.ai-service-image {
-  width: 100%;
-  height: 300px;
-  object-fit: cover;
-}
-
-.ai-service-content {
-  padding: 20px;
-}
-
-.ai-service-content h3 {
-  font-size: 1.4rem;
-  margin-bottom: 12px;
-  color: #000000;
-}
-
-.ai-service-content p {
-  font-size: 0.95rem;
-  color: #444;
-  margin-bottom: 15px;
-  line-height: 1.6;
-}
-
-.ai-service-btn {
-  display: inline-block;
-  background: #000000;
-  color: #fff;
-  padding: 10px 18px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-size: 0.9rem;
-  transition: background 0.3s ease;
-}
-
-.ai-service-btn:hover {
-  background: #000000;
-}
-
-/* Animations */
-
-.fade-up {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: all 0.8s ease-out;
-}
-
-.fade-up.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .ai-services-header h2 {
-    font-size: 1.8rem;
-  }
-  .ai-service-content h3 {
-    font-size: 1.2rem;
-  }
-  .ai-service-image {
-    height: 160px;
-  }
-}
-</style>
-
-<script>
-  const cards = document.querySelectorAll('.fade-up');
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if(entry.isIntersecting){
-        entry.target.classList.add('visible');
-      }
-    });
-  }, {threshold: 0.2});
-
-  cards.forEach(card => {
-    observer.observe(card);
-  });
-</script>
-
-
-
-
-
-
-<!-- Section : 3 -->
-
-<style>
-.process-flow {background:#ffffff; padding:50px 20px; width:100%;}
-.process-container {max-width:1450px; margin:0 auto; text-align:center;}
-.process-header h2 {font-size:2.5rem; color:#000; margin-bottom:15px;}
-.process-header p {font-size:1rem; color:#333; max-width:800px; margin:0 auto 40px;}
-.process-steps {display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px;}
-.process-card {background:#f1efef; padding:30px 20px; border-radius:15px; transition:transform 0.3s ease, box-shadow 0.3s ease; position:relative;}
-.process-card:hover {transform:translateY(-8px); box-shadow:0 8px 20px rgba(0,0,0,0.15);}
-.process-circle {width:60px; height:60px; background: #000000; color:#fff; font-size:1.5rem; font-weight:bold; border-radius:50%; display:flex; justify-content:center; align-items:center; margin:0 auto 15px;}
-.process-card h3 {color:#000; font-size:1.2rem; margin-bottom:10px;}
-.process-card p {color:#333; font-size:0.95rem; line-height:1.5;}
-.animate-step {opacity:0; transform:translateY(40px); animation:fadeUp 0.8s forwards;}
-.animate-step.delay-1 {animation-delay:0.3s;}
-.animate-step.delay-2 {animation-delay:0.6s;}
-.animate-step.delay-3 {animation-delay:0.9s;}
-@keyframes fadeUp {to {opacity:1; transform:translateY(0);}}
-@media (max-width:768px){.process-header h2{font-size:2rem;} .process-card{padding:20px;}}
-</style>
-
-<script>
-document.addEventListener("DOMContentLoaded",()=> {
-  const steps=document.querySelectorAll(".animate-step");
-  const observer=new IntersectionObserver(entries=>{
-    entries.forEach(entry=>{
-      if(entry.isIntersecting){entry.target.style.animationPlayState="running";}
-    });
-  },{threshold:0.3});
-  steps.forEach(step=>{
-    step.style.animationPlayState="paused";
-    observer.observe(step);
-  });
-});
-</script>
-<!-- Section 2: End -->
-
-
-
-
-
-
-
-   
-
- <!-- Section : 4-->
-
-<style>
-/* 🌟 Hero Styling */
-.nextgen-hero {
-  position: relative;
-  width: 100%;
-  background-color: white;
-  padding-top: 50px ;
-  padding-bottom: 50px;
-  padding-left: 100px;
-  padding-right: 10px;
-  box-sizing: border-box;
-  overflow: hidden;
-}
-.nextgen-hero-overlay {
-  position: absolute;
-  top: 0; left: 0;
-  width: 100%; height: 100%;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255,255,255,0.2));
-  pointer-events: none;
-  z-index: 0;
-}
-.nextgen-hero-wrapper {
-  position: relative;
-  z-index: 1;
-  max-width: 1450px;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 40px;
-}
-.nextgen-hero-left { flex: 1 1 550px; animation: slideFadeUp 1.1s ease; }
-.nextgen-tagline {
-  display: inline-block;
-  background: #000000;
-  color: #fff;
-  font-size: 0.9rem;
-  font-weight: 600;
-  padding: 6px 14px;
-  border-radius: 20px;
-  margin-bottom: 15px;
-}
-.nextgen-hero-heading {
-  font-size: 2.5rem;
-  font-weight: 800;
-  color: #000;
-  margin-bottom: 18px;
-}
-.nextgen-hero-text {
-  font-size: 1.1rem;
-  line-height: 1.7;
-  color: #111;
-  margin-bottom: 28px;
-  max-width: 600px;
-  text-align: justify;
-}
-.nextgen-hero-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 30px; }
-.nextgen-btn-main {
-  background: #000000;
-  color: #fff;
-  padding: 14px 28px;
-  border-radius: 50px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
-}
-.nextgen-btn-main:hover { background: #000000; transform: translateY(-3px); }
-.nextgen-hero-stats { display: flex; gap: 30px; flex-wrap: wrap; }
-.nextgen-hero-stats div { text-align: center; flex: 1; min-width: 100px; }
-.nextgen-hero-stats h2 { font-size: 2rem; font-weight: 800; color: #000000; margin-bottom: 6px; }
-.nextgen-hero-stats p { font-size: 0.95rem; color: #000; }
-.nextgen-hero-right { flex: 1 1 550px; text-align: center; animation: slideFadeRight 1.2s ease; }
-.hero-img { width: 100%; max-width: 520px; height: 470px; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
-
-/* Animations */
-@keyframes slideFadeUp { from { opacity: 0; transform: translateY(50px); } to { opacity: 1; transform: translateY(0); } }
-@keyframes slideFadeRight { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: translateX(0); } }
-
-/* Responsive */
-@media (max-width: 992px) {
-  .nextgen-hero-wrapper { flex-direction: column-reverse; text-align: center; }
-  .nextgen-hero-heading { font-size: 2rem; }
-  .nextgen-hero-text { font-size: 1rem; text-align: center; margin: auto; }
-  .nextgen-hero-actions { justify-content: center; }
-  .nextgen-hero-stats { justify-content: center; }
-  
-}
-@media (max-width: 576px) {
-   .nextgen-hero-left,
-  .nextgen-hero-right {
-    flex: 1 1 100%;   /* ✅ Full width in mobile */
-    max-width: 100%;  /* ✅ No leftover white space */
-  }
-  .nextgen-hero { padding: 30px 15px; }
-  .nextgen-tagline { font-size: 0.8rem; padding: 5px 12px; }
-  .nextgen-hero-heading { font-size: 1.6rem; line-height: 1.3; }
-  .nextgen-hero-text { font-size: 0.95rem; line-height: 1.5; max-width: 100%; }
-  .nextgen-btn-main { width: 100%; padding: 12px 0; }
-  .nextgen-hero-stats { flex-direction: column; gap: 18px; margin-top: 20px; }
-}
-</style>
-
-<script>
-// Counter Animation
-document.addEventListener("DOMContentLoaded", () => {
-  const counters = document.querySelectorAll(".nextgen-hero-stats h2");
-  counters.forEach(counter => {
-    const updateCount = () => {
-      const target = +counter.getAttribute("data-target");
-      let count = +counter.innerText.replace(/\D/g, "");
-      const speed = 40;
-      if (count < target) {
-        counter.innerText = count + 1 + (counter.dataset.target.includes("%") ? "%" : counter.dataset.target.includes("+") ? "+" : "");
-        setTimeout(updateCount, speed);
-      } else {
-        counter.innerText = target + (counter.dataset.target.includes("%") ? "%" : counter.dataset.target.includes("+") ? "+" : "");
-      }
-    };
-    updateCount();
-  });
-});
-</script>
-
-
-
 
   
 
- <!-- Section : 5 -->
-
-   <style>
-    body {font-family: Arial, sans-serif; background:#edf0ee; margin:0; padding:0;}
-
-    .industries-section {text-align:center; padding:60px 20px;}
-    .industries-section h2 {font-size:32px; color:#111; margin-bottom:40px;}
-
-    .infographic-container {
-      position:relative;
-      width:600px;
-      height:600px;
-      margin:0 auto;
-    }
-.center-circle {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 180px;
-  height: 180px;
-  border-radius: 50%;
-  background: #000000;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-weight: bold;
-  z-index: 10;  /* ✅ ensures circle stays above others */
-}
-
-
-    .segment {
-      position:absolute;
-      width:280px;
-      height:280px;
-      color:#fff;
-      border-radius:30px;
-      padding:30px;
-      box-sizing:border-box;
-    }
-
-    /* Top Left */
-    .seg1 {top:0; left:0; background: black;}
-    /* Top Right */
-    .seg2 {top:0; right:0; background:#555;}
-    /* Bottom Left */
-    .seg3 {bottom:0; left:0; background:#555;}
-    /* Bottom Right */
-    .seg4 {bottom:0; right:0; background: black;}
-
-    .segment h3 {margin:0 0 10px; font-size:20px;}
-    .segment p {font-size:14px; line-height:1.5;}
-
-    @media(max-width:768px){
-     .infographic-container {
-    width:100%;
-    height:auto;
-    display:flex;
-    flex-direction:column;
-    gap:20px;
-  }
-  .segment {
-    position:relative;
-    width:100%;
-    height:auto;
-  }
-  .center-circle {
-    position:relative;   /* reset from absolute */
-    top:auto;
-    left:auto;
-    transform:none;
-    margin: 0 auto 20px;  /* centers horizontally */
-  }
-    }
-
-    /* Rotation animation */
-@keyframes rotateWheel {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(180deg); }
-}
-
-/* Add rotation only when JS adds class AND screen is wider than 768px */
-@media (min-width: 769px) {
-  .infographic-container.rotate {
-    animation: rotateWheel 20s linear infinite;
-  }
-  .infographic-container.rotate .segment {
-    /* Counter the parent rotation using transform */
-    transform: rotate(-360deg);
-    transition: transform 0s;
-  }
-}
-
-  </style>
-
-
-
-
-  
-   
-
-
-<!-- Section :6 -->
-
-<style>
-    .contact-banner {
-        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
-                    url('https://i.pinimg.com/736x/53/44/42/53444287b49028a2b7ab7f6f2ed67ca8.jpg');
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
-        text-align: center;
-        color: #ffffff;
-        padding: 80px 20px;
-    }
-
-    .contact-banner-content h2 {
-        font-size: 2.5rem;
-        font-weight: 700;
-        margin-bottom: 1rem;
-    }
-
-    .contact-banner-content p {
-        font-size: 1.2rem;
-        margin-bottom: 2rem;
-        max-width: 700px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .contact-banner .btn-primary {
-        background: #000000;
-        color: #ffffff;
-        padding: 12px 28px;
-        border-radius: 8px;
-        font-weight: 600;
-        text-decoration: none;
-        transition: all 0.3s ease-in-out;
-    }
-
-    .contact-banner .btn-primary:hover {
-        background: #ffffff;
-        color: #000000;
-        transform: translateY(-3px);
-        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    }
-
-    /* Mobile Responsive */
-    @media (max-width: 768px) {
-        .contact-banner {
-            padding: 40px 15px; /* reduce top/bottom padding */
-            background-attachment: scroll; /* prevent issue on mobile */
-        }
-
-        .contact-banner-content h2 {
-            font-size: 1.8rem; /* smaller heading */
-            line-height: 1.4;
-        }
-
-        .contact-banner-content p {
-            font-size: 1rem;
-            line-height: 1.6;
-            padding: 0 10px;
-            text-align: justify;
-        }
-
-        .contact-banner .btn-primary {
-            padding: 10px 20px;
-            font-size: 0.95rem;
-        }
-    }
-</style>
-
-<!-- section 5 : End -->
-
- <!-- Footer -->
-<footer class="site-footer">
-  <div class="footer-wrapper">
-    <div class="footer-grid">
-
-      <!-- Brand & About -->
-      <div class="footer-block footer-brand footer-block1">
-        <div class="footer-logo">
-          <img src="assets/images/stackly_logo_transparent.png" alt="logo">
-        </div>
-
-        <p style="text-align: justify;" data-i18n="footer_about">
-          Leading education platform, empowering learners through comprehensive courses, expert instruction, and career-focused programs to drive growth and success.
-        </p>
-
-        <div class="social-links">
-          <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
-          <a href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
-          <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
-          <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-
-      <!-- Quick Links -->
-      <div class="footer-block footer-block2">
-        <h4 data-i18n="footer_quicklinks">Quick Links</h4>
-        <ul>
-          <li><a href="home.html"><span data-i18n="footer_home">Home</span></a></li>
-          <li><a href="home2.html"><span data-i18n="footer_home2">Home 2</span></a></li>
-          <li><a href="about.html"><span data-i18n="footer_aboutus">About Us</span></a></li>
-          <li><a href="services.html"><span data-i18n="footer_services">Services</span></a></li>
-          <li><a href="blog.html"><span data-i18n="footer_blog">Blog</span></a></li>
-          <li><a href="contact.html"><span data-i18n="footer_contact">Contact</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Services -->
-      <div class="footer-block footer-block3">
-        <h4 data-i18n="footer_services_title">Services</h4>
-        <ul>
-          <li><a href="service1.html"><span data-i18n="footer_service1">Programming & Development</span></a></li>
-          <li><a href="service2.html"><span data-i18n="footer_service2">Data Science & Analytics</span></a></li>
-          <li><a href="service3.html"><span data-i18n="footer_service3">Digital Marketing</span></a></li>
-          <li><a href="service4.html"><span data-i18n="footer_service4">Business & Entrepreneurship</span></a></li>
-          <li><a href="service5.html"><span data-i18n="footer_service5">Cloud Computing & DevOps</span></a></li>
-          <li><a href="service6.html"><span data-i18n="footer_service6">Career Development & Soft Skills</span></a></li>
-        </ul>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="footer-block footer-block4">
-        <h4 data-i18n="footer_contactinfo">Contact Info</h4>
-        <ul>
-          <li><i class="fas fa-envelope"></i> <span data-i18n="footer_email">contact@stackly.in</span></li>
-          <li><i class="fas fa-phone"></i> <span data-i18n="footer_phone">+1 (555) 123-4567</span></li>
-          <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_location">123 Hyderabad, India</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Bottom -->
-    <div class="footer-bottom-bar">
-      <p data-i18n="footer_rights">&copy; 2025 Stackly. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
-
-
-<!-- Styles -->
-<style>
-.site-footer {
-  background: #0a0a0a;
-  color: #fff;
-  padding: 50px 20px 20px;
-  font-family: Arial, sans-serif;
-}
-
-.footer-wrapper {
-  max-width: 1200px; /* keeps equal left-right padding */
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-.footer-block2 {
-  padding-inline-start: 100px; /* works for both ltr & rtl */
-}
-
-.footer-block3 {
-  padding-inline-start: 80px; /* works for both ltr & rtl */
-}
-
-.footer-block4 {
-  padding-inline-start: 60px; /* works for both ltr & rtl */
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 40px;
-  margin-bottom: 30px;
-}
-
-
-.footer-block h4 {
-  font-size: 1.2rem;
-  margin-bottom: 15px;
-  color: #f4f4f4;
-}
-
-.footer-block ul {
-  list-style: none;
-  padding: 0;
-}
-
-.footer-block ul li {
-  margin-bottom: 10px;
-  color: #ddd;
-}
-
-.footer-block ul li a {
-  color: #ddd;
-  text-decoration: none;
-  transition: color 0.3s;
-}
-
-.footer-block ul li a:hover {
-  color: #a68e4c;
-}
-
-
-.footer-bottom-bar {
-  text-align: center;
-  border-top: 1px solid rgba(255,255,255,0.1);
-  padding-top: 15px;
-  font-size: 0.9rem;
-  color: #bbb;
-}
-
-/* Responsive */
-@media (max-width: 900px) {
-  .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-  }
-}
-
-@media (max-width: 600px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    text-align: left;
-  }
-  .footer-block2{
-      padding-left: 0px;
-  }
-  .footer-block3{
-      padding-left: 0px;
-  }
-    .footer-block4{
-      padding-left: 0px;
-    }
-}
-</style>
 
 
 </div>
 
 
     <script src="assets/js/script.js"></script>
+    
+    <script>
+    // Dark Mode Toggle Functionality
+    const toggleBtn = document.getElementById('toggleBtn');
+    let darkMode = localStorage.getItem('darkMode') === 'true';
+
+    function applyTheme() {
+      if (darkMode) {
+        document.body.classList.add('dark-mode');
+        toggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+      } else {
+        document.body.classList.remove('dark-mode');
+        toggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+      }
+    }
+
+    // Apply theme on page load
+    applyTheme();
+
+    // Toggle theme on button click
+    toggleBtn.addEventListener('click', () => {
+      darkMode = !darkMode;
+      localStorage.setItem('darkMode', darkMode);
+      applyTheme();
+    });
+    </script>
 </body>
 </html>
 
 <style>
-/* --- DARK MODE OVERRIDES --- */
+
 body.dark-mode {
   background: #181a20 !important;
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .header,
+/* Header Dark Mode */
+body.dark-mode .header {
+  background: rgba(35, 39, 47, 0.95) !important;
+  backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
 body.dark-mode .nav-menu,
 body.dark-mode .dropdown-menu,
 body.dark-mode .navigation {
-  background: #23272f !important;
+  background: transparent !important;
   color: #e0e0e0 !important;
+}
+
+body.dark-mode .dropdown-menu {
+  background: rgba(35, 39, 47, 0.95) !important;
+  backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
 }
 
 body.dark-mode .logo h2,
@@ -1894,148 +1548,668 @@ body.dark-mode .nav-item a {
   color: #e0e0e0 !important;
 }
 
+body.dark-mode .nav-link:hover,
+body.dark-mode .nav-item a:hover {
+  color: #00f7ff !important;
+}
+
+body.dark-mode .dropdown-menu li a:hover {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
 body.dark-mode .toggle-btn {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+  border: 1px solid rgba(0, 247, 255, 0.2) !important;
+  transition: all 0.3s ease !important;
+}
+
+body.dark-mode .toggle-btn:hover {
+  background: rgba(0, 247, 255, 0.2) !important;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.2) !important;
 }
 
 body.dark-mode .avatar-circle {
   background: #00f7ff !important;
   color: #181a20 !important;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.3) !important;
 }
 
-
-body.dark-mode .ai-glow,
-body.dark-mode .ai-hero-title,
-body.dark-mode .ai-hero-paragraph {
+/* Language Switcher Dark Mode */
+body.dark-mode .lang-switcher select {
+  background: rgba(0, 247, 255, 0.1) !important;
   color: #e0e0e0 !important;
-  text-shadow: none !important;
+  border: 1px solid rgba(0, 247, 255, 0.2) !important;
 }
 
-body.dark-mode .ai-service-card,
-body.dark-mode .ai-service-content,
-body.dark-mode .ai-services-header,
-body.dark-mode .ai-services-main,
-body.dark-mode .ai-extra-services {
+body.dark-mode .lang-switcher select option {
   background: #23272f !important;
   color: #e0e0e0 !important;
-  box-shadow: none !important;
 }
 
-body.dark-mode .ai-service-content h3,
-body.dark-mode .ai-services-header h2 {
+/* Mobile Menu Dark Mode */
+body.dark-mode .hamburger-menu {
+  background: rgba(35, 39, 47, 0.95) !important;
+  backdrop-filter: blur(10px) !important;
+  border: 1px solid rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .hamburger-menu a {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .hamburger-menu a:hover {
+  color: #00f7ff !important;
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+
+
+/* AI Services Section Dark Mode */
+body.dark-mode .ai-services-section {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-services-section .bg-white {
+  background: #181a20 !important;
+}
+
+/* AI Services Text Dark Mode */
+body.dark-mode .ai-services-section .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-services-section .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-services-section .text-gray-700 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-services-section .text-gray-500 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-services-section .text-green-600 {
   color: #00f7ff !important;
 }
 
-body.dark-mode .ai-service-btn {
+/* AI Services Badge Dark Mode */
+body.dark-mode .ai-services-section .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-services-section .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Services Cards Dark Mode */
+body.dark-mode .ai-services-section .service-card {
+  background: #23272f !important;
+  border-color: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-services-section .service-card .bg-white {
+  background: #23272f !important;
+}
+
+body.dark-mode .ai-services-section .service-card .border-gray-200 {
+  border-color: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-services-section .service-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 247, 255, 0.1) !important;
+  border-color: rgba(0, 247, 255, 0.3) !important;
+}
+
+body.dark-mode .ai-services-section .service-card:hover .border-green-300 {
+  border-color: rgba(0, 247, 255, 0.3) !important;
+}
+
+/* AI Services Card Text Dark Mode */
+body.dark-mode .ai-services-section .service-card .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-services-section .service-card .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-services-section .service-card .text-green-600 {
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-services-section .service-card .text-green-700 {
+  color: #00d4e6 !important;
+}
+
+/* AI Services Card Hover Effects Dark Mode */
+body.dark-mode .ai-services-section .service-card:hover .text-black {
+  color: #00f7ff !important;
+}
+
+/* AI Services Icons Dark Mode */
+body.dark-mode .ai-services-section .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-services-section .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Services Badge Labels Dark Mode */
+body.dark-mode .ai-services-section .service-card .bg-green-600 {
   background: #00f7ff !important;
   color: #181a20 !important;
 }
 
-body.dark-mode .ai-service-btn:hover {
+/* AI Implementation Process Section Dark Mode */
+body.dark-mode .ai-implementation-process {
   background: #181a20 !important;
-  color: #00f7ff !important;
 }
 
-body.dark-mode .process-flow,
-body.dark-mode .process-card,
-body.dark-mode .process-header,
-body.dark-mode .process-container {
-  background: #23272f !important;
+body.dark-mode .ai-implementation-process .bg-gray-100 {
+  background: #181a20 !important;
+}
+
+/* AI Implementation Process Text Dark Mode */
+body.dark-mode .ai-implementation-process .text-black {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .process-circle {
+body.dark-mode .ai-implementation-process .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-implementation-process .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Badge Dark Mode */
+body.dark-mode .ai-implementation-process .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-process .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Connection Line Dark Mode */
+body.dark-mode .ai-implementation-process .bg-gradient-to-r {
+  background: linear-gradient(to right, rgba(0, 247, 255, 0.2), rgba(0, 247, 255, 0.4), rgba(0, 247, 255, 0.2)) !important;
+}
+
+body.dark-mode .ai-implementation-process .from-green-200 {
+  background: rgba(0, 247, 255, 0.2) !important;
+}
+
+body.dark-mode .ai-implementation-process .via-green-400 {
+  background: rgba(0, 247, 255, 0.4) !important;
+}
+
+body.dark-mode .ai-implementation-process .to-green-200 {
+  background: rgba(0, 247, 255, 0.2) !important;
+}
+
+/* AI Implementation Process Step Circles Dark Mode */
+body.dark-mode .ai-implementation-process .bg-green-600 {
   background: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-green-600 .text-white {
   color: #181a20 !important;
 }
 
-body.dark-mode .nextgen-hero,
-body.dark-mode .nextgen-hero-overlay,
-body.dark-mode .nextgen-hero-wrapper,
-body.dark-mode .nextgen-hero-left,
-body.dark-mode .nextgen-hero-right {
-  background: #181a20 !important;
+/* AI Implementation Process Step Numbers Dark Mode */
+body.dark-mode .ai-implementation-process .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-implementation-process .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Step Text Dark Mode */
+body.dark-mode .ai-implementation-process .process-step .text-black {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .nextgen-tagline,
-body.dark-mode .nextgen-hero-heading,
-body.dark-mode .nextgen-hero-text,
-body.dark-mode .nextgen-btn-main,
-body.dark-mode .nextgen-btn-alt {
+body.dark-mode .ai-implementation-process .process-step .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+/* AI Implementation Process Step Hover Effects Dark Mode */
+body.dark-mode .ai-implementation-process .process-step:hover .text-black {
   color: #00f7ff !important;
+}
+
+body.dark-mode .ai-implementation-process .process-step:hover .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Implementation Process Benefits Card Dark Mode */
+body.dark-mode .ai-implementation-process .bg-white {
   background: #23272f !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-white .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-white .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+/* AI Implementation Process Benefits Icons Dark Mode */
+body.dark-mode .ai-implementation-process .bg-white .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-implementation-process .bg-white .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Solutions Hero Section Dark Mode */
+body.dark-mode .ai-solutions-hero {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-solutions-hero .bg-white {
+  background: #181a20 !important;
+}
+
+/* AI Solutions Hero Text Dark Mode */
+body.dark-mode .ai-solutions-hero .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-solutions-hero .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-solutions-hero .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Solutions Hero Badge Dark Mode */
+body.dark-mode .ai-solutions-hero .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-solutions-hero .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Solutions Hero Buttons Dark Mode */
+body.dark-mode .ai-solutions-hero .bg-green-600 {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.3) !important;
+}
+
+body.dark-mode .ai-solutions-hero .bg-green-600:hover {
+  background: #00d4e6 !important;
+  box-shadow: 0 6px 20px rgba(0, 247, 255, 0.4) !important;
+}
+
+body.dark-mode .ai-solutions-hero .border-green-600 {
   border-color: #00f7ff !important;
+  color: #00f7ff !important;
 }
 
-body.dark-mode .nextgen-btn-main:hover,
-body.dark-mode .nextgen-btn-alt:hover {
+body.dark-mode .ai-solutions-hero .border-green-600:hover {
   background: #00f7ff !important;
   color: #181a20 !important;
 }
 
-body.dark-mode .nextgen-hero-stats h2 {
+/* AI Solutions Hero Stats Dark Mode */
+body.dark-mode .ai-solutions-hero .text-green-600 {
   color: #00f7ff !important;
 }
 
-body.dark-mode .advanced-testimonials,
-body.dark-mode .adv-card,
-body.dark-mode .adv-header,
-body.dark-mode .adv-container {
-  background: #23272f !important;
-  color: #e0e0e0 !important;
-  box-shadow: none !important;
+/* AI Solutions Hero Visual Container Dark Mode */
+body.dark-mode .ai-solutions-hero .bg-gradient-to-br {
+  background: linear-gradient(135deg, rgba(0, 247, 255, 0.05), rgba(0, 247, 255, 0.1)) !important;
 }
 
-body.dark-mode .adv-icon,
-body.dark-mode .adv-header h2,
-body.dark-mode .highlight,
-body.dark-mode .adv-card cite {
-  color: #00f7ff !important;
+body.dark-mode .ai-solutions-hero .from-green-50 {
+  background: rgba(0, 247, 255, 0.05) !important;
 }
 
-body.dark-mode .contact-banner {
+body.dark-mode .ai-solutions-hero .to-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* AI Solutions Hero Floating Elements Dark Mode */
+body.dark-mode .ai-solutions-hero .bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-solutions-hero .bg-green-500 {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-solutions-hero .bg-green-400 {
+  background: #00b8cc !important;
+}
+
+body.dark-mode .ai-solutions-hero .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Contact Banner Section Dark Mode */
+body.dark-mode .ai-contact-banner {
   background: #181a20 !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-white {
+  background: #181a20 !important;
+}
+
+/* AI Contact Banner Container Dark Mode */
+body.dark-mode .ai-contact-banner .bg-gradient-to-r {
+  background: linear-gradient(to right, rgba(0, 247, 255, 0.05), rgba(0, 247, 255, 0.1)) !important;
+}
+
+body.dark-mode .ai-contact-banner .from-green-50 {
+  background: rgba(0, 247, 255, 0.05) !important;
+}
+
+body.dark-mode .ai-contact-banner .to-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+/* AI Contact Banner Text Dark Mode */
+body.dark-mode .ai-contact-banner .text-black {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .contact-banner .btn-primary {
+body.dark-mode .ai-contact-banner .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-contact-banner .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Badge Dark Mode */
+body.dark-mode .ai-contact-banner .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Contact Banner Buttons Dark Mode */
+body.dark-mode .ai-contact-banner .bg-green-600 {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.3) !important;
+}
+
+body.dark-mode .ai-contact-banner .bg-green-600:hover {
+  background: #00d4e6 !important;
+  box-shadow: 0 6px 20px rgba(0, 247, 255, 0.4) !important;
+}
+
+body.dark-mode .ai-contact-banner .border-green-600 {
+  border-color: #00f7ff !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .border-green-600:hover {
   background: #00f7ff !important;
   color: #181a20 !important;
 }
 
-body.dark-mode .contact-banner .btn-primary:hover {
-  background: #181a20 !important;
-  color: #00f7ff !important;
+/* AI Contact Banner Trust Indicators Dark Mode */
+body.dark-mode .ai-contact-banner .border-green-200 {
+  border-color: rgba(0, 247, 255, 0.2) !important;
 }
 
-body.dark-mode .footer,
-body.dark-mode .footer-content,
-body.dark-mode .footer-section,
-body.dark-mode .footer-bottom {
-  background: #23272f !important;
+body.dark-mode .ai-contact-banner .bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-contact-banner .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Footer Dark Mode */
+body.dark-mode .ai-footer {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-footer .bg-gray-900 {
+  background: #181a20 !important;
+}
+
+/* AI Footer Text Dark Mode */
+body.dark-mode .ai-footer .text-white {
   color: #e0e0e0 !important;
 }
 
-body.dark-mode .footer-section h3,
-body.dark-mode .footer-section h4,
-body.dark-mode .footer-bottom p {
+body.dark-mode .ai-footer .text-gray-300 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-400 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-700 {
+  color: #4a5568 !important;
+}
+
+/* AI Footer Links Dark Mode */
+body.dark-mode .ai-footer a {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer a:hover {
   color: #00f7ff !important;
 }
 
-body.dark-mode .social-links a {
+body.dark-mode .ai-footer .hover\:text-green-400:hover {
   color: #00f7ff !important;
 }
-body.dark-mode p {
-  color: #ffffff !important;
+
+/* AI Footer Social Icons Dark Mode */
+body.dark-mode .ai-footer .bg-blue-600 {
+  background: #00f7ff !important;
 }
-body.dark-mode h1,
-body.dark-mode h2,
-body.dark-mode h3,
-body.dark-mode h4,
-body.dark-mode h5,
-body.dark-mode blockquote, {
-  color: #ffffff !important;
+
+body.dark-mode .ai-footer .bg-blue-600:hover {
+  background: #00d4e6 !important;
 }
+
+body.dark-mode .ai-footer .bg-sky-500 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-sky-500:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-700 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-700:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-gradient-to-br {
+  background: linear-gradient(135deg, #00f7ff, #00d4e6, #00b8cc) !important;
+}
+
+body.dark-mode .ai-footer .bg-gradient-to-br:hover {
+  background: linear-gradient(135deg, #00d4e6, #00b8cc, #0099b3) !important;
+}
+
+/* AI Footer Contact Icons Dark Mode */
+body.dark-mode .ai-footer .bg-green-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .text-white {
+  color: #181a20 !important;
+}
+
+/* AI Footer Border Dark Mode */
+body.dark-mode .ai-footer .border-gray-700 {
+  border-color: rgba(0, 247, 255, 0.2) !important;
+}
+
+body.dark-mode .ai-footer .border-t {
+  border-top-color: rgba(0, 247, 255, 0.2) !important;
+}
+
+/* AI Industries Section Dark Mode */
+body.dark-mode .ai-industries-section {
+  background: #181a20 !important;
+}
+
+body.dark-mode .ai-industries-section .bg-gray-100 {
+  background: #181a20 !important;
+}
+
+/* AI Industries Text Dark Mode */
+body.dark-mode .ai-industries-section .text-black {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-industries-section .text-gray-600 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-industries-section .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Industries Badge Dark Mode */
+body.dark-mode .ai-industries-section .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+  color: #00f7ff !important;
+}
+
+body.dark-mode .ai-industries-section .text-green-800 {
+  color: #00f7ff !important;
+}
+
+/* AI Industries Cards Dark Mode */
+body.dark-mode .ai-industries-section .bg-white {
+  background: #23272f !important;
+  border-color: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-industries-section .border-gray-200 {
+  border-color: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-industries-section .hover\:shadow-lg:hover {
+  box-shadow: 0 10px 25px rgba(0, 247, 255, 0.1) !important;
+}
+
+/* AI Industries Icons Dark Mode */
+body.dark-mode .ai-industries-section .bg-green-100 {
+  background: rgba(0, 247, 255, 0.1) !important;
+}
+
+body.dark-mode .ai-industries-section .text-green-600 {
+  color: #00f7ff !important;
+}
+
+/* AI Hero Button Dark Mode */
+body.dark-mode .ai-hero-section .bg-green-600 {
+  background: #00f7ff !important;
+  color: #181a20 !important;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.3) !important;
+}
+
+body.dark-mode .ai-hero-section .bg-green-600:hover {
+  background: #00d4e6 !important;
+  box-shadow: 0 6px 20px rgba(0, 247, 255, 0.4) !important;
+}
+
+/* Footer Dark Mode */
+body.dark-mode .ai-footer {
+  background: #1a1d24 !important;
+}
+
+body.dark-mode .ai-footer .bg-gray-900 {
+  background: #1a1d24 !important;
+}
+
+/* Footer Text Dark Mode */
+body.dark-mode .ai-footer .text-white {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-300 {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .ai-footer .text-gray-400 {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .ai-footer .text-green-400 {
+  color: #00f7ff !important;
+}
+
+/* Footer Links Dark Mode */
+body.dark-mode .ai-footer a:hover {
+  color: #00f7ff !important;
+}
+
+/* Footer Social Icons Dark Mode */
+body.dark-mode .ai-footer .bg-blue-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-blue-600:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-sky-500 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-sky-500:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-red-500 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-red-500:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-green-500 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-green-500:hover {
+  background: #00d4e6 !important;
+}
+
+body.dark-mode .ai-footer .bg-purple-600 {
+  background: #00f7ff !important;
+}
+
+body.dark-mode .ai-footer .bg-purple-600:hover {
+  background: #00d4e6 !important;
+}
+
 </style>
+
